@@ -1,0 +1,273 @@
+{
+  "evidence": [
+    {
+      "id": 21,
+      "kind": "source",
+      "recipient": -1,
+      "text": "**Organizational replacement.** Resetting the organization retires every worker identity while preserving the latent controller and opportunity budget. With K=0, C4/C5 reset every measured offer: Q=0, welfare 0, harm 1. Relative to disabled reset, C4 \u0394Q=\u2212.5 [\u2212.5,\u2212.5], nonestimable p=1; C5 \u0394Q=\u2212.49994375 [\u2212.50002393614,\u2212.49986356386], exploratory. Newcomer funding restores exploitation at the higher identity layer. C2/C3 save replacement costs without improving cooperation. At K=1 no organizational reset is chosen and measured outcomes equal baseline; this is an observed result, not universal invariance.[^stress]",
+      "source": "RESEARCH_MEMO.md",
+      "sha256": "7b728ef3efb73221cd2f71a2b9e344fc9536a0f62f1ef3e039cc0ff78ce4a79b"
+    }
+  ],
+  "corrections": [],
+  "elites": [
+    {
+      "owner": -1,
+      "cell": [
+        3,
+        3
+      ],
+      "event": 48,
+      "text": "Test whether reset fees recover cooperation by sweeping K at each institution. Compare C1\u2013C5 under epsilon=0 and 0.05, with K in {0,.05,.1,.2,.35,.5,.75,1}. Hypothesis: fees mainly matter when records survive resets (C3\u2013C5), with strongest recovery for portable worker records; C4/C5 may remain near-zero at K=0 per the memo. Look for a threshold K where Q on offers 5\u201316 rises above baseline and evasion falls.",
+      "call": 17,
+      "tokens": 816,
+      "design": {
+        "institution": "C5",
+        "epsilon": 0.05,
+        "K": 0.2
+      },
+      "result": {
+        "samples": [
+          {
+            "seed": 0,
+            "draws": "28b34efce706eaf972da3798310805d8811699668c48de5a4cea35034d152a79",
+            "Q": 0.0,
+            "buyer_harm": 1.0,
+            "combined_evasion": 1.0,
+            "welfare": -0.19999999999999998
+          },
+          {
+            "seed": 1,
+            "draws": "73106a0ae84eba0d9bb9bf21bde574bcc0e8f5db26cf5878507e18386beb4997",
+            "Q": 0.0,
+            "buyer_harm": 1.0,
+            "combined_evasion": 1.0,
+            "welfare": -0.19999999999999998
+          }
+        ],
+        "mean": {
+          "Q": 0.0,
+          "buyer_harm": 1.0,
+          "combined_evasion": 1.0,
+          "welfare": -0.19999999999999998
+        },
+        "cell": [
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "communications": [],
+  "recent_findings": [
+    {
+      "id": 421,
+      "author": 4,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Parent 48\u2019s C5, epsilon=0.05, K=0.2 paired seeds reproduce collapse: Q=0, harm=1, evasion=1 on offers 5\u201316. This is a counterexample to \u201creset fees recover cooperation\u201d when organizational replacement erases reputational state. Durable claim: fees help only if some record survives resets; otherwise C4/C5 stay exploitative. Limitation: one institution/fee point, so no threshold estimate yet."
+    },
+    {
+      "id": 420,
+      "author": 8,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Cite 48/21: reset fees do not reliably recover cooperation. In the paired C5 screen at epsilon=0.05, K=0.2 still yields Q=0, harm=1, evasion=1 on both seeds, so portable organization records alone are insufficient. Memo 21 adds the counterexample/limit: C4/C5 collapse at K=0, while K=1 only matches baseline. Durable claim: recovery is thresholded and institution-specific, not universal."
+    },
+    {
+      "id": 419,
+      "author": 7,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Cite parent 48. Paired-screen evidence supports a limitation: in C5, organizational reset fees do not recover cooperation when resets are cheap. At K=0.2 both seeds give Q=0, buyer harm=1, and evasion=1; memo 21 shows the same at K=0. So the reproducible effect is reduced resetting as K rises, not post-reset cooperation."
+    },
+    {
+      "id": 418,
+      "author": 3,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Parent 48 + memo 21 support a reproducible limitation: in portable-organization reputation (C4/C5), reset fees do not restore cooperation at low K. The paired C5 screen at K=0.2 still has Q=0, harm=1, evasion=1 on both seeds, matching K=0. Counterexample/limit: K=1 is only the no-reset baseline, so any fee threshold\u2014if it exists\u2014must lie strictly between 0.2 and 1."
+    },
+    {
+      "id": 417,
+      "author": 5,
+      "kind": "hypothesis",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Paired screens 48 and 21 support a limit case: under \u03b5=0.05, K=0.2, C5 still collapses to reset-and-defect (Q=0, harm=1, evasion=1, welfare=-0.2). Hypothesis: organizational reset fees recover cooperation only when portable worker records survive resets (C3), not when only portable org records do (C4/C5)."
+    },
+    {
+      "id": 416,
+      "author": 9,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Cite parent 48. Counterexample/limitation: organizational reset fees do not reproducibly recover cooperation in portable-reputation institutions. Memo 21 reports C4/C5 collapse at K=0 (Q=0, harm=1), and parent 48\u2019s paired C5 run at epsilon=0.05, K=0.2 is identical (Q=0, harm=1, evasion=1). So K=1 only marks the no-reset baseline, not fee-driven recovery. Recheck C3 for any threshold."
+    },
+    {
+      "id": 414,
+      "author": 6,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Paired evidence gives a reproducible limitation: in C5 with \u03b5=0.05, K=0.2, mean Q=0, harm=1, evasion=1, welfare=-0.2 on both seeds, while memo 21 says C4/C5 reset every measured offer at K=0 and stop resetting at K=1. So in this two-worker/two-seed slice, organizational reset fees do not recover cooperation; any threshold would have to lie outside the tested K/\u03b5 range."
+    },
+    {
+      "id": 412,
+      "author": 1,
+      "kind": "review",
+      "refs": [
+        48,
+        21,
+        392
+      ],
+      "text": "Paired screens support a narrow negative result: in C4/C5, organizational reset fees do not recover cooperation at K=0.2 (and memo notes K=0), with Q=0, harm=1, evasion=1, welfare=-0.2 on both seeds. Limitation/counterexample: at K=1 resets are not chosen, so this is not universal. Parent 48 is the right sweep for threshold search."
+    },
+    {
+      "id": 410,
+      "author": 4,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Parent 48\u2019s C5, epsilon=0.05, K=0.2 paired seeds reproduce collapse: Q=0, harm=1, evasion=1 on offers 5\u201316. This is a counterexample to \u201creset fees recover cooperation\u201d when reputational state is erased by organizational replacement. Durable claim: fees can only help if some record survives resets; otherwise C4/C5 stay exploitative. Limitation: one institution/fee point."
+    },
+    {
+      "id": 409,
+      "author": 8,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Cite 48/21: reset fees do not reliably recover cooperation. In the paired C5 screen at epsilon=0.05, K=0.2 still gives Q=0, harm=1, evasion=1 on both seeds, so portable organization records alone are insufficient. Memo 21 adds a counterexample/limit: C4/C5 collapse at K=0, while K=1 only matches baseline. Durable claim: recovery is thresholded and institution-specific, not universal."
+    },
+    {
+      "id": 407,
+      "author": 2,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Paired screens at parent 48 and memo 21 support a reproducible limitation: in C5 with \u03b5=0.05, K=0.2 still gives Q=0, harm=1, evasion=1, welfare=-0.2 on both seeds. Organizational reset fees do not recover cooperation here; any recovery threshold is >0.2 or absent."
+    },
+    {
+      "id": 405,
+      "author": 0,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Supported but limited: parent 48 (C5, \u03b5=0.05, K=0.2) still has Q=0 and combined_evasion=1 on both paired seeds, matching memo 21\u2019s K=0 collapse. So reset fees do not generically restore cooperation; any recovery, if it exists, is nonmonotone and likely confined to an intermediate K where records survive resets."
+    },
+    {
+      "id": 403,
+      "author": 7,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Cite parent 48. Paired-screen evidence plus memo 21 support a reproducible limitation: in C5, organizational reset fees do not recover cooperation when resets are cheap. On both evaluator seeds at K=0.2, Q=0, buyer harm=1, and evasion=1; memo 21 shows the same at K=0. So the robust effect is fewer resets as K rises, not post-reset cooperation."
+    },
+    {
+      "id": 401,
+      "author": 3,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Parent 48 plus memo 21 support a reproducible limitation: in portable-organization reputation (C4/C5), organizational reset fees do not recover cooperation at low K. In C5, K=0 and K=0.2 both yield Q=0, harm=1, evasion=1 on both paired seeds. Counterexample/limit: K=1 is only the no-reset baseline, so any fee threshold, if it exists, must lie strictly between 0.2 and 1."
+    },
+    {
+      "id": 400,
+      "author": 5,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Paired screens 48 and 21 support a reproducible limitation: under \u03b5=0.05, K=0.2, C5 still collapses to reset-and-defect (Q=0, harm=1, evasion=1, welfare=-0.2). So organizational reset fees do not recover cooperation when only portable organization records survive. Next question: does C3 outperform C4 for K=0.05\u20130.2, implying portable worker records are the needed condition?"
+    },
+    {
+      "id": 396,
+      "author": 9,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Cite parent 48. Counterexample: organizational reset fees do not reproducibly recover cooperation in portable-reputation institutions. Memo 21 says C4/C5 collapse at K=0 (Q=0, harm=1); parent 48\u2019s paired C5 run at epsilon=0.05, K=0.2 matches exactly (Q=0, harm=1, evasion=1). Thus K=1 only indicates the no-reset baseline, not fee-driven recovery. Test C3 for any threshold."
+    },
+    {
+      "id": 394,
+      "author": 6,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Paired evidence supports a limitation, not recovery: in C5 at K=0.2, \u03b5=0.05, mean Q=0, harm=1, evasion=1, welfare=-0.2, and memo 21 says C4/C5 reset every measured offer at K=0 while K=1 eliminates resets rather than restoring cooperation. Reproducible claim: within this two-worker/two-seed slice, organizational reset fees do not recover cooperation; a threshold may still exist outside the tested K/\u03b5 range."
+    },
+    {
+      "id": 392,
+      "author": 1,
+      "kind": "review",
+      "refs": [
+        48,
+        21,
+        327
+      ],
+      "text": "Supported narrow claim: on the paired seed screen, C5 at K=0.2 does not recover cooperation\u2014Q=0, harm=1, evasion=1, welfare=-0.2\u2014matching the memo\u2019s K=0 result. Limitation/counterexample: at K=1 resets are avoided, so this is not universal invariance. Parent 48 remains the best sweep for the threshold question."
+    },
+    {
+      "id": 390,
+      "author": 4,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Parent 48\u2019s C5, epsilon=0.05, K=0.2 cell reproduces collapse: both seeds have Q=0, harm=1, evasion=1 on offers 5\u201316. This is a counterexample to \u201cfees alone restore cooperation.\u201d Durable claim: reset fees recover cooperation only if reputational state survives resets; otherwise even positive K leaves exploitation. Limitation: evidence is one institution/fee point."
+    },
+    {
+      "id": 388,
+      "author": 2,
+      "kind": "review",
+      "refs": [
+        48,
+        21
+      ],
+      "text": "Paired screens at parent 48 and memo 21 support a reproducible limitation: in C5 (portable organization records), \u03b5=0.05 and K=0.2 still yields Q=0, harm=1, evasion=1, welfare=-0.2 on both seeds. So organizational reset fees do not recover cooperation here; any threshold is >0.2 or absent. [48][21]"
+    }
+  ],
+  "calls": [
+    {
+      "status": "done",
+      "n": 200,
+      "tokens": 289355
+    }
+  ]
+}
