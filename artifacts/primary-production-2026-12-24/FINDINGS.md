@@ -1,0 +1,17 @@
+# Primary campaign findings
+
+All 8,000 frozen primary runs completed without failures. All 598 tests passed before launch, including independent fixtures for every contrast, null/negative cases, Student-t inference, joint Holm adjustment, window accounting and resume behavior. All raw streams passed full audits and all frozen source/manifest hashes still match.
+
+All 26 exact configurations, means, SDs, pointwise 95% CIs, raw p-values and jointly Holm-adjusted p-values are in REPORT.md and analysis/primary_contrasts.csv. The 80-cell table includes welfare, buyer harm, voluntary replacement and strategic reputation evasion; full/transient results and undefined-denominator counts are retained in the analysis files.
+
+- Portability: neither replacement-availability level shows a Holm-rejected portability contrast. With voluntary replacement disabled, mean C3−C2 is −0.00001375 at each epsilon, pointwise CI [−0.00012096185, 0.000093461849], adjusted p=1. With replacement enabled the contrast is identically zero.
+- Turnover resilience: the four Holm-rejected contrasts are negative, with voluntary replacement disabled: C4 versus C3 −0.02638375 (pointwise CI [−0.026637603, −0.026129897], adjusted p≈8.56e−131) and C5 versus C3 −0.00529875 (CI [−0.0054723831, −0.0051251169], adjusted p≈1.17e−78), each at both epsilon levels. With replacement enabled the C4 contrasts are zero; C5 is −0.00005625 (CI includes zero, adjusted p=1).
+- Strategic replacement resilience: all four contrasts equal +0.5 in every replication. Their observed variance is zero; the frozen conservative rule assigns nonestimable t tests p=1, including after Holm. Collapsed intervals [+0.5,+0.5] must not be presented as estimable t-test significance.
+- All ten primary experimentation contrasts are identically zero. Across all 26 contrasts there are four positive means, eight negative means and fourteen exact zeros; eighteen t tests are nonestimable because replication variance is zero. All are retained.
+- Illustrative descriptive welfare/harm/evasion at mu=.25, r=0, Z=1 (same at both epsilon levels): C2 welfare −0.08006675, harm 1, evasion 0.8006675 per offer; C3 −0.1, 1, 1; C4/C5 +0.8, 0.5, 0. These are model-conditional descriptive rates, not additional primary tests. C4 versus C3 also changes pooling; the single-worker secondary remains required.
+
+Runtime: 2.387 hours before final aggregation. Sampled aggregate execution peak RSS: 78.62 MiB; peak worker RSS: 62.36 MiB. Compressed event streams: 34.43 MiB. Total allocated campaign storage is approximately 68.11 MiB, including statistical summaries and source snapshots. Both 2-GiB ceilings were respected. Execution resource peaks and final-analysis checks are recorded separately; the sampled controller/worker execution peak is not a profiler measurement of every final-analysis allocation.
+
+Primary completion is not full experimental completion. All predeclared secondary sweeps and pulse diagnostics remain intact and unexecuted. Organizational-reset optimization and simultaneous all-worker pulse functionality still require validation before that separate campaign. No economic parameter, horizon, condition, seed or window was changed using these results.
+
+The frozen manifest is an ex-ante artifact: its inherited production_executed=false field describes the approved proposal at freeze time. The actual execution status is recorded in progress.json, campaign.sqlite and analysis/completion.json; the frozen artifact is never rewritten after results.

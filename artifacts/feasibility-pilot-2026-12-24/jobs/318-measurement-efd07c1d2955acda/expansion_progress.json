@@ -1,0 +1,13 @@
+{
+  "active_planner_expansions": 411877,
+  "active_planner_horizon": 5,
+  "cache": {
+    "currsize": 411872,
+    "hits": 1382678,
+    "maxsize": null,
+    "misses": 411877
+  },
+  "distinct_states": 308921,
+  "peak_rss_bytes": 428572672,
+  "total_expansions": 434176
+}

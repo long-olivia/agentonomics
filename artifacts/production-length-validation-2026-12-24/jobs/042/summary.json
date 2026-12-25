@@ -1,0 +1,38 @@
+{
+  "audit_seconds": 0.4086740829516202,
+  "bytes_per_opportunity": 0.6487,
+  "cache": {
+    "currsize": 2751,
+    "hits": 9999,
+    "maxsize": 32768,
+    "misses": 2751
+  },
+  "complete_audit_passed": true,
+  "draw_sha256": "ecb08dce50c8ba1e9b2ad1fcfdb21ff7eec4ca1c3803ec0043be753de39fa90a",
+  "execution_peak_rss_bytes": 33112064,
+  "file_sha256": "7684753687cd0a10b3cbada315c8a7c376fde305374aa90269c61664fa7b6b35",
+  "independent_invariants_passed": true,
+  "job": {
+    "existing_bytes": 655430,
+    "id": "042",
+    "probe": {
+      "epsilon": 0,
+      "horizon": 3,
+      "institution": "C4",
+      "migration": 0.25,
+      "organizations": 20,
+      "reset": true,
+      "rounds": 500,
+      "seed": 0,
+      "turnover": 0.1
+    }
+  },
+  "opportunities": 10000,
+  "production_executed": false,
+  "replay_byte_identical": true,
+  "replay_seconds": 0.47157462500035763,
+  "seconds": 0.45535487501183525,
+  "status": "complete",
+  "stored_bytes": 6487,
+  "worker_peak_rss_bytes": 33832960
+}

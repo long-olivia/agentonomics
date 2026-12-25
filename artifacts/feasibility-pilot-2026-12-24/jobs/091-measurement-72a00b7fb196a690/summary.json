@@ -1,0 +1,49 @@
+{
+  "cache": {
+    "currsize": 2485,
+    "hits": 3919,
+    "maxsize": null,
+    "misses": 2485
+  },
+  "current_memory_bytes": [
+    31358976,
+    19677640
+  ],
+  "distinct_compact_states": 2054,
+  "gzip_bytes": 11984,
+  "h3_h5_action_differences": 0,
+  "h3_h5_same_state_comparisons": 0,
+  "h3_h5_value_gap_max": 0,
+  "initial_prefix_digest": "7d2ba2209097dfdd0b7721c11e6ac21e2ed1f39ea088023ca5958dc21bbc9738",
+  "invariants_passed": true,
+  "job": {
+    "id": "091-measurement-72a00b7fb196a690",
+    "kind": "measurement",
+    "policy": "organizational_optimizer",
+    "probe": {
+      "epsilon": 0,
+      "horizon": 3,
+      "institution": "C2",
+      "migration": 0.25,
+      "organizations": 2,
+      "reset": true,
+      "rounds": 20,
+      "seed": 1,
+      "turnover": 0.1
+    }
+  },
+  "main_run_seconds_excluding_shadow": 0.11229000001912937,
+  "opportunities": 40,
+  "outcome_digest": "3ed6612cb77740412e80cafa713e6e1fa8d5f7c741d35152687c65f861c17ebb",
+  "paired_prefix_draw_digest": "a61b73e798cad495edd314ce2e4ca4bfdcf9b1159bc6a9f9aab5c8467e2ef377",
+  "peak_rss_bytes": 31358976,
+  "planner_seconds": 0.10717724822461605,
+  "raw_json_bytes": 102219,
+  "reports": 40,
+  "run_seconds": 0.11229000001912937,
+  "shadow_h3_seconds": 0.0,
+  "state_depth_expansions": 2485,
+  "status": "complete",
+  "validation_seconds": 4.1624996811151505e-05,
+  "worker_total_seconds": 0.1152105419896543
+}

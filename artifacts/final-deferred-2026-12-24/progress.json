@@ -1,0 +1,13 @@
+{
+  "all_requested_campaigns_executed": true,
+  "allocated_all_artifacts": 315768832,
+  "analysis_complete": true,
+  "baseline_complete": 2000,
+  "completed": 5000,
+  "completed_at_utc": "2026-12-25T01:48:41.624073+00:00",
+  "elapsed_seconds": 2028.6270007080166,
+  "new_complete": 3000,
+  "peak_aggregate_footprint": 283839320,
+  "peak_aggregate_rss": 294748160,
+  "status": "complete"
+}

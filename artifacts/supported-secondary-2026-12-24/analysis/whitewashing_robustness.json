@@ -1,0 +1,1622 @@
+[
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89983125,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.08998312500000001,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.50001,
+    "Q_organization": 0.50001,
+    "ci95_pointwise": [
+      0.5000032372944512,
+      0.5000167627055487
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89983125,
+    "evasion_organization": 0.04481625,
+    "level": 1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.08998312500000001,
+    "welfare_organization": 0.795534375
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89983125,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.08998312500000001,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.50001,
+    "Q_organization": 0.50001,
+    "ci95_pointwise": [
+      0.5000032372944512,
+      0.5000167627055487
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89983125,
+    "evasion_organization": 0.04481625,
+    "level": 1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.08998312500000001,
+    "welfare_organization": 0.795534375
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 2,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 2,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 2,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 2,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "A",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 3,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 3,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 3,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 3,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 5,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49999875000000005,
+    "Q_organization": 0.49999875000000005,
+    "ci95_pointwise": [
+      0.4999197253753901,
+      0.50007777462461
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04513125,
+    "level": 5,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7954848750000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 5,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49999875000000005,
+    "Q_organization": 0.49999875000000005,
+    "ci95_pointwise": [
+      0.4999197253753901,
+      0.50007777462461
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04513125,
+    "level": 5,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "H",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7954848750000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.95
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.94536775
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.95
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.94536775
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.4,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.4,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.4,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.4,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.8,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.6
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.8,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.5954071249999999
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.8,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.6
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.8,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "c",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.5954071249999999
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.8,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.44968874999999997,
+    "level": 0.8,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.755031125
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.8,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.44968874999999997,
+    "level": 0.8,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.755031125
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.95,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.95,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.95,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.95,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "discount",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 9.625e-05,
+    "Q_organization": 9.625e-05,
+    "ci95_pointwise": [
+      3.469784957550245e-05,
+      0.00015780215042449753
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.7314674999999999,
+    "evasion_organization": 0.0,
+    "level": 0.1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.07314675,
+    "welfare_organization": 0.000154
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.00912375,
+    "Q_organization": 0.00912375,
+    "ci95_pointwise": [
+      0.007547247252503957,
+      0.010700252747496043
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.7314674999999999,
+    "evasion_organization": 0.00136875,
+    "level": 0.1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.07314675,
+    "welfare_organization": 0.014461125000000002
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.1381675,
+    "Q_organization": 0.1381675,
+    "ci95_pointwise": [
+      0.13292410217969378,
+      0.14341089782030622
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.7314674999999999,
+    "evasion_organization": 0.0,
+    "level": 0.1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.07314675,
+    "welfare_organization": 0.22106800000000004
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.34878,
+    "Q_organization": 0.34878,
+    "ci95_pointwise": [
+      0.3457772973977995,
+      0.35178270260220046
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.7314674999999999,
+    "evasion_organization": 0.04824,
+    "level": 0.1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "e",
+    "welfare_agent": -0.07314675,
+    "welfare_organization": 0.553224
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.44968874999999997,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.44968874999999997,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.52638375,
+    "Q_difference": -0.026383749999999997,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      -0.026637602607433905,
+      -0.02612989739256609
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": 0.5,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.842214,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.52638375,
+    "Q_difference": -0.00529875,
+    "Q_organization": 0.521085,
+    "ci95_pointwise": [
+      -0.005472383119876163,
+      -0.0051251168801238365
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": 0.5,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.842214,
+    "welfare_organization": 0.8337360000000001
+  },
+  {
+    "Q_agent": 0.52638375,
+    "Q_difference": -0.026383749999999997,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      -0.026637602607433905,
+      -0.02612989739256609
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": 0.5,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.842214,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.52638375,
+    "Q_difference": -0.00529875,
+    "Q_organization": 0.521085,
+    "ci95_pointwise": [
+      -0.005472383119876163,
+      -0.0051251168801238365
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": 0.5,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "k",
+    "welfare_agent": 0.842214,
+    "welfare_organization": 0.8337360000000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": [
+      1,
+      3
+    ],
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": [
+      1,
+      3
+    ],
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": [
+      1,
+      3
+    ],
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.0,
+    "evasion_organization": 0.0,
+    "level": [
+      1,
+      3
+    ],
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": 0.0,
+    "welfare_organization": 0.0
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": [
+      1,
+      1
+    ],
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": [
+      1,
+      1
+    ],
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": [
+      1,
+      1
+    ],
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": [
+      1,
+      1
+    ],
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.26898875,
+    "evasion_organization": 0.0,
+    "level": [
+      3,
+      1
+    ],
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.026898875000000003,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.25,
+    "Q_organization": 0.25,
+    "ci95_pointwise": [
+      0.25,
+      0.25
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.26898875,
+    "evasion_organization": 0.6752737499999999,
+    "level": [
+      3,
+      1
+    ],
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.026898875000000003,
+    "welfare_organization": 0.33247262499999997
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.26898875,
+    "evasion_organization": 0.0,
+    "level": [
+      3,
+      1
+    ],
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.026898875000000003,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.25,
+    "Q_organization": 0.25,
+    "ci95_pointwise": [
+      0.25,
+      0.25
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.26898875,
+    "evasion_organization": 0.6752737499999999,
+    "level": [
+      3,
+      1
+    ],
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "prior",
+    "welfare_agent": -0.026898875000000003,
+    "welfare_organization": 0.33247262499999997
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.5,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.5,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 0.5,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.49994374999999996,
+    "Q_organization": 0.49994374999999996,
+    "ci95_pointwise": [
+      0.49986356386352376,
+      0.5000239361364762
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.04525375,
+    "level": 0.5,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.7953846250000001
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.89985625,
+    "level": 1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": -0.089985625
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.5,
+    "Q_organization": 0.5,
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.0,
+    "level": 1,
+    "organization_layer": "C4",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": 0.8
+  },
+  {
+    "Q_agent": 0.0,
+    "Q_difference": 0.0,
+    "Q_organization": 0.0,
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "epsilon": 0.05,
+    "evasion_agent": 0.89985625,
+    "evasion_organization": 0.89985625,
+    "level": 1,
+    "organization_layer": "C5",
+    "original_strategic_DID_not_estimable_from_fixed_r_Z_sweeps": true,
+    "sweep": "w",
+    "welfare_agent": -0.089985625,
+    "welfare_organization": -0.089985625
+  }
+]

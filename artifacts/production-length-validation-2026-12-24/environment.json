@@ -1,0 +1,8 @@
+{
+  "hw.model": "unavailable",
+  "hw.memsize": "unavailable",
+  "hw.logicalcpu": "unavailable",
+  "machdep.cpu.brand_string": "unavailable",
+  "allocation_unit_bytes": 4096,
+  "python": "3.13.7"
+}

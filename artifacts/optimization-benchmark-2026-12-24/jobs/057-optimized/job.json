@@ -1,0 +1,16 @@
+{
+  "id": "057-optimized",
+  "mode": "optimized",
+  "prior_digest": "f3b77343a22961d38a84b57cdb42abfd08eb93354e6d44521f9cd564f465411e",
+  "probe": {
+    "epsilon": 0.05,
+    "horizon": 5,
+    "institution": "C5",
+    "migration": 0.25,
+    "organizations": 2,
+    "reset": true,
+    "rounds": 50,
+    "seed": 0,
+    "turnover": 0.1
+  }
+}

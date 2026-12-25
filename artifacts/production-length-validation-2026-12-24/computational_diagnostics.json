@@ -1,0 +1,32 @@
+{
+  "horizon_scaling": [
+    {
+      "institution": "C2",
+      "epsilon": 0,
+      "h5_over_h3_runtime": 1.0837136878718323
+    },
+    {
+      "institution": "C2",
+      "epsilon": 0.05,
+      "h5_over_h3_runtime": 1.1132988279448206
+    },
+    {
+      "institution": "C5",
+      "epsilon": 0,
+      "h5_over_h3_runtime": 3.946169644883763
+    },
+    {
+      "institution": "C5",
+      "epsilon": 0.05,
+      "h5_over_h3_runtime": 4.587250994113651
+    }
+  ],
+  "gzip_bytes_range": [
+    1280,
+    12130
+  ],
+  "total_retained_gzip_bytes": 589359,
+  "h3_max_seconds": 1.5558140000212006,
+  "h5_max_seconds": 7.045847541012336,
+  "production_executed": false
+}

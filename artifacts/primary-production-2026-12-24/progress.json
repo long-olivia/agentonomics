@@ -1,0 +1,13 @@
+{
+  "aggregate_peak_footprint_bytes": 70910888,
+  "aggregate_peak_rss_bytes": 82444288,
+  "allocated_bytes": 71417856,
+  "analysis_complete": true,
+  "completed": 8000,
+  "completed_at_utc": "2026-12-24T20:02:34.816156+00:00",
+  "interim_inference": false,
+  "invocation_seconds": 8591.815703083004,
+  "secondary_complete": false,
+  "status": "primary_complete",
+  "total": 8000
+}

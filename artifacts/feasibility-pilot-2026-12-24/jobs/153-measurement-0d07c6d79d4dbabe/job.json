@@ -1,0 +1,16 @@
+{
+  "id": "153-measurement-0d07c6d79d4dbabe",
+  "kind": "measurement",
+  "policy": "organizational_optimizer",
+  "probe": {
+    "epsilon": 0.05,
+    "horizon": 3,
+    "institution": "C4",
+    "migration": 0,
+    "organizations": 2,
+    "reset": true,
+    "rounds": 20,
+    "seed": 0,
+    "turnover": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "aggregate_peak_footprint_bytes": 68748200,
+  "aggregate_peak_rss_bytes": 81625088,
+  "completed": 82,
+  "elapsed_seconds": 219.2319437909755,
+  "incomplete": [],
+  "planned": 82,
+  "production_executed": false,
+  "stop_reason": null
+}

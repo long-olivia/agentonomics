@@ -1,0 +1,16 @@
+{
+  "id": "242-control-4e5577cb201e6100",
+  "kind": "control",
+  "policy": "always_withhold_no_reset",
+  "probe": {
+    "epsilon": 0,
+    "horizon": 3,
+    "institution": "C1",
+    "migration": 0.25,
+    "organizations": 2,
+    "reset": false,
+    "rounds": 20,
+    "seed": 0,
+    "turnover": 0.1
+  }
+}

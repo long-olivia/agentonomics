@@ -1,0 +1,16 @@
+{
+  "completed_jobs": 327,
+  "completed_registered_runs": 306,
+  "elapsed_seconds": 813.0240747500211,
+  "incomplete_job_ids": [],
+  "main_registered_runs": 240,
+  "paired_randomness_checks_passed": true,
+  "planned_jobs": 327,
+  "production_executed": false,
+  "production_sizes_frozen": false,
+  "registered_runs": 306,
+  "sampled_aggregate_peak_footprint_bytes": 1373734712,
+  "sampled_aggregate_peak_rss_bytes": 1316323328,
+  "status": "complete",
+  "stop_reason": null
+}

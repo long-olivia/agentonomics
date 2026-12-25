@@ -1,0 +1,28 @@
+{
+  "all_paired_uniform_fingerprints_verified": true,
+  "allocated_campaign_bytes": 71421952,
+  "cells": 80,
+  "completed_stream_audits": 8000,
+  "failure_records": [],
+  "full_experiment_complete": false,
+  "full_offered_opportunities": 80000000,
+  "independently_seeded_fingerprints": 100,
+  "joint_primary_tests": 26,
+  "manifest_sha256": "dfc44730aba691fee0d6f1003f8a99e6eb96552dfbb495358afec9b170114907",
+  "namespace": "production",
+  "peak_worker_rss_bytes": 65388544,
+  "pointwise_intervals_not_simultaneous": true,
+  "primary_complete": true,
+  "primary_offered_opportunities": 64000000,
+  "production_gzip_bytes": 36104431,
+  "replications": 100,
+  "runs": 8000,
+  "secondary_executed": false,
+  "secondary_scope_unchanged": true,
+  "summed_run_and_audit_seconds": 8372.888131318963,
+  "transient_offered_opportunities": 16000000,
+  "unsupported_secondary": [
+    "organizational reset optimizer",
+    "simultaneous all-worker replacement pulse"
+  ]
+}

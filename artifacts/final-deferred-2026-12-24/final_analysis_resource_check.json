@@ -1,0 +1,13 @@
+{
+  "all_statistical_outputs_byte_identical": true,
+  "core_result_hashes": {
+    "all_cell_outcomes.csv": "a7db5a6589e2f80afb14ac87ae1d58694b2d19ef46b7a29f2d96d4c20a40111c",
+    "all_cell_outcomes.json": "587dbef7b5eb541b48217820e69205a641024847087aaec358f909de587f65d9",
+    "all_paired_comparisons.csv": "689000a47c4dd511742f1293b2e82f1b4ed07db21be2ae1b66a3fe22c052b996",
+    "all_paired_comparisons.json": "0974fd6df2c658911ff4e01af1a2907988d2b4537db97fa6544eee9ce0fef4e0"
+  },
+  "memory_ceiling_bytes": 2147483648,
+  "peak_analysis_plus_monitor_footprint_bytes": 380011672,
+  "peak_analysis_plus_monitor_rss_bytes": 393691136,
+  "seconds": 3.112980875011999
+}

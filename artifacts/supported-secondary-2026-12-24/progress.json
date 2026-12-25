@@ -1,0 +1,13 @@
+{
+  "allocated_including_primary": 231948288,
+  "analysis_complete": true,
+  "completed_at_utc": "2026-12-25T00:58:11.711944+00:00",
+  "full_experiment_complete": false,
+  "invocation_seconds": 16881.561172457994,
+  "new_complete": 12400,
+  "peak_aggregate_footprint": 74122152,
+  "peak_aggregate_rss": 87654400,
+  "reused_primary": 1000,
+  "status": "supported_secondary_complete",
+  "unique_complete": 13400
+}

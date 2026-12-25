@@ -1,0 +1,1298 @@
+[
+  {
+    "calls": 1,
+    "cumulative_seconds": 0.6659545,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "run",
+    "line": 195,
+    "primitive_calls": 1,
+    "self_seconds": 0.00010821700000000001
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.6652460400000001,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "_opportunity",
+    "line": 222,
+    "primitive_calls": 40,
+    "self_seconds": 0.000544946
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.655740835,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/policies.py",
+    "function": "choose_policy",
+    "line": 30,
+    "primitive_calls": 40,
+    "self_seconds": 0.000117498
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.655563964,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/pilot.py",
+    "function": "solve",
+    "line": 209,
+    "primitive_calls": 40,
+    "self_seconds": 0.000189998
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.6541437920000001,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "solve",
+    "line": 304,
+    "primitive_calls": 40,
+    "self_seconds": 5.317e-05
+  },
+  {
+    "calls": 3914,
+    "cumulative_seconds": 0.653943915,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/pilot.py",
+    "function": "expand",
+    "line": 195,
+    "primitive_calls": 38,
+    "self_seconds": 0.0033452670000000003
+  },
+  {
+    "calls": 3914,
+    "cumulative_seconds": 0.653641624,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "_solve_uncached",
+    "line": 324,
+    "primitive_calls": 38,
+    "self_seconds": 0.018176761
+  },
+  {
+    "calls": 14888,
+    "cumulative_seconds": 0.6509004070000001,
+    "file": "~",
+    "function": "<built-in method math.fsum>",
+    "line": 0,
+    "primitive_calls": 152,
+    "self_seconds": 0.004510009000000001
+  },
+  {
+    "calls": 4752,
+    "cumulative_seconds": 0.650821795,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 335,
+    "primitive_calls": 304,
+    "self_seconds": 0.001583339
+  },
+  {
+    "calls": 4400,
+    "cumulative_seconds": 0.64701587,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "_continuation",
+    "line": 317,
+    "primitive_calls": 152,
+    "self_seconds": 0.0019098280000000001
+  },
+  {
+    "calls": 12512,
+    "cumulative_seconds": 0.626341288,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 321,
+    "primitive_calls": 752,
+    "self_seconds": 0.006732793000000001
+  },
+  {
+    "calls": 35248,
+    "cumulative_seconds": 0.379113123,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/dataclasses.py",
+    "function": "replace",
+    "line": 1580,
+    "primitive_calls": 35248,
+    "self_seconds": 0.015627583
+  },
+  {
+    "calls": 35248,
+    "cumulative_seconds": 0.35370011700000004,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/dataclasses.py",
+    "function": "_replace",
+    "line": 1599,
+    "primitive_calls": 35248,
+    "self_seconds": 0.035357586
+  },
+  {
+    "calls": 2504,
+    "cumulative_seconds": 0.335038641,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "future_branches",
+    "line": 234,
+    "primitive_calls": 2504,
+    "self_seconds": 0.012189931000000001
+  },
+  {
+    "calls": 18850,
+    "cumulative_seconds": 0.26115503,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "__post_init__",
+    "line": 117,
+    "primitive_calls": 18850,
+    "self_seconds": 0.031355132
+  },
+  {
+    "calls": 13930,
+    "cumulative_seconds": 0.233431828,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "_worker",
+    "line": 167,
+    "primitive_calls": 13930,
+    "self_seconds": 0.004606579
+  },
+  {
+    "calls": 8922,
+    "cumulative_seconds": 0.21182599600000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "reset_agent",
+    "line": 170,
+    "primitive_calls": 8922,
+    "self_seconds": 0.008280304
+  },
+  {
+    "calls": 204316,
+    "cumulative_seconds": 0.21161435,
+    "file": "~",
+    "function": "<built-in method builtins.sum>",
+    "line": 0,
+    "primitive_calls": 53516,
+    "self_seconds": 0.080095445
+  },
+  {
+    "calls": 83228,
+    "cumulative_seconds": 0.18604034,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "portable",
+    "line": 99,
+    "primitive_calls": 83228,
+    "self_seconds": 0.047809953
+  },
+  {
+    "calls": 5008,
+    "cumulative_seconds": 0.105079459,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "move",
+    "line": 174,
+    "primitive_calls": 5008,
+    "self_seconds": 0.002089282
+  },
+  {
+    "calls": 56550,
+    "cumulative_seconds": 0.096271965,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 126,
+    "primitive_calls": 56550,
+    "self_seconds": 0.009025353
+  },
+  {
+    "calls": 56550,
+    "cumulative_seconds": 0.089679478,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 127,
+    "primitive_calls": 56550,
+    "self_seconds": 0.008552202
+  },
+  {
+    "calls": 23978,
+    "cumulative_seconds": 0.063915395,
+    "file": "<string>",
+    "function": "__hash__",
+    "line": 24,
+    "primitive_calls": 23978,
+    "self_seconds": 0.004475987
+  },
+  {
+    "calls": 191824,
+    "cumulative_seconds": 0.059439408000000006,
+    "file": "~",
+    "function": "<built-in method builtins.hash>",
+    "line": 0,
+    "primitive_calls": 23978,
+    "self_seconds": 0.033355574
+  },
+  {
+    "calls": 2376,
+    "cumulative_seconds": 0.056271402000000005,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "record_report",
+    "line": 178,
+    "primitive_calls": 2376,
+    "self_seconds": 0.002508155
+  },
+  {
+    "calls": 25696,
+    "cumulative_seconds": 0.044589464,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "_probability",
+    "line": 18,
+    "primitive_calls": 25696,
+    "self_seconds": 0.005715775
+  },
+  {
+    "calls": 47956,
+    "cumulative_seconds": 0.043626366,
+    "file": "<string>",
+    "function": "__hash__",
+    "line": 23,
+    "primitive_calls": 47956,
+    "self_seconds": 0.008237063000000001
+  },
+  {
+    "calls": 25696,
+    "cumulative_seconds": 0.038873689,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "_amount",
+    "line": 14,
+    "primitive_calls": 25696,
+    "self_seconds": 0.011006679
+  },
+  {
+    "calls": 35566,
+    "cumulative_seconds": 0.033777016,
+    "file": "~",
+    "function": "<built-in method builtins.any>",
+    "line": 0,
+    "primitive_calls": 35566,
+    "self_seconds": 0.014916359
+  },
+  {
+    "calls": 168269,
+    "cumulative_seconds": 0.033179376000000003,
+    "file": "~",
+    "function": "<built-in method builtins.isinstance>",
+    "line": 0,
+    "primitive_calls": 168269,
+    "self_seconds": 0.014960507000000001
+  },
+  {
+    "calls": 7868,
+    "cumulative_seconds": 0.031561633,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "funding_probability",
+    "line": 46,
+    "primitive_calls": 7868,
+    "self_seconds": 0.004174681
+  },
+  {
+    "calls": 14010,
+    "cumulative_seconds": 0.031037293,
+    "file": "~",
+    "function": "<method 'setdefault' of 'dict' objects>",
+    "line": 0,
+    "primitive_calls": 14010,
+    "self_seconds": 0.0032701030000000003
+  },
+  {
+    "calls": 16386,
+    "cumulative_seconds": 0.030294513000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "__post_init__",
+    "line": 93,
+    "primitive_calls": 16386,
+    "self_seconds": 0.011164578000000001
+  },
+  {
+    "calls": 7828,
+    "cumulative_seconds": 0.028495767,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "score",
+    "line": 186,
+    "primitive_calls": 7828,
+    "self_seconds": 0.007302961
+  },
+  {
+    "calls": 7384,
+    "cumulative_seconds": 0.026202667000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "binary_branches",
+    "line": 38,
+    "primitive_calls": 7384,
+    "self_seconds": 0.00552536
+  },
+  {
+    "calls": 106749,
+    "cumulative_seconds": 0.021462420000000003,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "__post_init__",
+    "line": 70,
+    "primitive_calls": 106749,
+    "self_seconds": 0.021462420000000003
+  },
+  {
+    "calls": 25696,
+    "cumulative_seconds": 0.018218869000000002,
+    "file": "<frozen abc>",
+    "function": "__instancecheck__",
+    "line": 117,
+    "primitive_calls": 25696,
+    "self_seconds": 0.004015221
+  },
+  {
+    "calls": 249684,
+    "cumulative_seconds": 0.015142697,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 101,
+    "primitive_calls": 249684,
+    "self_seconds": 0.015142697
+  },
+  {
+    "calls": 26766,
+    "cumulative_seconds": 0.01508216,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 172,
+    "primitive_calls": 26766,
+    "self_seconds": 0.005405257
+  },
+  {
+    "calls": 25696,
+    "cumulative_seconds": 0.014203648000000001,
+    "file": "~",
+    "function": "<built-in method _abc._abc_instancecheck>",
+    "line": 0,
+    "primitive_calls": 25696,
+    "self_seconds": 0.006294953000000001
+  },
+  {
+    "calls": 3914,
+    "cumulative_seconds": 0.012869128,
+    "file": "~",
+    "function": "<method 'add' of 'set' objects>",
+    "line": 0,
+    "primitive_calls": 3914,
+    "self_seconds": 0.0018756390000000001
+  },
+  {
+    "calls": 2376,
+    "cumulative_seconds": 0.012644811,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "report_branches",
+    "line": 57,
+    "primitive_calls": 2376,
+    "self_seconds": 0.0011463130000000001
+  },
+  {
+    "calls": 6731,
+    "cumulative_seconds": 0.011082650000000001,
+    "file": "<string>",
+    "function": "__eq__",
+    "line": 10,
+    "primitive_calls": 6731,
+    "self_seconds": 0.003650407
+  },
+  {
+    "calls": 35248,
+    "cumulative_seconds": 0.009785423000000001,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/dataclasses.py",
+    "function": "_is_dataclass_instance",
+    "line": 1326,
+    "primitive_calls": 35248,
+    "self_seconds": 0.006854422000000001
+  },
+  {
+    "calls": 56550,
+    "cumulative_seconds": 0.009743971,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 119,
+    "primitive_calls": 56550,
+    "self_seconds": 0.007499643
+  },
+  {
+    "calls": 49158,
+    "cumulative_seconds": 0.008690033,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 95,
+    "primitive_calls": 49158,
+    "self_seconds": 0.006675260000000001
+  },
+  {
+    "calls": 25696,
+    "cumulative_seconds": 0.007908695,
+    "file": "<frozen abc>",
+    "function": "__subclasscheck__",
+    "line": 121,
+    "primitive_calls": 25696,
+    "self_seconds": 0.004192696
+  },
+  {
+    "calls": 12512,
+    "cumulative_seconds": 0.007702652000000001,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 257,
+    "primitive_calls": 12512,
+    "self_seconds": 0.004045517
+  },
+  {
+    "calls": 19776,
+    "cumulative_seconds": 0.007525523,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 41,
+    "primitive_calls": 19776,
+    "self_seconds": 0.004511792000000001
+  },
+  {
+    "calls": 87972,
+    "cumulative_seconds": 0.0075107590000000005,
+    "file": "~",
+    "function": "<built-in method builtins.getattr>",
+    "line": 0,
+    "primitive_calls": 87972,
+    "self_seconds": 0.0075107590000000005
+  },
+  {
+    "calls": 98046,
+    "cumulative_seconds": 0.0074614650000000005,
+    "file": "~",
+    "function": "<built-in method builtins.len>",
+    "line": 0,
+    "primitive_calls": 98046,
+    "self_seconds": 0.0074614650000000005
+  },
+  {
+    "calls": 35236,
+    "cumulative_seconds": 0.005134638,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "_index",
+    "line": 25,
+    "primitive_calls": 35236,
+    "self_seconds": 0.005134638
+  },
+  {
+    "calls": 5477,
+    "cumulative_seconds": 0.005073326,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "add",
+    "line": 77,
+    "primitive_calls": 5477,
+    "self_seconds": 0.002147991
+  },
+  {
+    "calls": 25696,
+    "cumulative_seconds": 0.003715999,
+    "file": "~",
+    "function": "<built-in method _abc._abc_subclasscheck>",
+    "line": 0,
+    "primitive_calls": 25696,
+    "self_seconds": 0.003715999
+  },
+  {
+    "calls": 35248,
+    "cumulative_seconds": 0.00347544,
+    "file": "~",
+    "function": "<method 'values' of 'dict' objects>",
+    "line": 0,
+    "primitive_calls": 35248,
+    "self_seconds": 0.00347544
+  },
+  {
+    "calls": 28535,
+    "cumulative_seconds": 0.0030668640000000003,
+    "file": "<string>",
+    "function": "__eq__",
+    "line": 9,
+    "primitive_calls": 28535,
+    "self_seconds": 0.0030668640000000003
+  },
+  {
+    "calls": 35248,
+    "cumulative_seconds": 0.0029310010000000004,
+    "file": "~",
+    "function": "<built-in method builtins.hasattr>",
+    "line": 0,
+    "primitive_calls": 35248,
+    "self_seconds": 0.0029310010000000004
+  },
+  {
+    "calls": 3994,
+    "cumulative_seconds": 0.002822274,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/pilot.py",
+    "function": "entry",
+    "line": 190,
+    "primitive_calls": 3994,
+    "self_seconds": 0.001943342
+  },
+  {
+    "calls": 33644,
+    "cumulative_seconds": 0.002586872,
+    "file": "~",
+    "function": "<built-in method math.isfinite>",
+    "line": 0,
+    "primitive_calls": 33644,
+    "self_seconds": 0.002586872
+  },
+  {
+    "calls": 15656,
+    "cumulative_seconds": 0.00251184,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "score",
+    "line": 82,
+    "primitive_calls": 15656,
+    "self_seconds": 0.00251184
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.002126793,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "from_market",
+    "line": 130,
+    "primitive_calls": 40,
+    "self_seconds": 0.00043666800000000003
+  },
+  {
+    "calls": 18080,
+    "cumulative_seconds": 0.0021079370000000003,
+    "file": "~",
+    "function": "<method 'append' of 'list' objects>",
+    "line": 0,
+    "primitive_calls": 18080,
+    "self_seconds": 0.0021079370000000003
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.0016736680000000001,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "record_outcome",
+    "line": 233,
+    "primitive_calls": 40,
+    "self_seconds": 8.149800000000001e-05
+  },
+  {
+    "calls": 15656,
+    "cumulative_seconds": 0.0016452410000000002,
+    "file": "~",
+    "function": "<method 'get' of 'dict' objects>",
+    "line": 0,
+    "primitive_calls": 15656,
+    "self_seconds": 0.0016452410000000002
+  },
+  {
+    "calls": 240,
+    "cumulative_seconds": 0.0013885890000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "<genexpr>",
+    "line": 228,
+    "primitive_calls": 240,
+    "self_seconds": 6.2122e-05
+  },
+  {
+    "calls": 241,
+    "cumulative_seconds": 0.0013442080000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/randomness.py",
+    "function": "_digest",
+    "line": 54,
+    "primitive_calls": 241,
+    "self_seconds": 0.000270864
+  },
+  {
+    "calls": 200,
+    "cumulative_seconds": 0.001326467,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/randomness.py",
+    "function": "uniform",
+    "line": 61,
+    "primitive_calls": 200,
+    "self_seconds": 0.00020130900000000002
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 0.0011912110000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/reputation.py",
+    "function": "observe",
+    "line": 64,
+    "primitive_calls": 80,
+    "self_seconds": 0.0002199
+  },
+  {
+    "calls": 281,
+    "cumulative_seconds": 0.001143837,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/__init__.py",
+    "function": "dumps",
+    "line": 183,
+    "primitive_calls": 281,
+    "self_seconds": 0.000259837
+  },
+  {
+    "calls": 76,
+    "cumulative_seconds": 0.001085583,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "__post_init__",
+    "line": 142,
+    "primitive_calls": 76,
+    "self_seconds": 0.000524891
+  },
+  {
+    "calls": 160,
+    "cumulative_seconds": 0.000841919,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/reputation.py",
+    "function": "summary",
+    "line": 86,
+    "primitive_calls": 160,
+    "self_seconds": 0.00034101700000000005
+  },
+  {
+    "calls": 281,
+    "cumulative_seconds": 0.000833122,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/encoder.py",
+    "function": "encode",
+    "line": 183,
+    "primitive_calls": 281,
+    "self_seconds": 0.00021630300000000002
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.0005577900000000001,
+    "file": "~",
+    "function": "<method 'flush' of '_io.TextIOWrapper' objects>",
+    "line": 0,
+    "primitive_calls": 40,
+    "self_seconds": 0.0005577900000000001
+  },
+  {
+    "calls": 20,
+    "cumulative_seconds": 0.000554625,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "commit_round",
+    "line": 260,
+    "primitive_calls": 20,
+    "self_seconds": 1.3916e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.00053321,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "__post_init__",
+    "line": 92,
+    "primitive_calls": 40,
+    "self_seconds": 8.1666e-05
+  },
+  {
+    "calls": 281,
+    "cumulative_seconds": 0.000530788,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/encoder.py",
+    "function": "iterencode",
+    "line": 205,
+    "primitive_calls": 281,
+    "self_seconds": 0.000530788
+  },
+  {
+    "calls": 60,
+    "cumulative_seconds": 0.0005305840000000001,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "__post_init__",
+    "line": 108,
+    "primitive_calls": 60,
+    "self_seconds": 0.000147254
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.000507705,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "stage",
+    "line": 118,
+    "primitive_calls": 40,
+    "self_seconds": 1.5876000000000002e-05
+  },
+  {
+    "calls": 15,
+    "cumulative_seconds": 0.000449293,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "migrate",
+    "line": 197,
+    "primitive_calls": 15,
+    "self_seconds": 1.7919000000000002e-05
+  },
+  {
+    "calls": 200,
+    "cumulative_seconds": 0.00043578700000000003,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "_uniform",
+    "line": 77,
+    "primitive_calls": 200,
+    "self_seconds": 5.5707e-05
+  },
+  {
+    "calls": 41,
+    "cumulative_seconds": 0.000400627,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/randomness.py",
+    "function": "opaque_identifier",
+    "line": 67,
+    "primitive_calls": 41,
+    "self_seconds": 3.4752e-05
+  },
+  {
+    "calls": 809,
+    "cumulative_seconds": 0.000384313,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "_identifier",
+    "line": 14,
+    "primitive_calls": 809,
+    "self_seconds": 0.000253492
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.00035537700000000004,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "settle_opportunity",
+    "line": 179,
+    "primitive_calls": 40,
+    "self_seconds": 9.3152e-05
+  },
+  {
+    "calls": 3994,
+    "cumulative_seconds": 0.00033848600000000004,
+    "file": "~",
+    "function": "<built-in method builtins.id>",
+    "line": 0,
+    "primitive_calls": 3994,
+    "self_seconds": 0.00033848600000000004
+  },
+  {
+    "calls": 16,
+    "cumulative_seconds": 0.000323749,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "_with_worker",
+    "line": 192,
+    "primitive_calls": 16,
+    "self_seconds": 2.3714e-05
+  },
+  {
+    "calls": 2544,
+    "cumulative_seconds": 0.000318855,
+    "file": "~",
+    "function": "<method 'items' of 'dict' objects>",
+    "line": 0,
+    "primitive_calls": 2544,
+    "self_seconds": 0.000318855
+  },
+  {
+    "calls": 120,
+    "cumulative_seconds": 0.00025470500000000004,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 163,
+    "primitive_calls": 120,
+    "self_seconds": 4.5332000000000006e-05
+  },
+  {
+    "calls": 1300,
+    "cumulative_seconds": 0.000240279,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "<genexpr>",
+    "line": 112,
+    "primitive_calls": 1300,
+    "self_seconds": 0.00018117600000000001
+  },
+  {
+    "calls": 256,
+    "cumulative_seconds": 0.000230344,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "worker",
+    "line": 185,
+    "primitive_calls": 256,
+    "self_seconds": 0.000101743
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.00022679200000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "settle_transaction",
+    "line": 97,
+    "primitive_calls": 40,
+    "self_seconds": 0.00010108300000000001
+  },
+  {
+    "calls": 1238,
+    "cumulative_seconds": 0.00018672800000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/reputation.py",
+    "function": "<genexpr>",
+    "line": 87,
+    "primitive_calls": 1238,
+    "self_seconds": 0.00018672800000000002
+  },
+  {
+    "calls": 20,
+    "cumulative_seconds": 0.000182124,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "commit",
+    "line": 121,
+    "primitive_calls": 20,
+    "self_seconds": 1.0246e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.00015337600000000002,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "__post_init__",
+    "line": 89,
+    "primitive_calls": 40,
+    "self_seconds": 6.0916000000000004e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.000143127,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/pilot.py",
+    "function": "high_water_rss",
+    "line": 131,
+    "primitive_calls": 40,
+    "self_seconds": 2.1955000000000002e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.00012117200000000001,
+    "file": "~",
+    "function": "<built-in method resource.getrusage>",
+    "line": 0,
+    "primitive_calls": 40,
+    "self_seconds": 0.00012117200000000001
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 0.00011729100000000001,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "cache_info",
+    "line": 311,
+    "primitive_calls": 80,
+    "self_seconds": 2.8711000000000003e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 0.00011545500000000001,
+    "file": "<string>",
+    "function": "__init__",
+    "line": 2,
+    "primitive_calls": 40,
+    "self_seconds": 0.00011545500000000001
+  },
+  {
+    "calls": 241,
+    "cumulative_seconds": 0.00011495400000000001,
+    "file": "~",
+    "function": "<method 'digest' of '_hashlib.HASH' objects>",
+    "line": 0,
+    "primitive_calls": 241,
+    "self_seconds": 0.00011495400000000001
+  },
+  {
+    "calls": 336,
+    "cumulative_seconds": 0.00011192600000000001,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/enum.py",
+    "function": "__get__",
+    "line": 199,
+    "primitive_calls": 336,
+    "self_seconds": 7.665100000000001e-05
+  },
+  {
+    "calls": 1532,
+    "cumulative_seconds": 9.7774e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "<genexpr>",
+    "line": 175,
+    "primitive_calls": 1532,
+    "self_seconds": 9.7774e-05
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 9.3669e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "__post_init__",
+    "line": 155,
+    "primitive_calls": 80,
+    "self_seconds": 3.5212e-05
+  },
+  {
+    "calls": 176,
+    "cumulative_seconds": 9.0623e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "<genexpr>",
+    "line": 277,
+    "primitive_calls": 176,
+    "self_seconds": 4.2492000000000006e-05
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 8.858000000000001e-05,
+    "file": "~",
+    "function": "<method 'cache_info' of 'functools._lru_cache_wrapper' objects>",
+    "line": 0,
+    "primitive_calls": 80,
+    "self_seconds": 5.0574e-05
+  },
+  {
+    "calls": 241,
+    "cumulative_seconds": 8.3836e-05,
+    "file": "~",
+    "function": "<built-in method _hashlib.openssl_sha256>",
+    "line": 0,
+    "primitive_calls": 241,
+    "self_seconds": 8.3836e-05
+  },
+  {
+    "calls": 809,
+    "cumulative_seconds": 8.3793e-05,
+    "file": "~",
+    "function": "<method 'strip' of 'str' objects>",
+    "line": 0,
+    "primitive_calls": 809,
+    "self_seconds": 8.3793e-05
+  },
+  {
+    "calls": 1238,
+    "cumulative_seconds": 8.266500000000001e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/reputation.py",
+    "function": "<genexpr>",
+    "line": 93,
+    "primitive_calls": 1238,
+    "self_seconds": 8.266500000000001e-05
+  },
+  {
+    "calls": 120,
+    "cumulative_seconds": 7.0752e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "_service_action",
+    "line": 32,
+    "primitive_calls": 120,
+    "self_seconds": 4.5326000000000006e-05
+  },
+  {
+    "calls": 397,
+    "cumulative_seconds": 6.9967e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "<genexpr>",
+    "line": 155,
+    "primitive_calls": 397,
+    "self_seconds": 5.4269000000000005e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 6.3168e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/randomness.py",
+    "function": "__post_init__",
+    "line": 32,
+    "primitive_calls": 40,
+    "self_seconds": 2.2917e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 6.2709e-05,
+    "file": "~",
+    "function": "<built-in method builtins.all>",
+    "line": 0,
+    "primitive_calls": 40,
+    "self_seconds": 2.5792000000000003e-05
+  },
+  {
+    "calls": 480,
+    "cumulative_seconds": 5.530500000000001e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "_boolean",
+    "line": 27,
+    "primitive_calls": 480,
+    "self_seconds": 5.530500000000001e-05
+  },
+  {
+    "calls": 281,
+    "cumulative_seconds": 5.0878e-05,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/json/encoder.py",
+    "function": "__init__",
+    "line": 105,
+    "primitive_calls": 281,
+    "self_seconds": 5.0878e-05
+  },
+  {
+    "calls": 16,
+    "cumulative_seconds": 4.7999000000000006e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "__post_init__",
+    "line": 41,
+    "primitive_calls": 16,
+    "self_seconds": 1.7494000000000002e-05
+  },
+  {
+    "calls": 1,
+    "cumulative_seconds": 4.1708e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "replace_agent",
+    "line": 207,
+    "primitive_calls": 1,
+    "self_seconds": 4.498e-06
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 4.1203000000000005e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "slot",
+    "line": 34,
+    "primitive_calls": 40,
+    "self_seconds": 3.1662e-05
+  },
+  {
+    "calls": 241,
+    "cumulative_seconds": 3.9574000000000004e-05,
+    "file": "~",
+    "function": "<method 'encode' of 'str' objects>",
+    "line": 0,
+    "primitive_calls": 241,
+    "self_seconds": 3.9574000000000004e-05
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 3.8006e-05,
+    "file": "<string>",
+    "function": "<lambda>",
+    "line": 1,
+    "primitive_calls": 80,
+    "self_seconds": 2.2380000000000003e-05
+  },
+  {
+    "calls": 200,
+    "cumulative_seconds": 3.7864e-05,
+    "file": "~",
+    "function": "<built-in method from_bytes>",
+    "line": 0,
+    "primitive_calls": 200,
+    "self_seconds": 3.7864e-05
+  },
+  {
+    "calls": 160,
+    "cumulative_seconds": 3.6917e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "<genexpr>",
+    "line": 124,
+    "primitive_calls": 160,
+    "self_seconds": 2.8747e-05
+  },
+  {
+    "calls": 281,
+    "cumulative_seconds": 3.6699e-05,
+    "file": "~",
+    "function": "<method 'join' of 'str' objects>",
+    "line": 0,
+    "primitive_calls": 281,
+    "self_seconds": 3.6699e-05
+  },
+  {
+    "calls": 336,
+    "cumulative_seconds": 3.5275000000000004e-05,
+    "file": "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/enum.py",
+    "function": "value",
+    "line": 1337,
+    "primitive_calls": 336,
+    "self_seconds": 3.5275000000000004e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 3.017e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "__post_init__",
+    "line": 142,
+    "primitive_calls": 40,
+    "self_seconds": 1.8627e-05
+  },
+  {
+    "calls": 157,
+    "cumulative_seconds": 2.5243000000000002e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "_round",
+    "line": 21,
+    "primitive_calls": 157,
+    "self_seconds": 2.5243000000000002e-05
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 2.3002e-05,
+    "file": "~",
+    "function": "<built-in method builtins.next>",
+    "line": 0,
+    "primitive_calls": 40,
+    "self_seconds": 1.3708000000000002e-05
+  },
+  {
+    "calls": 1,
+    "cumulative_seconds": 1.5792e-05,
+    "file": "~",
+    "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+    "line": 0,
+    "primitive_calls": 1,
+    "self_seconds": 1.5792e-05
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 1.5626000000000003e-05,
+    "file": "~",
+    "function": "<built-in method __new__ of type object at 0x1021dc058>",
+    "line": 0,
+    "primitive_calls": 80,
+    "self_seconds": 1.5626000000000003e-05
+  },
+  {
+    "calls": 145,
+    "cumulative_seconds": 1.1628000000000001e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "<genexpr>",
+    "line": 177,
+    "primitive_calls": 145,
+    "self_seconds": 1.1628000000000001e-05
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 1.037e-05,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "<genexpr>",
+    "line": 193,
+    "primitive_calls": 80,
+    "self_seconds": 1.037e-05
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 1.0043e-05,
+    "file": "~",
+    "function": "<built-in method time.perf_counter>",
+    "line": 0,
+    "primitive_calls": 80,
+    "self_seconds": 1.0043e-05
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 9.585e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "organization_payoff",
+    "line": 88,
+    "primitive_calls": 80,
+    "self_seconds": 9.585e-06
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 9.541e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "buyer_payoff",
+    "line": 84,
+    "primitive_calls": 80,
+    "self_seconds": 9.541e-06
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 9.294000000000001e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/policies.py",
+    "function": "<genexpr>",
+    "line": 56,
+    "primitive_calls": 40,
+    "self_seconds": 9.294000000000001e-06
+  },
+  {
+    "calls": 80,
+    "cumulative_seconds": 9.292e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/economics.py",
+    "function": "welfare",
+    "line": 92,
+    "primitive_calls": 80,
+    "self_seconds": 9.292e-06
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 9.041e-06,
+    "file": "~",
+    "function": "<method 'write' of '_io.TextIOWrapper' objects>",
+    "line": 0,
+    "primitive_calls": 40,
+    "self_seconds": 9.041e-06
+  },
+  {
+    "calls": 41,
+    "cumulative_seconds": 8.789e-06,
+    "file": "~",
+    "function": "<method 'hex' of 'bytes' objects>",
+    "line": 0,
+    "primitive_calls": 41,
+    "self_seconds": 8.789e-06
+  },
+  {
+    "calls": 40,
+    "cumulative_seconds": 7.752e-06,
+    "file": "~",
+    "function": "<method 'index' of 'tuple' objects>",
+    "line": 0,
+    "primitive_calls": 40,
+    "self_seconds": 7.752e-06
+  },
+  {
+    "calls": 1,
+    "cumulative_seconds": 7.125e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "_validate_initial",
+    "line": 179,
+    "primitive_calls": 1,
+    "self_seconds": 5.749e-06
+  },
+  {
+    "calls": 60,
+    "cumulative_seconds": 6.749e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "<genexpr>",
+    "line": 216,
+    "primitive_calls": 60,
+    "self_seconds": 6.749e-06
+  },
+  {
+    "calls": 60,
+    "cumulative_seconds": 6.212e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/planning.py",
+    "function": "<genexpr>",
+    "line": 149,
+    "primitive_calls": 60,
+    "self_seconds": 6.212e-06
+  },
+  {
+    "calls": 30,
+    "cumulative_seconds": 5.586e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "<genexpr>",
+    "line": 235,
+    "primitive_calls": 30,
+    "self_seconds": 5.586e-06
+  },
+  {
+    "calls": 15,
+    "cumulative_seconds": 2.4560000000000003e-06,
+    "file": "~",
+    "function": "<built-in method math.floor>",
+    "line": 0,
+    "primitive_calls": 15,
+    "self_seconds": 2.4560000000000003e-06
+  },
+  {
+    "calls": 1,
+    "cumulative_seconds": 1.667e-06,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "__post_init__",
+    "line": 60,
+    "primitive_calls": 1,
+    "self_seconds": 1.416e-06
+  },
+  {
+    "calls": 5,
+    "cumulative_seconds": 6.26e-07,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/market.py",
+    "function": "<genexpr>",
+    "line": 224,
+    "primitive_calls": 5,
+    "self_seconds": 6.26e-07
+  },
+  {
+    "calls": 1,
+    "cumulative_seconds": 1.67e-07,
+    "file": "/Users/olivialong/Documents/GitHub/agentonomics/agentonomics/runner.py",
+    "function": "<genexpr>",
+    "line": 184,
+    "primitive_calls": 1,
+    "self_seconds": 1.67e-07
+  }
+]

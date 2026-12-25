@@ -1,0 +1,49 @@
+{
+  "cache": {
+    "currsize": 2712,
+    "hits": 4352,
+    "maxsize": null,
+    "misses": 2712
+  },
+  "current_memory_bytes": [
+    31571968,
+    19890632
+  ],
+  "distinct_compact_states": 2235,
+  "gzip_bytes": 11952,
+  "h3_h5_action_differences": 0,
+  "h3_h5_same_state_comparisons": 0,
+  "h3_h5_value_gap_max": 0,
+  "initial_prefix_digest": "3f843ad59e774186499e5a7819d6eaa6990bb5ef260b2fb6fcaaa6760f79790a",
+  "invariants_passed": true,
+  "job": {
+    "id": "250-replay-a412cb31776c1f9b",
+    "kind": "replay",
+    "policy": "organizational_optimizer",
+    "probe": {
+      "epsilon": 0,
+      "horizon": 3,
+      "institution": "C2",
+      "migration": 0.25,
+      "organizations": 2,
+      "reset": true,
+      "rounds": 20,
+      "seed": 0,
+      "turnover": 0.1
+    }
+  },
+  "main_run_seconds_excluding_shadow": 0.12490350002190098,
+  "opportunities": 40,
+  "outcome_digest": "b0b992cd1a88800215b0bd87c80584ac28b555d819152fe897c77c62598e6d8c",
+  "paired_prefix_draw_digest": "02dcd4c1815fe995df281bc169445daf3cac52f4b8068160faa75acbd78f0b18",
+  "peak_rss_bytes": 31571968,
+  "planner_seconds": 0.11967300018295646,
+  "raw_json_bytes": 101721,
+  "reports": 40,
+  "run_seconds": 0.12490350002190098,
+  "shadow_h3_seconds": 0.0,
+  "state_depth_expansions": 2712,
+  "status": "complete",
+  "validation_seconds": 4.6042026951909065e-05,
+  "worker_total_seconds": 0.12753108300967142
+}

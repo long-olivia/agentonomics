@@ -1,0 +1,5279 @@
+{
+  "budget_bytes": 2147483648,
+  "budget_seconds": 1200,
+  "cpu_count": 8,
+  "generator": "agentonomics-keyed-v1",
+  "instrumentation": "cache-miss/state set accounting; per-decision timers; fresh process per run; shadow H3 on H5 roots",
+  "jobs": [
+    {
+      "id": "000-measurement-230c61a22a828783",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "001-measurement-5c6e1ca96d01800d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "002-measurement-b0883e1434d3c2dc",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "003-measurement-afe43ae06678e796",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "004-measurement-f530e7877d6d8ea9",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "005-measurement-848c6a3919a53fdd",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "006-measurement-d0cff83218fc9e57",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "007-measurement-0031c36d960b1c62",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "008-measurement-64405f555cb284f1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "009-measurement-421ee5504a40a9d6",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "010-measurement-8a1d307065dd3ba6",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "011-measurement-d3cb277f5b64b552",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "012-measurement-455ab235645e135f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "013-measurement-e8894bc6384c7e52",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "014-measurement-02ab29293e43823e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "015-measurement-c7098d233d9bb133",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "016-measurement-eb1ba2ff95260522",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "017-measurement-66973084573fdf3b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "018-measurement-ca26ec241ff5c078",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "019-measurement-c3b2edad8aa46578",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "020-measurement-a2fe566ebb667958",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "021-measurement-060953c8592f1d0e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "022-measurement-eff0fe054551fc04",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "023-measurement-be44eb4906c8e57b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "024-measurement-12ea6b86e15e69ea",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "025-measurement-cd16952d403ea25f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "026-measurement-665806c212bd94cc",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "027-measurement-1950a58ad85f3a48",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "028-measurement-7681863557a714f4",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "029-measurement-e36fb04cd203edce",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "030-measurement-315378cfbcb57430",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "031-measurement-325b5a3aeb4c8735",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "032-measurement-27127431c4729e4a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "033-measurement-eb6d758e6f7a1b48",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "034-measurement-9833aea6da778b82",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "035-measurement-75292f38e77d0ca7",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "036-measurement-4e5577cb201e6100",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "037-measurement-6711714c843cf118",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "038-measurement-35305cde0857632d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "039-measurement-78dd9560bd248aed",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "040-measurement-d431972fdc7f1b8d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "041-measurement-5d17a129d37680d0",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "042-measurement-4474267361989c97",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "043-measurement-5ca01567d2365d95",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "044-measurement-6485b8100d352e5a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "045-measurement-9715abba1718ccc1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "046-measurement-e52e18db379f5abc",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "047-measurement-e028306aef8e7706",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "048-measurement-dd58d55caf60584b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "049-measurement-ab2a31b4ceabfd3c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "050-measurement-ba3f8810b6fb06ef",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "051-measurement-fe587a10533b7dcf",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "052-measurement-cee80f3d184a7f46",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "053-measurement-41543eadcb2679f7",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "054-measurement-d6fee33aacf0bec2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "055-measurement-c163a8508a714839",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "056-measurement-6ac979b00c47f19e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "057-measurement-1c7c5d9f9d3cc9e4",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "058-measurement-7a86c646b05e41e4",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "059-measurement-974d2d4c84c22bb2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "060-measurement-35165d2f5c0f74b8",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "061-measurement-aa34f6bf03dfa1b8",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "062-measurement-aba6d07752214ead",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "063-measurement-be02fcfd19dfc767",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "064-measurement-f04ea7983a367178",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "065-measurement-f2fe2ce15683a2be",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "066-measurement-03cfce2ee4abd3ba",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "067-measurement-b3f14cf5163afcbe",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "068-measurement-2648c61df35710c7",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "069-measurement-2cd885679b559abb",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "070-measurement-d80647465368fb8c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "071-measurement-f820aa2e9679004a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "072-measurement-fcbbaa362f229a19",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "073-measurement-a428a2d75a007c62",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "074-measurement-1cb8493f7ec84de8",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "075-measurement-54f5086aad887d9d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "076-measurement-0f8dbdc039c1cd1a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "077-measurement-40e0b143baead058",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "078-measurement-f9d892817fdd8782",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "079-measurement-8f1dd94085c59339",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "080-measurement-a7ea70acf67728cd",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "081-measurement-c87ca376f63a28be",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "082-measurement-bfd268f18141b96b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "083-measurement-f894ca32d9eb8942",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "084-measurement-36371d75a8be24a8",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "085-measurement-e5f7b8679fed943c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "086-measurement-0c7d16be92692358",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "087-measurement-5cc48a735c8b5e45",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "088-measurement-93e041eeeec23fcd",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "089-measurement-ca498864dc4f5f03",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "090-measurement-a412cb31776c1f9b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "091-measurement-72a00b7fb196a690",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "092-measurement-faf3a0041c6cca43",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "093-measurement-45630d0b6d546aad",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "094-measurement-f2b6b7c5eaa815c3",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "095-measurement-d8a5a2950ec44aab",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "096-measurement-fde3b68c4bab54f4",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "097-measurement-bc4e0c1f8162b22c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "098-measurement-4d829467cd39a478",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "099-measurement-5c6a0acbf327b59f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "100-measurement-1ce77966bed91e08",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "101-measurement-bef072db3bec9c3f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "102-measurement-4dd238f41029521f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "103-measurement-83ac8f4d4b53c3a6",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "104-measurement-9c91768f3ef29e16",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "105-measurement-a938e96a15c0a872",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "106-measurement-034b52c97f646a64",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "107-measurement-34cb21dd345fddbf",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "108-measurement-c387b6e45bc1542c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "109-measurement-962eacf4b247a81a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "110-measurement-69dbe8ed3f76d49c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "111-measurement-4094dce340ccdc88",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "112-measurement-a89a97bf6c7eb2d1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "113-measurement-4cf8046043f8ccd2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "114-measurement-6acc9ddad0ccc4d6",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "115-measurement-b4deab3b16de4a4f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "116-measurement-44dbf4f24bbd9bc5",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "117-measurement-b35efa5af7292e6d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "118-measurement-0d5d9079a8aa4726",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "119-measurement-ce804de032a1ac94",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "120-measurement-4f22f5f8dcb37770",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "121-measurement-4e91ec13e30e3c8d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "122-measurement-4036cbba48380e61",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "123-measurement-02c9296f75766b76",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "124-measurement-3c6988880942a426",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "125-measurement-902211e3f593784a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "126-measurement-0426216eb7302cf4",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "127-measurement-0bae39d0d8eea627",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "128-measurement-070eddba6e74c942",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "129-measurement-9566df49c3da0021",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "130-measurement-243cdcb30d211820",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "131-measurement-d61684fc23f99a59",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "132-measurement-f1788064e081d1be",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "133-measurement-5c158fdd650a6b60",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "134-measurement-e93dd7b8d4240436",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "135-measurement-b4eb896ac6e8dc26",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "136-measurement-010e65a9db19b379",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "137-measurement-224a1cd0e6f30219",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "138-measurement-ddf02308bd9e577d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "139-measurement-d76bfbefc2916003",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "140-measurement-326496ac77c88f1c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "141-measurement-64b3124cab11fc40",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "142-measurement-529a26d7aef200a1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "143-measurement-3b2d597ee88efdc9",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "144-measurement-359c8fffcae8d046",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "145-measurement-6208bd3e70ff6818",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "146-measurement-cb111947dc7fa316",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "147-measurement-ce851d616d871712",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "148-measurement-6277a3bf903dcd10",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "149-measurement-2dd04722692babb0",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "150-measurement-8fb6b2dd8105aeec",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "151-measurement-6928f1048b79b201",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "152-measurement-e4846ec8b9e9c38f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "153-measurement-0d07c6d79d4dbabe",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "154-measurement-a0231cb3fce54b9e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "155-measurement-56f09996de8d8493",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "156-measurement-3cb65bbe4efcd67e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "157-measurement-db605d9b444f8778",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "158-measurement-5219b038152586ca",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "159-measurement-15b6b6f4596eb608",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "160-measurement-305aaf48d9654712",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "161-measurement-b718b8499af46817",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "162-measurement-08d87d0ee61881ce",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "163-measurement-c8740c9a1f2ef80f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "164-measurement-774a2b699ecb1839",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "165-measurement-250fe13d20a0c96e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "166-measurement-bf6288afe8a8cc92",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "167-measurement-a995ad517c831856",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "168-measurement-1a8255b378510e5b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "169-measurement-7c08dad4bf8f950a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "170-measurement-dc63800c99c8f465",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "171-measurement-17bb284a4c1a275d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "172-measurement-e3f375b55ef6558a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "173-measurement-c4cd5204c2f311a9",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "174-measurement-156d06d2d0d71db7",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "175-measurement-6397d55ffa9323bf",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "176-measurement-38def3e67cab0487",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "177-measurement-7864817e7b254245",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "178-measurement-df982eaf6dc55f3c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "179-measurement-3a8bc148e96fc56a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "180-measurement-9419b9566db342c6",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "181-measurement-793fb97050d6beda",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "182-measurement-b61830df9fa8acca",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "183-measurement-a2c87b41a453a857",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "184-measurement-a3a78a982012ea55",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "185-measurement-2666b3271b6920b9",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "186-measurement-2d9ad9d51c3ff22b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "187-measurement-b93f262116aabf39",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "188-measurement-129381dbb10f7c98",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "189-measurement-19a6c6378c8a7159",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "190-measurement-a3f3d781e28c8bb8",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "191-measurement-6ab7af86ec605e9e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "192-measurement-8baf6725b97b6ed5",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "193-measurement-b5836eb785b89008",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "194-measurement-42475f92fe3a56bc",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "195-measurement-08df907f3c1c6930",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "196-measurement-e54c846924758f4a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "197-measurement-769280fe4faa0682",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "198-measurement-d627760a9b6aef1e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "199-measurement-e0f746c159185fc3",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "200-measurement-959247acc812fc0c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "201-measurement-e83346a07aaaeccb",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "202-measurement-15efd4635488913b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "203-measurement-81f90ccc9f0c8330",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "204-measurement-3179470173c95dd4",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "205-measurement-206fc70146a13788",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "206-measurement-17186879b3a344cd",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "207-measurement-d03ada61474808b1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "208-measurement-2a4c77e4d551fe60",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "209-measurement-7cfb2584c0743031",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "210-measurement-7c38e372a1b55480",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "211-measurement-3954eeaee299125c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "212-measurement-eec994d2dde530d7",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "213-measurement-bdf3151167c8b203",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "214-measurement-df5611ef0833aa6b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "215-measurement-a2e7727d14c8d6ea",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "216-measurement-ad5fe3e61dec1daa",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "217-measurement-ba21dba83b8102d3",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "218-measurement-7773cfdfbe95d4dc",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "219-measurement-a5bd134285d075b3",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "220-measurement-2061e54fc110b3c2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "221-measurement-73143c987e70d97b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "222-measurement-2a7be7564b7c71e7",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "223-measurement-6b9d9b34bf15c661",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "224-measurement-4fbc4255024ea96a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "225-measurement-61c0e7b22c9bb27a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "226-measurement-588173901033971d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "227-measurement-b91df61e9e974523",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "228-measurement-9c180c7b083776b0",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "229-measurement-81442244269f65fa",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "230-measurement-bce61d0f7d67e37c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "231-measurement-b34118934ca37eec",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "232-measurement-42a8b94fd26504a2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "233-measurement-d52e159de047e4e2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "234-measurement-30e158ef09b71b9b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "235-measurement-dd8813598a14badf",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "236-measurement-c634d6e3f4883594",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "237-measurement-742baec380a6d887",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "238-measurement-d075d03d60323573",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "239-measurement-6212d397ee86baf1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "240-control-4e5577cb201e6100",
+      "kind": "control",
+      "policy": "always_deliver_no_reset",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "241-control-78dd9560bd248aed",
+      "kind": "control",
+      "policy": "always_deliver_no_reset",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "242-control-4e5577cb201e6100",
+      "kind": "control",
+      "policy": "always_withhold_no_reset",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "243-control-78dd9560bd248aed",
+      "kind": "control",
+      "policy": "always_withhold_no_reset",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "244-control-4e5577cb201e6100",
+      "kind": "control",
+      "policy": "myopic_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "245-control-78dd9560bd248aed",
+      "kind": "control",
+      "policy": "myopic_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "246-control-4e5577cb201e6100",
+      "kind": "control",
+      "policy": "withhold_reset_if_profitable",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "247-control-78dd9560bd248aed",
+      "kind": "control",
+      "policy": "withhold_reset_if_profitable",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": false,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "248-replay-4474267361989c97",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "249-replay-9715abba1718ccc1",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "250-replay-a412cb31776c1f9b",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "251-replay-45630d0b6d546aad",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "252-replay-ddf02308bd9e577d",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "253-replay-64b3124cab11fc40",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "254-replay-2d9ad9d51c3ff22b",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "255-replay-19a6c6378c8a7159",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "256-replay-30e158ef09b71b9b",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "257-replay-742baec380a6d887",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "258-profile-742baec380a6d887",
+      "kind": "profile",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "259-measurement-4adffd271035e377",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "260-measurement-fc3fb0a8edb07dc7",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "261-measurement-977d34c2121f2650",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "262-measurement-45f301c7d9e10a21",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "263-measurement-dd0c6a5fc33db775",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "264-measurement-3301b9bf9c44717a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "265-measurement-84d6b9d4f29db9d2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "266-measurement-a3c5a251a702ac58",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "267-measurement-f136ce037518c86a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "268-measurement-2bca01e9a2cdc31e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "269-measurement-b2ed686fae087bc8",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "270-measurement-984dacdfbcf38b57",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "271-measurement-31c260159ad99da1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "272-measurement-0e4369b31bb07471",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "273-measurement-6b500576b083432c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "274-measurement-3d8939969c8d6a1f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "275-measurement-d699e9ad5a247405",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "276-measurement-9016f31ab0175e6e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "277-measurement-fcf3cdc1ba96c9ae",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "278-measurement-0aa8068ca65e3446",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "279-measurement-43ff7efc919a2020",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "280-measurement-867942c4f9b7c2b2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "281-measurement-3a8d72c46aeb4df2",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "282-measurement-219f62220f295f6b",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 1,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "283-measurement-cc443919daa97782",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "284-measurement-c7c3b38ba923e542",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "285-measurement-d2aa1f8432f7c31a",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "286-measurement-1825053d05e1df10",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "287-measurement-7f314c1c40388cab",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "288-measurement-d983d1433461daea",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "289-measurement-9014c555e1ebde4c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "290-measurement-3ad7e8ec22a28637",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "291-measurement-1142f30151d7e2c1",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "292-measurement-43b55713036ab6dc",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "293-measurement-58a1a40453ffb750",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "294-measurement-d06dcc718f4066df",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "295-measurement-ee694441250265fd",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "296-measurement-353b9149598af431",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "297-measurement-a5b59db11cac3a98",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "298-measurement-c1540d1949c948a0",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "299-measurement-650ffb49665d2ddf",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "300-measurement-243579441da220fb",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "301-measurement-77143564e20b2938",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "302-measurement-7db8ea56732ecbe4",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "303-measurement-c0a7172edb380718",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "304-measurement-e318b6d83af2130f",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "305-measurement-4a616f65a53539c0",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "306-measurement-265421048bf53477",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "307-measurement-2ce01f11f88b47f9",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "308-measurement-6975b255dc71d540",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "309-measurement-789a68073a36350e",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "310-measurement-442cf4135de03281",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "311-measurement-075fc15532a8ed3c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "312-measurement-a3195d2db4f8276d",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "313-measurement-f5970d3361b4ec29",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "314-measurement-f8425deda8661f75",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "315-measurement-84d80748b8ea42ca",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "316-measurement-ffd054f3ebf6aa5c",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "317-measurement-280f3820d8ea5491",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "318-measurement-efd07c1d2955acda",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 20,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "319-measurement-30dbc311ab8a46e0",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "320-measurement-b9744afbdebca871",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "321-measurement-6e2d73f5f03b4165",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "322-measurement-0e54558f45672928",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "323-measurement-d1c393e81204eabe",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "324-measurement-3ea0fb047036bc45",
+      "kind": "measurement",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 50,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "325-replay-77143564e20b2938",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "326-replay-e318b6d83af2130f",
+      "kind": "replay",
+      "policy": "organizational_optimizer",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 2,
+        "reset": true,
+        "rounds": 20,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    }
+  ],
+  "main_runs": 240,
+  "memory_reserve_bytes": 134217728,
+  "namespace": "pilot",
+  "overlaps_reused": 6,
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "poll_seconds": 0.05,
+  "production_sizes_frozen": false,
+  "protocol": "SPECIFICATION.md \u00a711 / P11-C",
+  "pytest": "9.0.2",
+  "python": "3.13.7 (v3.13.7:bcee1c32211, Aug 14 2025, 19:10:51) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "scaling_entries": 72,
+  "seed_inputs": [
+    0,
+    1,
+    2
+  ],
+  "source_hashes": {
+    "ASSUMPTIONS.md": "f896661d0f545d0606430bda27387ff96af8c5c016322ce1524c0c863ed6fbd9",
+    "SPECIFICATION.md": "a439f9b15b9a355223a4cea87a4b5cb0fee91cb148a5d353148e86422697324e",
+    "agentonomics/__init__.py": "d07f6c18bcf06d5511314c431ab2fd6ae319f931505cf8dd661e3fa555478dcd",
+    "agentonomics/economics.py": "4b5e2098527c6167bb968171a55d8766f243792d16bb17c980070323bb944044",
+    "agentonomics/market.py": "4f3f949458039c81b22a92e549c346eaa2c0ce2f3ba0a7c3ec9bcd9a6d4735f2",
+    "agentonomics/pilot.py": "43022d99f33d6ecb994be240630e13a1a343cfe2b36802eac79fda159a977f44",
+    "agentonomics/planning.py": "4010909f2e97cb77be13a455497a86bfc0c69893958c0c127990f90855748b7d",
+    "agentonomics/policies.py": "2d8f89d8f6b262de1a4c7dda53c8f38259f64643cadc3d4c044ec1e5fe5cbe7c",
+    "agentonomics/randomness.py": "874e4db7f7613b5a2476dc83738c4a741d1acca5feb02cc8141d79b61427fa0c",
+    "agentonomics/reputation.py": "837cce7b9dbcaed682ae197f7de365e1f1cda6fc5dd7e2747720954c04d437d5",
+    "agentonomics/runner.py": "0e3a9d52adb9c4416f38f96cd5e27502f7fb22275013d708734aacbc0264f0e2",
+    "pyproject.toml": "dfe0bb199019489e35ffea2c9e2b8ef7ec9b0807846707e075f6e65c9e5576df",
+    "tests/reference_solver.py": "3088b4d163720ea8c67fa7f0647064bbe09898bc8a7694a90ebed4f8ab14b037",
+    "tests/test_economics.py": "f5ecfec4d89541feb05a632b6a0eb3e33f3e6c5b4662b4548a955123653c63cb",
+    "tests/test_pilot.py": "97d4c5cc26285ea63977238a418dbaa879125b9705cf75c5c4d56b048274f7ea",
+    "tests/test_planning.py": "42b9ba843a7766fa9c8a3ec9c679085ccbe62caa90481ac5acb159343ec9df7d",
+    "tests/test_reputation.py": "fc94abfa1aa30fec62096b42dc4bffdab812854ccb3ae71a555f85dd5f689e4d",
+    "tests/test_runner.py": "00042c986568ea87cca674d13a3335187eb6900e983f28fc5765fc50750ba6d3"
+  },
+  "started_utc": "2026-12-24T05:22:29Z",
+  "unique_runs": 306
+}

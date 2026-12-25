@@ -1,0 +1,16 @@
+{
+  "aggregate_peak_footprint_bytes": 1259325192,
+  "aggregate_peak_rss_bytes": 1206779904,
+  "completed": 288,
+  "elapsed_seconds": 814.3678341669729,
+  "incomplete": [],
+  "planned": 288,
+  "production_executed": false,
+  "stop_reason": null,
+  "stream_validation_refresh": {
+    "completed": 72,
+    "elapsed_seconds": 22.648649875016417,
+    "identical_streams": 72,
+    "planned": 72
+  }
+}

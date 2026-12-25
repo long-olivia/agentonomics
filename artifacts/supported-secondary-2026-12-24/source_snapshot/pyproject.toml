@@ -1,0 +1,13 @@
+[project]
+name = "agentonomics"
+version = "0.1.0"
+description = "Agentonomics kernels and deterministic keyed-event simulation runner"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"

@@ -1,0 +1,2 @@
+{"event": "invocation_started", "time": "2026-12-24T17:38:09.536963+00:00", "completed": 0}
+{"event": "primary_completed", "time": "2026-12-24T20:02:34.816156+00:00", "runs": 8000, "contrasts": 26, "secondary_executed": false}

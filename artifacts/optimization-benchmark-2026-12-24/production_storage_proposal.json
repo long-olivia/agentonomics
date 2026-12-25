@@ -1,0 +1,19 @@
+{
+  "cache_capacity": 32768,
+  "candidate_primary_opportunities": 80000000,
+  "candidate_primary_runs": 8000,
+  "compression": "gzip level 9",
+  "conditional_234m_opportunities_at_maximum_rate": 653796000.0,
+  "data_quota_bytes": 2080374784,
+  "float64": true,
+  "maximum_large_probe_bytes_per_opportunity": 2.794,
+  "median_measured_bytes_per_opportunity": 1.9104999999999999,
+  "metadata_reserve_bytes": 67108864,
+  "primary_uncompressed_record_plus_header_ceiling": 1820264000.0,
+  "production_executed": false,
+  "projected_primary_compact_bytes_maximum_rate": 223520000.0,
+  "projected_primary_compact_bytes_median_rate": 152840000.0,
+  "retain_all_evidence": true,
+  "status": "proposal_not_executed_or_frozen",
+  "storage_limit_bytes": 2147483648
+}

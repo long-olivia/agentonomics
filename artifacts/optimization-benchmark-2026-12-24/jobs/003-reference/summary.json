@@ -1,0 +1,37 @@
+{
+  "archive_round_trip_passed": true,
+  "cache": {
+    "currsize": 26,
+    "hits": 14,
+    "maxsize": null,
+    "misses": 26
+  },
+  "core_seconds": 0.0028578750207088888,
+  "end_to_end_seconds": 0.004977833013981581,
+  "execution_peak_rss_bytes": 29179904,
+  "job": {
+    "id": "003-reference",
+    "mode": "reference",
+    "prior_digest": "d4367518bbfc5d1858cbbf6d569d712877fa12d3ad96b179c2e9b0d6e7b873f4",
+    "probe": {
+      "epsilon": 0.05,
+      "horizon": 1,
+      "institution": "C5",
+      "migration": 0.25,
+      "organizations": 2,
+      "reset": true,
+      "rounds": 20,
+      "seed": 0,
+      "turnover": 0.1
+    }
+  },
+  "max_abs_diagnostic_error": 0.0,
+  "opportunities": 40,
+  "production_executed": false,
+  "raw_bytes": 78582,
+  "status": "complete",
+  "stored_bytes": 5645,
+  "trajectory_discrepancies": 0,
+  "validation_seconds": 2.919696271419525e-07,
+  "worker_peak_rss_bytes": 29179904
+}

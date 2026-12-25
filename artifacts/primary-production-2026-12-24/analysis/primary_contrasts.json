@@ -1,0 +1,1002 @@
+[
+  {
+    "ci95_pointwise": [
+      -0.00012096184873585163,
+      9.346184873585164e-05
+    ],
+    "family": "portability",
+    "id": 1,
+    "mean": -1.3749999999999999e-05,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 1.0,
+    "p_raw": 0.7996546675259532,
+    "reject_joint_holm_05": false,
+    "sd": 0.0005403232174290952,
+    "se": 5.403232174290952e-05,
+    "terms": [
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0
+      ],
+      [
+        -1,
+        "C2",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      -0.026637602607433905,
+      -0.02612989739256609
+    ],
+    "family": "turnover",
+    "id": 2,
+    "mean": -0.026383749999999997,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 8.558370966833126e-131,
+    "p_raw": 3.2916811410896636e-132,
+    "reject_joint_holm_05": true,
+    "sd": 0.0012793591307187888,
+    "se": 0.00012793591307187888,
+    "terms": [
+      [
+        1,
+        "C4",
+        0.1,
+        false,
+        0
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        false,
+        0
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        false,
+        0
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      -0.005472383119876163,
+      -0.0051251168801238365
+    ],
+    "family": "turnover",
+    "id": 3,
+    "mean": -0.00529875,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 1.1728030593986336e-78,
+    "p_raw": 4.8866794141609735e-80,
+    "reject_joint_holm_05": true,
+    "sd": 0.0008750712452957384,
+    "se": 8.750712452957384e-05,
+    "terms": [
+      [
+        1,
+        "C5",
+        0.1,
+        false,
+        0
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        false,
+        0
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        false,
+        0
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      -0.00012096184873585163,
+      9.346184873585164e-05
+    ],
+    "family": "portability",
+    "id": 4,
+    "mean": -1.3749999999999999e-05,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 1.0,
+    "p_raw": 0.7996546675259532,
+    "reject_joint_holm_05": false,
+    "sd": 0.0005403232174290952,
+    "se": 5.403232174290952e-05,
+    "terms": [
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C2",
+        0,
+        false,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      -0.026637602607433905,
+      -0.02612989739256609
+    ],
+    "family": "turnover",
+    "id": 5,
+    "mean": -0.026383749999999997,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 8.558370966833126e-131,
+    "p_raw": 3.2916811410896636e-132,
+    "reject_joint_holm_05": true,
+    "sd": 0.0012793591307187888,
+    "se": 0.00012793591307187888,
+    "terms": [
+      [
+        1,
+        "C4",
+        0.1,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        false,
+        0.05
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      -0.005472383119876163,
+      -0.0051251168801238365
+    ],
+    "family": "turnover",
+    "id": 6,
+    "mean": -0.00529875,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 1.1728030593986336e-78,
+    "p_raw": 4.8866794141609735e-80,
+    "reject_joint_holm_05": true,
+    "sd": 0.0008750712452957384,
+    "se": 8.750712452957384e-05,
+    "terms": [
+      [
+        1,
+        "C5",
+        0.1,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        false,
+        0.05
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "portability",
+    "id": 7,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C3",
+        0,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C2",
+        0,
+        true,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "turnover",
+    "id": 8,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C4",
+        0.1,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        true,
+        0
+      ],
+      [
+        1,
+        "C3",
+        0,
+        true,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      -0.00013643613647622768,
+      2.393613647622768e-05
+    ],
+    "family": "turnover",
+    "id": 9,
+    "mean": -5.625e-05,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 1.0,
+    "p_raw": 0.1670676684401775,
+    "reject_joint_holm_05": false,
+    "sd": 0.00040411980359364436,
+    "se": 4.041198035936444e-05,
+    "terms": [
+      [
+        1,
+        "C5",
+        0.1,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        true,
+        0
+      ],
+      [
+        1,
+        "C3",
+        0,
+        true,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "portability",
+    "id": 10,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C3",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C2",
+        0,
+        true,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "turnover",
+    "id": 11,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C4",
+        0.1,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        true,
+        0.05
+      ],
+      [
+        1,
+        "C3",
+        0,
+        true,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      -0.00013643613647622768,
+      2.393613647622768e-05
+    ],
+    "family": "turnover",
+    "id": 12,
+    "mean": -5.625e-05,
+    "n": 100,
+    "nonestimable_reason": null,
+    "p_holm": 1.0,
+    "p_raw": 0.1670676684401775,
+    "reject_joint_holm_05": false,
+    "sd": 0.00040411980359364436,
+    "se": 4.041198035936444e-05,
+    "terms": [
+      [
+        1,
+        "C5",
+        0.1,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0.1,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        true,
+        0.05
+      ],
+      [
+        1,
+        "C3",
+        0,
+        true,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "family": "strategic",
+    "id": 13,
+    "mean": 0.5,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C4",
+        0,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C3",
+        0,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        false,
+        0
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "family": "strategic",
+    "id": 14,
+    "mean": 0.5,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C4",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        false,
+        0.05
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "family": "strategic",
+    "id": 15,
+    "mean": 0.5,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C5",
+        0,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C3",
+        0,
+        true,
+        0
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        false,
+        0
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.5,
+      0.5
+    ],
+    "family": "strategic",
+    "id": 16,
+    "mean": 0.5,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C5",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        false,
+        0.05
+      ],
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0.05
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 17,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C1",
+        0,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C1",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 18,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C1",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C1",
+        0,
+        true,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 19,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C2",
+        0,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C2",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 20,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C2",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C2",
+        0,
+        true,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 21,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C3",
+        0,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 22,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C3",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C3",
+        0,
+        true,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 23,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C4",
+        0,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 24,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C4",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C4",
+        0,
+        true,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 25,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C5",
+        0,
+        false,
+        0.05
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  {
+    "ci95_pointwise": [
+      0.0,
+      0.0
+    ],
+    "family": "experimentation",
+    "id": 26,
+    "mean": 0.0,
+    "n": 100,
+    "nonestimable_reason": "zero_replication_variance",
+    "p_holm": 1.0,
+    "p_raw": 1.0,
+    "reject_joint_holm_05": false,
+    "sd": 0.0,
+    "se": 0.0,
+    "terms": [
+      [
+        1,
+        "C5",
+        0,
+        true,
+        0.05
+      ],
+      [
+        -1,
+        "C5",
+        0,
+        true,
+        0
+      ]
+    ]
+  }
+]

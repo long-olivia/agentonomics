@@ -1,0 +1,15 @@
+{
+  "existing_bytes": 1142627,
+  "id": "080",
+  "probe": {
+    "epsilon": 0,
+    "horizon": 3,
+    "institution": "C5",
+    "migration": 0,
+    "organizations": 20,
+    "reset": false,
+    "rounds": 500,
+    "seed": 0,
+    "turnover": 0
+  }
+}

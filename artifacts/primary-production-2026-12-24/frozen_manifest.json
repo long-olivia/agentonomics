@@ -1,0 +1,1617 @@
+{
+  "agent_weight": 0.5,
+  "alpha": 1,
+  "approved_manifest_sha256": "88b83dc8e849aa56866c3e9ab738eb448c6d9b13da367a654595991a89117035",
+  "benchmark_namespace": "validation-production-length-2026-12-24-v1",
+  "beta": 1,
+  "cells": [
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C1",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C2",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C3",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C4",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": false
+    },
+    {
+      "experimentation": 0,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    },
+    {
+      "experimentation": 0.05,
+      "institution": "C5",
+      "involuntary_replacement": 0.1,
+      "migration": 0.25,
+      "voluntary_replacement_enabled": true
+    }
+  ],
+  "contrast_migration": 0.25,
+  "contrast_term_schema": [
+    "coefficient",
+    "institution",
+    "r",
+    "Z",
+    "epsilon"
+  ],
+  "delivery_cost": 0.4,
+  "discount": 0.95,
+  "execution": {
+    "cache_capacity": 32768,
+    "concurrency": 1,
+    "future_realized_randomness_in_planner": false,
+    "randomness_version": "agentonomics-keyed-v1",
+    "runner": "StreamingRunner"
+  },
+  "frozen_at_utc": "2026-12-24T17:38:06.520718+00:00",
+  "full_run_rounds": [
+    1,
+    500
+  ],
+  "inference": {
+    "familywise_alpha": 0.05,
+    "multiplicity": "Holm jointly over all 26; nonestimable p=1",
+    "pointwise_confidence": 0.95,
+    "sidedness": "two-sided",
+    "unit": "paired replication contrast"
+  },
+  "initialization": "empty histories; keyed uniform locations",
+  "marketplaces": [
+    "left",
+    "right"
+  ],
+  "namespace": "production",
+  "opportunities": 80000000,
+  "organizations": 20,
+  "paired": true,
+  "planning_horizon": 3,
+  "policy": "optimizer",
+  "price": 1,
+  "primary_contrasts": [
+    {
+      "family": "portability",
+      "terms": [
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0
+        ],
+        [
+          -1,
+          "C2",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C4",
+          0.1,
+          false,
+          0
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          false,
+          0
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          false,
+          0
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C5",
+          0.1,
+          false,
+          0
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          false,
+          0
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          false,
+          0
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "portability",
+      "terms": [
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C2",
+          0,
+          false,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C4",
+          0.1,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          false,
+          0.05
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C5",
+          0.1,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          false,
+          0.05
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "portability",
+      "terms": [
+        [
+          1,
+          "C3",
+          0,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C2",
+          0,
+          true,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C4",
+          0.1,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          true,
+          0
+        ],
+        [
+          1,
+          "C3",
+          0,
+          true,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C5",
+          0.1,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          true,
+          0
+        ],
+        [
+          1,
+          "C3",
+          0,
+          true,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "portability",
+      "terms": [
+        [
+          1,
+          "C3",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C2",
+          0,
+          true,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C4",
+          0.1,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          true,
+          0.05
+        ],
+        [
+          1,
+          "C3",
+          0,
+          true,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "turnover",
+      "terms": [
+        [
+          1,
+          "C5",
+          0.1,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0.1,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          true,
+          0.05
+        ],
+        [
+          1,
+          "C3",
+          0,
+          true,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "strategic",
+      "terms": [
+        [
+          1,
+          "C4",
+          0,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C3",
+          0,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          false,
+          0
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "strategic",
+      "terms": [
+        [
+          1,
+          "C4",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          false,
+          0.05
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "strategic",
+      "terms": [
+        [
+          1,
+          "C5",
+          0,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C3",
+          0,
+          true,
+          0
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          false,
+          0
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "strategic",
+      "terms": [
+        [
+          1,
+          "C5",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          false,
+          0.05
+        ],
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0.05
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C1",
+          0,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C1",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C1",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C1",
+          0,
+          true,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C2",
+          0,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C2",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C2",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C2",
+          0,
+          true,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C3",
+          0,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C3",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C3",
+          0,
+          true,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C4",
+          0,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C4",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C4",
+          0,
+          true,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C5",
+          0,
+          false,
+          0.05
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          false,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "experimentation",
+      "terms": [
+        [
+          1,
+          "C5",
+          0,
+          true,
+          0.05
+        ],
+        [
+          -1,
+          "C5",
+          0,
+          true,
+          0
+        ]
+      ]
+    }
+  ],
+  "primary_rounds": [
+    101,
+    500
+  ],
+  "production_executed": false,
+  "pulse_windows": [
+    [
+      101,
+      110
+    ],
+    [
+      101,
+      150
+    ]
+  ],
+  "replacement_cost": 0.1,
+  "replication_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "report_error": 0,
+  "rounds": 500,
+  "runs": 8000,
+  "secondary_scope": {
+    "Z": true,
+    "deferred": [
+      "organizational-reset optimizer",
+      "simultaneous all-worker replacement pulse"
+    ],
+    "epsilon": [
+      0,
+      0.05
+    ],
+    "institutions": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "migration": 0.25,
+    "parameters": {
+      "A": [
+        1,
+        2
+      ],
+      "H": [
+        1,
+        3,
+        5
+      ],
+      "c": [
+        0.1,
+        0.4,
+        0.8
+      ],
+      "delta": [
+        0,
+        0.8,
+        0.95
+      ],
+      "e": [
+        0,
+        0.1
+      ],
+      "k": [
+        0,
+        0.1,
+        0.5
+      ],
+      "organizational_reset": [
+        "disabled",
+        0,
+        1
+      ],
+      "prior": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "w": [
+        0,
+        0.5,
+        1
+      ]
+    },
+    "rounds": 500,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "specification": "SPECIFICATION.md \u00a710, unchanged one-factor sweeps and replacement pulse",
+    "status": "required; separate validated appendices before complete production approval",
+    "total_storage_certified": false,
+    "transient": 100,
+    "turnover": 0.1
+  },
+  "service_value": 2,
+  "source_hashes": {
+    "ASSUMPTIONS.md": "f896661d0f545d0606430bda27387ff96af8c5c016322ce1524c0c863ed6fbd9",
+    "SPECIFICATION.md": "a439f9b15b9a355223a4cea87a4b5cb0fee91cb148a5d353148e86422697324e",
+    "agentonomics/__init__.py": "d07f6c18bcf06d5511314c431ab2fd6ae319f931505cf8dd661e3fa555478dcd",
+    "agentonomics/economics.py": "4b5e2098527c6167bb968171a55d8766f243792d16bb17c980070323bb944044",
+    "agentonomics/length_benchmark.py": "ff7974c086e09c5eb7c8e17a29d26bc3b5687f108000b487a4e19803e58e9d23",
+    "agentonomics/market.py": "4f3f949458039c81b22a92e549c346eaa2c0ce2f3ba0a7c3ec9bcd9a6d4735f2",
+    "agentonomics/optimization_benchmark.py": "5e049ee31711435aad1fb43678a66a5eb18f05b39d5ecc37e8b28b30124498f6",
+    "agentonomics/optimization_report.py": "91b5c5316fac17ae3bc53e7548764edb826a98a211e7d80a7e87a9912a82b92f",
+    "agentonomics/optimized.py": "1877e8dc50aa2b8d0ad3fdf106ac4dd1debb4b5616ced2e3912bae36f2dfd264",
+    "agentonomics/pilot.py": "43022d99f33d6ecb994be240630e13a1a343cfe2b36802eac79fda159a977f44",
+    "agentonomics/pilot_report.py": "7c2210d2c3d4b07dd27fe771d5cc1702de642559f1b651744fa1c43d9f77282d",
+    "agentonomics/planning.py": "4010909f2e97cb77be13a455497a86bfc0c69893958c0c127990f90855748b7d",
+    "agentonomics/policies.py": "2d8f89d8f6b262de1a4c7dda53c8f38259f64643cadc3d4c044ec1e5fe5cbe7c",
+    "agentonomics/randomness.py": "874e4db7f7613b5a2476dc83738c4a741d1acca5feb02cc8141d79b61427fa0c",
+    "agentonomics/reputation.py": "837cce7b9dbcaed682ae197f7de365e1f1cda6fc5dd7e2747720954c04d437d5",
+    "agentonomics/runner.py": "0e3a9d52adb9c4416f38f96cd5e27502f7fb22275013d708734aacbc0264f0e2",
+    "agentonomics/streaming.py": "7f1cb110c217e652e2b564466096b3fe0e3ebe974da1606846c311eb0ba37f4f"
+  },
+  "status": "FROZEN_PRIMARY_USER_APPROVED",
+  "storage": {
+    "archive_copies": 0,
+    "ceiling_bytes": 2147483648,
+    "format": "AGNS1 gzip9",
+    "metadata_reserve_bytes": 67108864,
+    "on_limit": "stop explicitly; retain partial; never discard required evidence",
+    "primary_projected_bytes_at_max_measured_rate": 90128000,
+    "restart": "count existing completed and partial bytes before allocating quota",
+    "retain": "all 500 rounds and float64 diagnostics",
+    "shared_serial_data_quota_bytes": 2080374784
+  },
+  "timing": {
+    "caveat": "resource projection, no uniform upper runtime bound; not every primary corner benchmarked",
+    "serial_primary_seconds_at_max_measured_h3": 12446.512000169605
+  },
+  "transient_rounds": [
+    1,
+    100
+  ],
+  "workers_per_organization": 2
+}

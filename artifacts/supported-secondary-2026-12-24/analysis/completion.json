@@ -1,0 +1,29 @@
+{
+  "all_common_topology_pairing_verified": true,
+  "allocated_including_primary": 235560960,
+  "configurations": 134,
+  "deferred": [
+    "organizational identity replacement",
+    "simultaneous worker replacement"
+  ],
+  "failures": [],
+  "final_validation": {
+    "all_13400_keys_complete": true,
+    "all_220_panels_present": true,
+    "matched_changes": 1980,
+    "no_failures": true,
+    "no_incomplete_transcripts": true,
+    "paired_comparisons": 1188,
+    "prelaunch_tests_passed": 749,
+    "source_and_manifest_locks_unchanged": true
+  },
+  "full_experiment_complete": false,
+  "new_execution_and_audit_seconds": 15780.792337821855,
+  "new_gzip_bytes": 90206340,
+  "new_runs": 12400,
+  "panel_seed_results": 22000,
+  "peak_worker_rss": 66043904,
+  "primary_strategic_contrast_reestimated": false,
+  "reused_primary_runs": 1000,
+  "supported_secondary_complete": true
+}

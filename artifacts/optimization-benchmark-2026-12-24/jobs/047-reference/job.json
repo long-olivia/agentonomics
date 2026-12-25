@@ -1,0 +1,16 @@
+{
+  "id": "047-reference",
+  "mode": "reference",
+  "prior_digest": "b8b9cfe92b58f6bd84a45aecb1502edba3ac0a64531127e9708702264a519774",
+  "probe": {
+    "epsilon": 0.05,
+    "horizon": 3,
+    "institution": "C5",
+    "migration": 0.25,
+    "organizations": 20,
+    "reset": true,
+    "rounds": 50,
+    "seed": 2,
+    "turnover": 0.1
+  }
+}

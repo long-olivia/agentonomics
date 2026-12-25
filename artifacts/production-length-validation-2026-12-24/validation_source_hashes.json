@@ -1,0 +1,12 @@
+{
+  "pyproject.toml": "dfe0bb199019489e35ffea2c9e2b8ef7ec9b0807846707e075f6e65c9e5576df",
+  "tests/reference_solver.py": "3088b4d163720ea8c67fa7f0647064bbe09898bc8a7694a90ebed4f8ab14b037",
+  "tests/test_economics.py": "f5ecfec4d89541feb05a632b6a0eb3e33f3e6c5b4662b4548a955123653c63cb",
+  "tests/test_length_benchmark.py": "838b44e8dd21a2b9d8dcc4fe8a1c4214aacc6d3ee39d6b37cfc245e1db4f72ef",
+  "tests/test_optimized.py": "500969dd22ca9a2debbd84f786418e88c34fb7330a561a18b0c6ed93f917d351",
+  "tests/test_pilot.py": "97d4c5cc26285ea63977238a418dbaa879125b9705cf75c5c4d56b048274f7ea",
+  "tests/test_planning.py": "42b9ba843a7766fa9c8a3ec9c679085ccbe62caa90481ac5acb159343ec9df7d",
+  "tests/test_reputation.py": "fc94abfa1aa30fec62096b42dc4bffdab812854ccb3ae71a555f85dd5f689e4d",
+  "tests/test_runner.py": "00042c986568ea87cca674d13a3335187eb6900e983f28fc5765fc50750ba6d3",
+  "tests/test_streaming_validation.py": "8518d3e9fc3862b64265e86ea307d6cce4c533bf649c04ea05741706db4c4286"
+}

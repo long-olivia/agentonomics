@@ -1,0 +1,16 @@
+{
+  "id": "048-stream",
+  "mode": "stream",
+  "prior_digest": "5655b35990a4fbd3e45579ec361bffea741416212e7d819564be8dca3de76220",
+  "probe": {
+    "epsilon": 0.05,
+    "horizon": 5,
+    "institution": "C2",
+    "migration": 0.25,
+    "organizations": 2,
+    "reset": true,
+    "rounds": 20,
+    "seed": 0,
+    "turnover": 0.1
+  }
+}

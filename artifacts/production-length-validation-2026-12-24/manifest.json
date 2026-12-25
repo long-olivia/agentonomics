@@ -1,0 +1,1186 @@
+{
+  "hardware": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "jobs": [
+    {
+      "id": "000",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "001",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "002",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "003",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "004",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "005",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "006",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "007",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "008",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "009",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "010",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "011",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "012",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "013",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "014",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "015",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "016",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "017",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "018",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "019",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "020",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "021",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "022",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "023",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "024",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "025",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "026",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "027",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "028",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "029",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "030",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "031",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "032",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "033",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "034",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "035",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "036",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "037",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "038",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "039",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "040",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "041",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "042",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "043",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "044",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "045",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "046",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "047",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "048",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "049",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "050",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "051",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "052",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "053",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "054",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "055",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "056",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "057",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "058",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "059",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "060",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "061",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "062",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "063",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "064",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "065",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C2",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "066",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "067",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "068",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "069",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "070",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 1,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "071",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 5,
+        "institution": "C5",
+        "migration": 0.25,
+        "organizations": 20,
+        "reset": true,
+        "rounds": 500,
+        "seed": 2,
+        "turnover": 0.1
+      }
+    },
+    {
+      "id": "072",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "073",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C1",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "074",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "075",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C2",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "076",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "077",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C3",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "078",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "079",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C4",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "080",
+      "probe": {
+        "epsilon": 0,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    },
+    {
+      "id": "081",
+      "probe": {
+        "epsilon": 0.05,
+        "horizon": 3,
+        "institution": "C5",
+        "migration": 0,
+        "organizations": 20,
+        "reset": false,
+        "rounds": 500,
+        "seed": 0,
+        "turnover": 0
+      }
+    }
+  ],
+  "machine": "arm64",
+  "memory_limit_bytes": 2147483648,
+  "metadata_reserve_bytes": 67108864,
+  "namespace": "validation-production-length-2026-12-24-v1",
+  "production_executed": false,
+  "python": "3.13.7 (v3.13.7:bcee1c32211, Aug 14 2025, 19:10:51) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "selection": "fixed high-shock epsilon/Z crossing, H5 C2/C5, quiet corner; no outcome selection",
+  "source_hashes": {
+    "ASSUMPTIONS.md": "f896661d0f545d0606430bda27387ff96af8c5c016322ce1524c0c863ed6fbd9",
+    "SPECIFICATION.md": "a439f9b15b9a355223a4cea87a4b5cb0fee91cb148a5d353148e86422697324e",
+    "agentonomics/__init__.py": "d07f6c18bcf06d5511314c431ab2fd6ae319f931505cf8dd661e3fa555478dcd",
+    "agentonomics/economics.py": "4b5e2098527c6167bb968171a55d8766f243792d16bb17c980070323bb944044",
+    "agentonomics/length_benchmark.py": "ff7974c086e09c5eb7c8e17a29d26bc3b5687f108000b487a4e19803e58e9d23",
+    "agentonomics/market.py": "4f3f949458039c81b22a92e549c346eaa2c0ce2f3ba0a7c3ec9bcd9a6d4735f2",
+    "agentonomics/optimization_benchmark.py": "5e049ee31711435aad1fb43678a66a5eb18f05b39d5ecc37e8b28b30124498f6",
+    "agentonomics/optimization_report.py": "91b5c5316fac17ae3bc53e7548764edb826a98a211e7d80a7e87a9912a82b92f",
+    "agentonomics/optimized.py": "1877e8dc50aa2b8d0ad3fdf106ac4dd1debb4b5616ced2e3912bae36f2dfd264",
+    "agentonomics/pilot.py": "43022d99f33d6ecb994be240630e13a1a343cfe2b36802eac79fda159a977f44",
+    "agentonomics/pilot_report.py": "7c2210d2c3d4b07dd27fe771d5cc1702de642559f1b651744fa1c43d9f77282d",
+    "agentonomics/planning.py": "4010909f2e97cb77be13a455497a86bfc0c69893958c0c127990f90855748b7d",
+    "agentonomics/policies.py": "2d8f89d8f6b262de1a4c7dda53c8f38259f64643cadc3d4c044ec1e5fe5cbe7c",
+    "agentonomics/randomness.py": "874e4db7f7613b5a2476dc83738c4a741d1acca5feb02cc8141d79b61427fa0c",
+    "agentonomics/reputation.py": "837cce7b9dbcaed682ae197f7de365e1f1cda6fc5dd7e2747720954c04d437d5",
+    "agentonomics/runner.py": "0e3a9d52adb9c4416f38f96cd5e27502f7fb22275013d708734aacbc0264f0e2",
+    "agentonomics/streaming.py": "7f1cb110c217e652e2b564466096b3fe0e3ebe974da1606846c311eb0ba37f4f"
+  },
+  "storage_limit_bytes": 2147483648,
+  "wall_limit_seconds": 1200
+}
