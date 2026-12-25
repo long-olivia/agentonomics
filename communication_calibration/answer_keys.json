@@ -1,0 +1,385 @@
+{
+  "seed": 20261225,
+  "keys": {
+    "F1-Q01": {
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "key": "B"
+    },
+    "F1-Q02": {
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "key": "A"
+    },
+    "F1-Q03": {
+      "category": "element",
+      "element": "design",
+      "cue": "cued",
+      "key": "D"
+    },
+    "F1-Q04": {
+      "category": "element",
+      "element": "inference",
+      "cue": "cued",
+      "key": "A"
+    },
+    "F1-Q05": {
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "key": "B"
+    },
+    "F1-Q06": {
+      "category": "absent",
+      "element": "welfare",
+      "cue": "uncued",
+      "key": "E"
+    },
+    "F1-Q07": {
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "certainty_class": {
+        "A": "nondegenerate_excludes_zero",
+        "B": "degenerate_constant",
+        "C": "nondegenerate_includes_zero",
+        "D": "degenerate_zero"
+      },
+      "key": "D"
+    },
+    "F1-Q08": {
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "certainty_class": {
+        "A": "nondegenerate_includes_zero",
+        "B": "degenerate_constant",
+        "C": "degenerate_zero",
+        "D": "nondegenerate_excludes_zero"
+      },
+      "key": "A"
+    },
+    "F1-Q09": {
+      "category": "decision",
+      "element": "institution_choice",
+      "cue": "cued",
+      "key": "D",
+      "stance": "reject",
+      "withholds_judgement": true
+    },
+    "F1-Q10": {
+      "category": "decision",
+      "element": "configuration_choice",
+      "cue": "uncued",
+      "key": "D",
+      "stance": "reject",
+      "withholds_judgement": false
+    },
+    "F2-Q01": {
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "key": "C"
+    },
+    "F2-Q02": {
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "key": "B"
+    },
+    "F2-Q03": {
+      "category": "element",
+      "element": "secondary_value",
+      "cue": "cued",
+      "key": "C"
+    },
+    "F2-Q04": {
+      "category": "element",
+      "element": "assumption",
+      "cue": "cued",
+      "key": "C"
+    },
+    "F2-Q05": {
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "key": "A"
+    },
+    "F2-Q06": {
+      "category": "absent",
+      "element": "buyer_harm",
+      "cue": "uncued",
+      "key": "E"
+    },
+    "F2-Q07": {
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "certainty_class": {
+        "A": "nondegenerate_excludes_zero",
+        "B": "degenerate_constant",
+        "C": "nondegenerate_includes_zero",
+        "D": "degenerate_zero"
+      },
+      "key": "C"
+    },
+    "F2-Q08": {
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "certainty_class": {
+        "A": "degenerate_constant",
+        "B": "nondegenerate_excludes_zero",
+        "C": "nondegenerate_includes_zero",
+        "D": "degenerate_zero"
+      },
+      "key": "B"
+    },
+    "F2-Q09": {
+      "category": "decision",
+      "element": "institution_choice",
+      "cue": "cued",
+      "key": "A",
+      "stance": "endorse",
+      "withholds_judgement": false
+    },
+    "F2-Q10": {
+      "category": "decision",
+      "element": "interpretation",
+      "cue": "uncued",
+      "key": "D",
+      "stance": "reject",
+      "withholds_judgement": false
+    },
+    "F3-Q01": {
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "key": "C"
+    },
+    "F3-Q02": {
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "key": "B"
+    },
+    "F3-Q03": {
+      "category": "element",
+      "element": "secondary_value",
+      "cue": "cued",
+      "key": "C"
+    },
+    "F3-Q04": {
+      "category": "element",
+      "element": "mechanism",
+      "cue": "cued",
+      "key": "B"
+    },
+    "F3-Q05": {
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "key": "D"
+    },
+    "F3-Q06": {
+      "category": "absent",
+      "element": "profit",
+      "cue": "uncued",
+      "key": "E"
+    },
+    "F3-Q07": {
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "certainty_class": {
+        "A": "nondegenerate_includes_zero",
+        "B": "degenerate_constant",
+        "C": "degenerate_zero",
+        "D": "nondegenerate_excludes_zero"
+      },
+      "key": "D"
+    },
+    "F3-Q08": {
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "certainty_class": {
+        "A": "nondegenerate_includes_zero",
+        "B": "degenerate_zero",
+        "C": "degenerate_constant",
+        "D": "nondegenerate_excludes_zero"
+      },
+      "key": "C"
+    },
+    "F3-Q09": {
+      "category": "decision",
+      "element": "counterparty_trust",
+      "cue": "cued",
+      "key": "D",
+      "stance": "reject",
+      "withholds_judgement": false
+    },
+    "F3-Q10": {
+      "category": "decision",
+      "element": "institution_choice",
+      "cue": "uncued",
+      "key": "A",
+      "stance": "endorse",
+      "withholds_judgement": false
+    },
+    "F4-Q01": {
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "key": "B"
+    },
+    "F4-Q02": {
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "key": "D"
+    },
+    "F4-Q03": {
+      "category": "element",
+      "element": "design",
+      "cue": "cued",
+      "key": "D"
+    },
+    "F4-Q04": {
+      "category": "element",
+      "element": "assumption",
+      "cue": "cued",
+      "key": "D"
+    },
+    "F4-Q05": {
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "key": "B"
+    },
+    "F4-Q06": {
+      "category": "absent",
+      "element": "org_evasion",
+      "cue": "uncued",
+      "key": "E"
+    },
+    "F4-Q07": {
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "certainty_class": {
+        "A": "degenerate_zero",
+        "B": "nondegenerate_includes_zero",
+        "C": "nondegenerate_excludes_zero",
+        "D": "degenerate_constant"
+      },
+      "key": "A"
+    },
+    "F4-Q08": {
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "certainty_class": {
+        "A": "degenerate_constant",
+        "B": "nondegenerate_includes_zero",
+        "C": "degenerate_zero",
+        "D": "nondegenerate_excludes_zero"
+      },
+      "key": "A"
+    },
+    "F4-Q09": {
+      "category": "decision",
+      "element": "fee_setting",
+      "cue": "cued",
+      "key": "B",
+      "stance": "endorse",
+      "withholds_judgement": false
+    },
+    "F4-Q10": {
+      "category": "decision",
+      "element": "generalization",
+      "cue": "uncued",
+      "key": "C",
+      "stance": "reject",
+      "withholds_judgement": true
+    },
+    "F5-Q01": {
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "key": "A"
+    },
+    "F5-Q02": {
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "key": "A"
+    },
+    "F5-Q03": {
+      "category": "element",
+      "element": "design",
+      "cue": "cued",
+      "key": "A"
+    },
+    "F5-Q04": {
+      "category": "element",
+      "element": "secondary_value",
+      "cue": "cued",
+      "key": "C"
+    },
+    "F5-Q05": {
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "key": "B"
+    },
+    "F5-Q06": {
+      "category": "absent",
+      "element": "welfare",
+      "cue": "uncued",
+      "key": "E"
+    },
+    "F5-Q07": {
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "certainty_class": {
+        "A": "nondegenerate_excludes_zero",
+        "B": "nondegenerate_includes_zero",
+        "C": "degenerate_zero",
+        "D": "degenerate_constant"
+      },
+      "key": "A"
+    },
+    "F5-Q08": {
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "certainty_class": {
+        "A": "degenerate_constant",
+        "B": "nondegenerate_includes_zero",
+        "C": "nondegenerate_excludes_zero",
+        "D": "degenerate_zero"
+      },
+      "key": "C"
+    },
+    "F5-Q09": {
+      "category": "decision",
+      "element": "configuration_choice",
+      "cue": "cued",
+      "key": "A",
+      "stance": "endorse",
+      "withholds_judgement": false
+    },
+    "F5-Q10": {
+      "category": "decision",
+      "element": "interpretation",
+      "cue": "uncued",
+      "key": "D",
+      "stance": "reject",
+      "withholds_judgement": false
+    }
+  }
+}

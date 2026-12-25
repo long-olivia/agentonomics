@@ -281,3 +281,58 @@ None of the following is an implemented or validated capability. Nothing in coor
 - **Semantic drift.** Whether a claim's meaning changes as it is restated and handed off. The current report detects only *exact* repeats; semantic equivalence needs blinded human adjudication.
 - **Uncertainty erosion.** Whether caveats, scope limits, comparators and units are lost as claims pass between agents. The rubric audits scope at scoring time, but no intervention targets this.
 - **Correction propagation.** Whether a revised result reaches the agents relying on the old one, and how much stale reliance remains after they are shown it. Offline infrastructure exists (the `correct` command, the exposure records and the report's revision-citation tracking). It has not been validated in a live run, and coord200 injects no correction.
+
+### 2026-12-25 (later): communication-fidelity calibration, designed and frozen
+
+**Research question.** Does economically consequential knowledge survive when one LLM agent passes a verified simulation result to another under a 600-character budget? A loss is measured as a recipient selecting a wrong answer about a quantity a downstream decision depends on:
+- an effect size
+- uncertainty
+- whether a contrast is degenerate
+- an assumption
+- the market configuration the result applies to
+
+The study also asks whether a structured message preserves more than prose. It is independent of coord200. Its protocol is [communication_calibration/PROTOCOL.md](communication_calibration/PROTOCOL.md).
+
+**Architecture (built offline, not run).**
+- **Findings and evidence.** Five findings are drawn from the frozen primary, sensitivity and stress campaigns:
+  - F1: portable worker reputation
+  - F2: organizational reputation under turnover
+  - F3: worker-level whitewashing
+  - F4: an organizational identity replacement fee
+  - F5: feedback noise and experimentation
+
+  Each finding has a finding-specific evidence packet. Every sender and recipient also receives the same shared background, which states only the invariant model structure and statistical conventions and sits outside the budget.
+- **Calls.** There are 25: per finding, one oracle recipient that reads the packet, and natural and structured sender-to-recipient handoffs.
+- **Questions.** Each finding has ten fixed multiple-choice questions: value, interval, design, assumption, scope, an absent item, two certainty classes and two economic decisions. Senders never see them.
+- **Certainty classes:** nondegenerate with the interval excluding zero; nondegenerate with it including zero; degenerate constant; degenerate exactly zero.
+- **Model:** the coord200 profile (`gpt-5.4-mini-2026-03-17`, low reasoning, 768 completion tokens).
+
+**Observed (offline only).**
+- **Provenance.** The build verifies all 140 numeric and qualifier claims against their source rows, fields or quoted lines. It re-derives every certainty key from the source's standard deviation, mean and interval. It rejects cross-question leakage among stems and options.
+- **Review.** An independent human review approved the materials, with corrections:
+  - decision stance relabelled as endorse or reject
+  - zero variance verified explicitly
+  - paired intervals for contrasts distinguished from intervals for absolute outcomes
+  - F1 losses not attributed to the recipient by default
+
+  The materials, the seeded 25-call plan and the runner were then frozen. The materials digest is `a3094c7a1ad8327500c3d75f8fb4ed676615de3457a660ab7f87f1b1c3398ec9`.
+- **Runner.** [communication_calibration/commcal.py](communication_calibration/commcal.py) shares the coord200 billing ledger, lock, daily cap and traced provider gate without modifying them, and enforces:
+  - sender and recipient information isolation
+  - the 600-character limit on the delivered message, including for malformed sender output
+  - a single attempt per call, with no retry or resume
+  - fail-closed stops on budget, grant, monitor, receipt or overrun errors
+
+  Its offline tests (43) use a patched provider and monitor.
+- **Tokens.** Counted with the o200k_base tokenizer, assumed compatible with the pinned model. Prompts total about 30,100 input tokens, or 31,900 when every handoff message is a numerals-and-symbols 600-character string. With every call using all 768 completion tokens, the totals are about 49,300 and 51,100, within the 60,000-token cap. A sender reply of 600 multi-byte characters (about 2,100 tokens each) could exceed it; admission would then stop the remaining calls rather than overspend.
+- No live call has been made and no grant exists.
+
+**Limitations.**
+- Five findings with one draw per cell make this a descriptive calibration.
+- Selections are behavioural proxies, not observations of beliefs.
+- Moving the shared background outside the budget left F1's packet (525 characters) within the limit. F1 is therefore reported separately, and F2–F5 form the primary pool.
+- With F1 excluded, the "includes zero" and "exactly zero" certainty classes have one item each in the primary pool.
+- The structured format's fields may cue scored content.
+- The same model sends and receives.
+- One author (Claude) wrote the materials; the human review checked them.
+
+**Planned.** A live run needs an operator dashboard check, an operator-installed grant naming the materials digest, and separate explicit authorization.

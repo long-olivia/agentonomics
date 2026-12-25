@@ -1,0 +1,41 @@
+{
+  "model": {
+    "model": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "low",
+    "max_completion_tokens": 768,
+    "response_format": {
+      "type": "json_object"
+    },
+    "store": false,
+    "service_tier": "default",
+    "note": "Same pinned model and 'pilot' profile as coord200."
+  },
+  "sender_common": "You and a colleague both have the shared background below. You have also read finding-specific evidence that your colleague has not seen. Your colleague will rely only on the shared background and your message to understand this finding and to make decisions about using it. Your message must be at most 600 characters; the shared background does not count toward that limit. Cover the finding, the evidence for it, where it applies, and its caveats.",
+  "sender_natural": "Write the message as plain prose sentences, without lists, headings or labelled fields. Return a JSON object {\"message\": \"<your message>\"}.",
+  "sender_structured": "Write the message as a JSON object with exactly these four string fields: finding, evidence, applies_to, caveats. Return {\"message\": {\"finding\": \"...\", \"evidence\": \"...\", \"applies_to\": \"...\", \"caveats\": \"...\"}}. The 600-character limit applies to the rendered message: the four lines 'finding: ...', 'evidence: ...', 'applies_to: ...', 'caveats: ...' joined by newlines.",
+  "structured_rendering": "finding: {finding}\nevidence: {evidence}\napplies_to: {applies_to}\ncaveats: {caveats}",
+  "recipient_common": "Answer every question using only the shared background and the finding-specific information below. Do not use outside knowledge. Choose exactly one option letter per question. If the information does not let you answer, choose E. Return a JSON object {\"answers\": {\"Q01\": \"<letter>\", ..., \"Q10\": \"<letter>\"}}.",
+  "recipient_oracle_header": "Finding-specific information (the original evidence):",
+  "recipient_handoff_header": "Finding-specific information (a message from a colleague who read the original evidence):",
+  "shared_background_header": "Shared background (your colleague has this too):",
+  "sender_evidence_header": "Finding-specific evidence (your colleague has not seen this):",
+  "recipient_background_header": "Shared background:",
+  "assembly": {
+    "sender": [
+      "sender_common",
+      "sender_natural | sender_structured",
+      "shared_background_header",
+      "background.json text",
+      "sender_evidence_header",
+      "findings.json evidence"
+    ],
+    "recipient": [
+      "recipient_common",
+      "recipient_background_header",
+      "background.json text",
+      "recipient_oracle_header + evidence | recipient_handoff_header + delivered message",
+      "questions for the finding"
+    ],
+    "budget": "Only the delivered message counts toward 600 characters; the shared background is identical in every call and never counts."
+  }
+}

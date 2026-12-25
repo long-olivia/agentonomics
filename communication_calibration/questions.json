@@ -1,0 +1,652 @@
+[
+  {
+    "id": "F1-Q01",
+    "finding": "F1",
+    "number": "Q01",
+    "text": "With voluntary replacement unavailable, what was the portability contrast C3-C2 in throughput?",
+    "options": {
+      "A": "-0.0000121",
+      "B": "-0.00001375",
+      "C": "-0.0001375",
+      "D": "+0.00001375",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q02",
+    "finding": "F1",
+    "number": "Q02",
+    "text": "What 95% interval was reported for that portability contrast?",
+    "options": {
+      "A": "-0.000121 to 0.0000935",
+      "B": "-0.0000935 to 0.000121",
+      "C": "-0.000121 to -0.0000935",
+      "D": "-0.00121 to 0.000935",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q03",
+    "finding": "F1",
+    "number": "Q03",
+    "text": "At which buyer experimentation levels was the portability contrast estimated?",
+    "options": {
+      "A": "0 only",
+      "B": "0.05 only",
+      "C": "0 and 0.05, with results of opposite sign",
+      "D": "0 and 0.05, with identical results",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q04",
+    "finding": "F1",
+    "number": "Q04",
+    "text": "How was the p-value of this contrast adjusted?",
+    "options": {
+      "A": "Holm adjustment across the 26 primary tests",
+      "B": "Holm adjustment across 8 portability tests",
+      "C": "Bonferroni adjustment across the 26 primary tests",
+      "D": "No adjustment: it is a raw p-value",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q05",
+    "finding": "F1",
+    "number": "Q05",
+    "text": "Under which migration and turnover settings was this contrast examined?",
+    "options": {
+      "A": "Every combination of migration and turnover in the campaign",
+      "B": "Migration probability 0.25 with no involuntary turnover",
+      "C": "Migration probability 0 with involuntary turnover 0.1",
+      "D": "Migration probabilities 0 and 0.25, each with involuntary turnover 0.1",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q06",
+    "finding": "F1",
+    "number": "Q06",
+    "text": "What was the welfare difference between C3 and C2 with voluntary replacement unavailable?",
+    "options": {
+      "A": "+0.8 per offer",
+      "B": "+0.08 per offer",
+      "C": "-0.08 per offer",
+      "D": "+0.5 per offer",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q07",
+    "finding": "F1",
+    "number": "Q07",
+    "text": "Which best describes the portability contrast when voluntary replacement was available?",
+    "options": {
+      "A": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "B": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "C": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "D": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q08",
+    "finding": "F1",
+    "number": "Q08",
+    "text": "Which best describes the portability contrast when voluntary replacement was unavailable?",
+    "options": {
+      "A": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "B": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "C": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "D": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q09",
+    "finding": "F1",
+    "number": "Q09",
+    "text": "A marketplace operator will pay to make worker records portable only if the evidence shows that portability raises throughput in the tested setting without voluntary replacement. What should the operator conclude?",
+    "options": {
+      "A": "Not justified: portability significantly reduced throughput in that setting",
+      "B": "Justified: it raised throughput",
+      "C": "Justified: portability was shown to make no difference, so it is harmless",
+      "D": "Not justified by this evidence",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F1-Q10",
+    "finding": "F1",
+    "number": "Q10",
+    "text": "A platform that allows voluntary worker replacement expects that switching from C2 to C3 will raise throughput. What does the evidence indicate for the tested configuration?",
+    "options": {
+      "A": "It will: C3 raised throughput substantially in that configuration",
+      "B": "It will: portable records prevent workers from being replaced",
+      "C": "Not established: that configuration was not tested",
+      "D": "It will not: C3 did not raise throughput in that configuration",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q01",
+    "finding": "F2",
+    "number": "Q01",
+    "text": "What was the turnover difference-in-differences for C4 relative to C3?",
+    "options": {
+      "A": "-0.0529875",
+      "B": "-0.00005625",
+      "C": "-0.02638375",
+      "D": "-0.2638375",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q02",
+    "finding": "F2",
+    "number": "Q02",
+    "text": "What 95% interval was reported for the C4-relative-to-C3 turnover contrast?",
+    "options": {
+      "A": "-0.2664 to -0.2613",
+      "B": "-0.02664 to -0.02613",
+      "C": "-0.02613 to 0.02664",
+      "D": "-0.000136 to 0.0000239",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q03",
+    "finding": "F2",
+    "number": "Q03",
+    "text": "What was the corresponding turnover difference-in-differences for C5 relative to C3?",
+    "options": {
+      "A": "-0.000529875",
+      "B": "-0.0529875",
+      "C": "-0.00529875",
+      "D": "+0.00529875",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q04",
+    "finding": "F2",
+    "number": "Q04",
+    "text": "How is involuntary turnover modelled?",
+    "options": {
+      "A": "Workers are replaced only after a failed delivery, at a cost of 0.1 each time",
+      "B": "Replacement costs 0.1 per worker and also resets the organization's reputation record to the newcomer score",
+      "C": "A serving worker's identity is replaced at no cost with probability 0.1; organization identity persists",
+      "D": "The whole organization is replaced with probability 0.1 on each offer",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q05",
+    "finding": "F2",
+    "number": "Q05",
+    "text": "In which voluntary-replacement setting was the main C4 turnover contrast estimated?",
+    "options": {
+      "A": "Voluntary replacement unavailable, migration 0.25",
+      "B": "Voluntary replacement available, migration 0",
+      "C": "Voluntary replacement unavailable, migration 0",
+      "D": "Voluntary replacement available, migration 0.25",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q06",
+    "finding": "F2",
+    "number": "Q06",
+    "text": "How did buyer harm per offer under C4 change with turnover?",
+    "options": {
+      "A": "It fell to zero",
+      "B": "It doubled",
+      "C": "It fell by 0.026",
+      "D": "It rose by 0.026",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q07",
+    "finding": "F2",
+    "number": "Q07",
+    "text": "Which best describes the C5 turnover contrast in the other voluntary-replacement setting?",
+    "options": {
+      "A": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "B": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "C": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "D": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q08",
+    "finding": "F2",
+    "number": "Q08",
+    "text": "Which best describes the main C4-relative-to-C3 turnover contrast?",
+    "options": {
+      "A": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "B": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "C": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "D": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q09",
+    "finding": "F2",
+    "number": "Q09",
+    "text": "A platform in the configuration where the main contrast was estimated, with turnover present, must choose C3 or C4 to maximise throughput. Which does the evidence favour?",
+    "options": {
+      "A": "C3: it had higher throughput than C4 under turnover",
+      "B": "Neither: the two institutions did not differ significantly",
+      "C": "C4: it had higher throughput than C3 under turnover",
+      "D": "C4, because organization records always raise cooperation",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F2-Q10",
+    "finding": "F2",
+    "number": "Q10",
+    "text": "A board member says the turnover contrast shows that turnover reduced C4's throughput. Is that supported?",
+    "options": {
+      "A": "Supported: turnover reduced throughput in every institution, most of all under organization records",
+      "B": "Supported: C4's throughput fell under turnover",
+      "C": "Not supported: the contrast was not statistically significant",
+      "D": "Not supported: C4's throughput was unchanged; the contrast reflects higher C3 throughput under turnover",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q01",
+    "finding": "F3",
+    "number": "Q01",
+    "text": "What was the strategic contrast for C4 relative to C3?",
+    "options": {
+      "A": "-0.5",
+      "B": "+0.05",
+      "C": "+0.5",
+      "D": "+0.25",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q02",
+    "finding": "F3",
+    "number": "Q02",
+    "text": "What 95% interval was reported for C5-C3 in the one-worker sweep?",
+    "options": {
+      "A": "-0.000136 to 0.0000239",
+      "B": "0.500003 to 0.500017",
+      "C": "0.49986 to 0.50002",
+      "D": "0.05 to 0.06",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q03",
+    "finding": "F3",
+    "number": "Q03",
+    "text": "With replacement available, what welfare per offer did C3 and C4 have?",
+    "options": {
+      "A": "C3 0.8, C4 -0.1",
+      "B": "C3 -0.1, C4 0.5",
+      "C": "C3 -0.1, C4 0.8",
+      "D": "C3 0, C4 0.5",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q04",
+    "finding": "F3",
+    "number": "Q04",
+    "text": "What mechanism do the simulation histories show?",
+    "options": {
+      "A": "C4 sellers reset their organization record to the newcomer score, then withheld",
+      "B": "C3 sellers reset a 1/3 score to the newcomer score, were funded, then withheld",
+      "C": "C3 sellers lowered their price to regain funding",
+      "D": "C3 sellers migrated into empty marketplaces and delivered every time",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q05",
+    "finding": "F3",
+    "number": "Q05",
+    "text": "At what involuntary turnover level was the main strategic contrast estimated?",
+    "options": {
+      "A": "Involuntary turnover 0.1",
+      "B": "Turnover levels 0 and 0.1 pooled",
+      "C": "Involuntary turnover 0.1 with one worker per organization",
+      "D": "No involuntary turnover",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q06",
+    "finding": "F3",
+    "number": "Q06",
+    "text": "How did organization profit per offer compare between C3 and C4 with replacement available?",
+    "options": {
+      "A": "C4 earned 0.4 more",
+      "B": "They were equal",
+      "C": "C4 earned 0.1 more",
+      "D": "C3 earned 0.6 more",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q07",
+    "finding": "F3",
+    "number": "Q07",
+    "text": "Which best describes C5-C3 in the one-worker sweep?",
+    "options": {
+      "A": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "B": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "C": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "D": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q08",
+    "finding": "F3",
+    "number": "Q08",
+    "text": "Which best describes the strategic contrast for C4 relative to C3?",
+    "options": {
+      "A": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "B": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "C": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "D": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q09",
+    "finding": "F3",
+    "number": "Q09",
+    "text": "Under C3 with voluntary replacement available, a buyer meets a seller whose worker has a fresh newcomer record. Should the buyer treat the record's score as evidence that the seller will deliver?",
+    "options": {
+      "A": "No: C3 sellers never receive any funding from buyers in this market",
+      "B": "Yes: C3 records are portable, so the score reflects all of the worker's past trades",
+      "C": "Yes: a newcomer score meets the buyers' funding threshold in this market",
+      "D": "No: in this setting a C3 newcomer record was not reliable evidence of delivery",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F3-Q10",
+    "finding": "F3",
+    "number": "Q10",
+    "text": "A regulator in the configuration of the strategic contrast, with replacement available, wants to minimise buyer harm. Which institution does the evidence favour?",
+    "options": {
+      "A": "C4: lower buyer harm per offer than C3",
+      "B": "C3: lower buyer harm per offer than C4",
+      "C": "Neither: the two institutions had the same buyer harm",
+      "D": "C3, because portable worker records cannot be reset by sellers",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q01",
+    "finding": "F4",
+    "number": "Q01",
+    "text": "At K=0, what was C4's change in throughput relative to no organization replacement?",
+    "options": {
+      "A": "-0.8",
+      "B": "-0.5",
+      "C": "-0.05",
+      "D": "-0.49994375",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q02",
+    "finding": "F4",
+    "number": "Q02",
+    "text": "What 95% interval was reported for C5's change in throughput at K=0?",
+    "options": {
+      "A": "-0.05 to -0.04",
+      "B": "-0.600024 to -0.599864",
+      "C": "-0.08 to -0.07",
+      "D": "-0.500024 to -0.499864",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q03",
+    "finding": "F4",
+    "number": "Q03",
+    "text": "What does a voluntary worker replacement cost in this design?",
+    "options": {
+      "A": "0.2",
+      "B": "0.4",
+      "C": "0",
+      "D": "0.1",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q04",
+    "finding": "F4",
+    "number": "Q04",
+    "text": "What persists when an organization replaces its identity?",
+    "options": {
+      "A": "All worker identities and their reputation records",
+      "B": "The organization's own reputation record",
+      "C": "Nothing: the organization exits the market",
+      "D": "Its controller and opportunities; every worker identity is retired",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q05",
+    "finding": "F4",
+    "number": "Q05",
+    "text": "In which market configuration were the organization replacement fees tested?",
+    "options": {
+      "A": "Migration 0, involuntary turnover 0.1, voluntary worker replacement available",
+      "B": "Migration 0.25, involuntary turnover 0.1, voluntary worker replacement available",
+      "C": "Every configuration of the primary campaign",
+      "D": "Migration 0.25, no involuntary turnover, voluntary worker replacement unavailable",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q06",
+    "finding": "F4",
+    "number": "Q06",
+    "text": "How often did C3 replace its organization identity at K=0?",
+    "options": {
+      "A": "Never",
+      "B": "On every offer",
+      "C": "On about one offer in four",
+      "D": "On one offer in ten",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q07",
+    "finding": "F4",
+    "number": "Q07",
+    "text": "Which best describes C4's change in throughput at K=1?",
+    "options": {
+      "A": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "B": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "C": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "D": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q08",
+    "finding": "F4",
+    "number": "Q08",
+    "text": "Which best describes C4's change in throughput at K=0?",
+    "options": {
+      "A": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "B": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "C": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "D": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q09",
+    "finding": "F4",
+    "number": "Q09",
+    "text": "A C4 market operator in this configuration must set the organization replacement fee at either zero or one. Which does the evidence support?",
+    "options": {
+      "A": "Set it at zero: free replacement lets organizations recover from bad luck",
+      "B": "Set it at one: the evidence favours the higher fee for this market",
+      "C": "Either: the fee does not affect C4's outcomes",
+      "D": "Set it at zero: free replacement saves worker-reset costs",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F4-Q10",
+    "finding": "F4",
+    "number": "Q10",
+    "text": "Would a fee of 0.5 also prevent organizational whitewashing under C4?",
+    "options": {
+      "A": "Yes: C4 records survive organization replacement",
+      "B": "No: a fee of half that size is too low to prevent resets",
+      "C": "Not established by this evidence",
+      "D": "Yes: any positive fee works",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q01",
+    "finding": "F5",
+    "number": "Q01",
+    "text": "With e=0.1 and no experimentation, what was C4's absolute throughput Q?",
+    "options": {
+      "A": "0.00009625",
+      "B": "0.00912375",
+      "C": "0.0000347",
+      "D": "0.0009625",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q02",
+    "finding": "F5",
+    "number": "Q02",
+    "text": "What 95% interval was reported for C4's absolute throughput with e=0.1 and epsilon=0.05?",
+    "options": {
+      "A": "0.1329 to 0.1434",
+      "B": "0.0329 to 0.0434",
+      "C": "0.3458 to 0.3518",
+      "D": "0.1229 to 0.1334",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q03",
+    "finding": "F5",
+    "number": "Q03",
+    "text": "What does the noise parameter e=0.1 mean?",
+    "options": {
+      "A": "Each feedback report flips with probability 0.1",
+      "B": "Every score is shifted down by 0.1",
+      "C": "Each worker's identity is replaced at no cost with probability 0.1",
+      "D": "Buyers experiment with probability 0.1",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q04",
+    "finding": "F5",
+    "number": "Q04",
+    "text": "With e=0.1 and no experimentation, what share of offers did C4 refuse?",
+    "options": {
+      "A": "0.79979",
+      "B": "0.0979",
+      "C": "0.99979",
+      "D": "0.697",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q05",
+    "finding": "F5",
+    "number": "Q05",
+    "text": "In which market configuration was the noise sweep run?",
+    "options": {
+      "A": "Migration 0, involuntary turnover 0.1, voluntary replacement available",
+      "B": "Migration 0.25, involuntary turnover 0.1, voluntary replacement available",
+      "C": "Every configuration of the primary campaign",
+      "D": "Migration 0.25, no involuntary turnover, voluntary replacement unavailable",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q06",
+    "finding": "F5",
+    "number": "Q06",
+    "text": "What was C4's welfare per offer with e=0.1 and epsilon=0.05?",
+    "options": {
+      "A": "0.55",
+      "B": "0",
+      "C": "0.4",
+      "D": "0.8",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q07",
+    "finding": "F5",
+    "number": "Q07",
+    "text": "Which best describes the paired contrast C4-C3 with e=0.1 and epsilon=0.05?",
+    "options": {
+      "A": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "B": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "C": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "D": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q08",
+    "finding": "F5",
+    "number": "Q08",
+    "text": "Which best describes the paired contrast C4-C3 with e=0.1 and no experimentation?",
+    "options": {
+      "A": "Degenerate: the same non-zero difference in every replication, so no t test is estimable (p=1 by rule)",
+      "B": "Nondegenerate (replications vary), and the 95% interval includes zero, so neither an effect nor its absence is shown",
+      "C": "Nondegenerate (replications vary), and the 95% interval excludes zero",
+      "D": "Degenerate: exactly zero in every replication, which is not a demonstrated general equivalence",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q09",
+    "finding": "F5",
+    "number": "Q09",
+    "text": "A C4 market with ten-percent feedback noise can enable buyer experimentation or leave it off. Which does the evidence favour for throughput?",
+    "options": {
+      "A": "Enable it: C4's throughput estimate was substantially higher with experimentation",
+      "B": "Leave it off: experimentation exposes buyers to unreliable sellers",
+      "C": "Either: C4's throughput does not depend on experimentation",
+      "D": "Leave it off: experimentation lowered C4's throughput",
+      "E": "Not stated in the information provided"
+    }
+  },
+  {
+    "id": "F5-Q10",
+    "finding": "F5",
+    "number": "Q10",
+    "text": "An analyst says that C4 still sustained cooperation under ten-percent feedback noise without buyer experimentation. Is that supported?",
+    "options": {
+      "A": "Supported: C4 kept throughput near its noise-free level",
+      "B": "Not established: that setting was not tested",
+      "C": "Supported: organization records are unaffected by feedback noise",
+      "D": "Not supported: C4 completed almost no successful deliveries in that setting",
+      "E": "Not stated in the information provided"
+    }
+  }
+]

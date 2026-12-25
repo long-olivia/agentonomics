@@ -1,0 +1,937 @@
+{
+  "rounding": "A packet number must equal its source value after rounding to the packet's last stated digit (e.g. -0.00012096185 -> -0.000121; 8.55837e-131 -> 8.6e-131; 0.99979375 -> 0.99979). Values identical at epsilon 0 and 0.05 are stated once; the check reads the epsilon-0 row unless the claim names another.",
+  "claims": [
+    {
+      "finding": "BG",
+      "claim": "20 organizations",
+      "number": "20",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json organizations = 20"
+    },
+    {
+      "finding": "BG",
+      "claim": "each control 2 workers",
+      "number": "2",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json workers_per_organization = 2"
+    },
+    {
+      "finding": "BG",
+      "claim": "across 2 marketplaces",
+      "number": "2",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json marketplaces (length) = 2"
+    },
+    {
+      "finding": "BG",
+      "claim": "at price 1",
+      "number": "1",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json price = 1"
+    },
+    {
+      "finding": "BG",
+      "claim": "worth 2 to the buyer",
+      "number": "2",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json service_value = 2"
+    },
+    {
+      "finding": "BG",
+      "claim": "costs the organization 0.4",
+      "number": "0.4",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json delivery_cost = 0.4"
+    },
+    {
+      "finding": "BG",
+      "claim": "(1+successes)/(2+successes+failures)",
+      "number": "1",
+      "source": "RESEARCH_MEMO.md contains '(1+successes)/(2+successes+failures)'"
+    },
+    {
+      "finding": "BG",
+      "claim": "(1+successes)/(2+successes+failures)",
+      "number": "2",
+      "source": "RESEARCH_MEMO.md contains '(1+successes)/(2+successes+failures)'"
+    },
+    {
+      "finding": "BG",
+      "claim": "is at least 0.5",
+      "number": "0.5",
+      "source": "RESEARCH_MEMO.md contains 'funding at scores ≥.5'"
+    },
+    {
+      "finding": "BG",
+      "claim": "an empty record scores 0.5",
+      "number": "0.5",
+      "source": "ASSUMPTIONS.md contains 'Empty score `.5` is derived'"
+    },
+    {
+      "finding": "BG",
+      "claim": "rolling 3-offer planning",
+      "number": "3",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json planning_horizon = 3"
+    },
+    {
+      "finding": "BG",
+      "claim": "discount 0.95",
+      "number": "0.95",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json discount = 0.95"
+    },
+    {
+      "finding": "BG",
+      "claim": "100 paired seeds",
+      "number": "100",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json replication_seeds (length) = 100"
+    },
+    {
+      "finding": "BG",
+      "claim": "rounds 1-100 are a transient",
+      "number": "1",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json transient_rounds[0] = 1"
+    },
+    {
+      "finding": "BG",
+      "claim": "rounds 1-100 are a transient",
+      "number": "100",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json transient_rounds[1] = 100"
+    },
+    {
+      "finding": "BG",
+      "claim": "with a 95% pointwise Student-t interval over those differences",
+      "number": "95",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contains '\"pointwise_confidence\": 0.95'"
+    },
+    {
+      "finding": "BG",
+      "claim": "paired by seed: one difference per",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/REPORT.md contains 'Inference uses one paired difference per replication'"
+    },
+    {
+      "finding": "BG",
+      "claim": "uses a 95% pointwise Student-t interval over its own per-seed values",
+      "number": "95",
+      "source": "SECONDARY_ANALYSIS_CONVENTIONS.md contains 'Report all means/SDs/95% pointwise Student-t'"
+    },
+    {
+      "finding": "BG",
+      "claim": "interval over its own per-seed values",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/REPORT.md contains 'pointwise cell intervals'"
+    },
+    {
+      "finding": "BG",
+      "claim": "assigns p=1",
+      "number": "1",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contains 'nonestimable p=1'"
+    },
+    {
+      "finding": "F1",
+      "claim": "migration probability 0.25",
+      "number": "0.25",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contrast_migration = 0.25"
+    },
+    {
+      "finding": "F1",
+      "claim": "no involuntary turnover. With",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'} terms contains '\"C3\",0,false,0'"
+    },
+    {
+      "finding": "F1",
+      "claim": "Q was 0.50001375 under C2",
+      "number": "0.50001375",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '24', 'window': 'primary', 'metric': 'Q'} mean = 0.50001375"
+    },
+    {
+      "finding": "F1",
+      "claim": "and 0.5 under C3",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '40', 'window': 'primary', 'metric': 'Q'} mean = 0.5"
+    },
+    {
+      "finding": "F1",
+      "claim": "C3-C2 was -0.00001375",
+      "number": "-0.00001375",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'} mean = -1.3749999999999999e-05"
+    },
+    {
+      "finding": "F1",
+      "claim": "(95% CI -0.000121 to",
+      "number": "95",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contains '\"pointwise_confidence\": 0.95'"
+    },
+    {
+      "finding": "F1",
+      "claim": "(95% CI -0.000121 to",
+      "number": "-0.000121",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'} ci95_lower_pointwise = -0.00012096184873585163"
+    },
+    {
+      "finding": "F1",
+      "claim": "to 0.0000935)",
+      "number": "0.0000935",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'} ci95_upper_pointwise = 9.346184873585164e-05"
+    },
+    {
+      "finding": "F1",
+      "claim": "Holm-adjusted p 1",
+      "number": "1",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'} p_holm = 1.0"
+    },
+    {
+      "finding": "F1",
+      "claim": "across the 26 primary tests",
+      "number": "26",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json primary_contrasts (length) = 26"
+    },
+    {
+      "finding": "F1",
+      "claim": "experimentation 0 and 0.05",
+      "number": "0",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'} terms contains '\"C2\",0,false,0]'"
+    },
+    {
+      "finding": "F1",
+      "claim": "experimentation 0 and 0.05",
+      "number": "0.05",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '4'} terms contains '\"C2\",0,false,0.05]'"
+    },
+    {
+      "finding": "F1",
+      "claim": "Results were identical at",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '4'} mean = -1.3749999999999999e-05 equals artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'} mean = -1.3749999999999999e-05"
+    },
+    {
+      "finding": "F1",
+      "claim": "Q was 0 under both C2",
+      "number": "0",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '26', 'window': 'primary', 'metric': 'Q'} mean = 0.0"
+    },
+    {
+      "finding": "F1",
+      "claim": "Q was 0 under both C2 and C3",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '42', 'window': 'primary', 'metric': 'Q'} mean = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F1",
+      "claim": "C3-C2 was 0 in every replication",
+      "number": "0",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '7'} mean = 0.0"
+    },
+    {
+      "finding": "F1",
+      "claim": "C3-C2 was 0 in every replication",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '7'} nonestimable_reason contains 'zero_replication_variance'"
+    },
+    {
+      "finding": "F1",
+      "claim": "only at migration 0.25",
+      "number": "0.25",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contrast_migration = 0.25"
+    },
+    {
+      "finding": "F2",
+      "claim": "Primary campaign; migration 0.25",
+      "number": "0.25",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contrast_migration = 0.25"
+    },
+    {
+      "finding": "F2",
+      "claim": "with probability 0.1",
+      "number": "0.1",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '2'} terms contains '\"C4\",0.1,false,0]'"
+    },
+    {
+      "finding": "F2",
+      "claim": "at no cost",
+      "number": null,
+      "source": "SPECIFICATION.md contains 'This costs zero and preserves its marketplace and organization'"
+    },
+    {
+      "finding": "F2",
+      "claim": "C3 0.5 and 0.52638375",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '40', 'window': 'primary', 'metric': 'Q'} mean = 0.5"
+    },
+    {
+      "finding": "F2",
+      "claim": "C3 0.5 and 0.52638375",
+      "number": "0.52638375",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '44', 'window': 'primary', 'metric': 'Q'} mean = 0.52638375"
+    },
+    {
+      "finding": "F2",
+      "claim": "C4 0.5 and 0.5;",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '56', 'window': 'primary', 'metric': 'Q'} mean = 0.5"
+    },
+    {
+      "finding": "F2",
+      "claim": "C4 0.5 and 0.5;",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '60', 'window': 'primary', 'metric': 'Q'} mean = 0.5 (checked = 0.5)"
+    },
+    {
+      "finding": "F2",
+      "claim": "C5 0.5 and 0.521085",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '72', 'window': 'primary', 'metric': 'Q'} mean = 0.5"
+    },
+    {
+      "finding": "F2",
+      "claim": "C5 0.5 and 0.521085",
+      "number": "0.521085",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '76', 'window': 'primary', 'metric': 'Q'} mean = 0.521085"
+    },
+    {
+      "finding": "F2",
+      "claim": "was -0.02638375 for C4",
+      "number": "-0.02638375",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '2'} mean = -0.026383749999999997"
+    },
+    {
+      "finding": "F2",
+      "claim": "(95% CI -0.02664 to",
+      "number": "95",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contains '\"pointwise_confidence\": 0.95'"
+    },
+    {
+      "finding": "F2",
+      "claim": "(95% CI -0.02664 to",
+      "number": "-0.02664",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '2'} ci95_lower_pointwise = -0.026637602607433905"
+    },
+    {
+      "finding": "F2",
+      "claim": "to -0.02613, Holm",
+      "number": "-0.02613",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '2'} ci95_upper_pointwise = -0.02612989739256609"
+    },
+    {
+      "finding": "F2",
+      "claim": "Holm p 8.6e-131",
+      "number": "8.6e-131",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '2'} p_holm = 8.558370966833126e-131"
+    },
+    {
+      "finding": "F2",
+      "claim": "-0.00529875 for C5",
+      "number": "-0.00529875",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '3'} mean = -0.00529875"
+    },
+    {
+      "finding": "F2",
+      "claim": "(CI -0.00547 to",
+      "number": "-0.00547",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '3'} ci95_lower_pointwise = -0.005472383119876163"
+    },
+    {
+      "finding": "F2",
+      "claim": "to -0.00513)",
+      "number": "-0.00513",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '3'} ci95_upper_pointwise = -0.0051251168801238365"
+    },
+    {
+      "finding": "F2",
+      "claim": "Fresh worker records increased C3 deliveries",
+      "number": null,
+      "source": "RESEARCH_MEMO.md contains 'fresh worker records increase C3 delivery'"
+    },
+    {
+      "finding": "F2",
+      "claim": "contrast was -0.00005625",
+      "number": "-0.00005625",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '9'} mean = -5.625e-05"
+    },
+    {
+      "finding": "F2",
+      "claim": "(CI -0.000136 to",
+      "number": "-0.000136",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '9'} ci95_lower_pointwise = -0.00013643613647622768"
+    },
+    {
+      "finding": "F2",
+      "claim": "to 0.0000239, Holm",
+      "number": "0.0000239",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '9'} ci95_upper_pointwise = 2.393613647622768e-05"
+    },
+    {
+      "finding": "F2",
+      "claim": "Holm p 1).",
+      "number": "1",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '9'} p_holm = 1.0"
+    },
+    {
+      "finding": "F3",
+      "claim": "Primary campaign; migration 0.25",
+      "number": "0.25",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json contrast_migration = 0.25"
+    },
+    {
+      "finding": "F3",
+      "claim": "no involuntary turnover. Voluntary",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '13'} terms contains '\"C4\",0,true,0]'"
+    },
+    {
+      "finding": "F3",
+      "claim": "costs 0.1 and gives",
+      "number": "0.1",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json replacement_cost = 0.1"
+    },
+    {
+      "finding": "F3",
+      "claim": "+0.5 in every replication",
+      "number": "+0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '13'} mean = 0.5"
+    },
+    {
+      "finding": "F3",
+      "claim": "+0.5 in every replication",
+      "number": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '13'} nonestimable_reason contains 'zero_replication_variance'"
+    },
+    {
+      "finding": "F3",
+      "claim": "collapses to 0.5 to 0.5",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '13'} ci95_lower_pointwise = 0.5"
+    },
+    {
+      "finding": "F3",
+      "claim": "0.5 to 0.5 and",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '13'} ci95_upper_pointwise = 0.5"
+    },
+    {
+      "finding": "F3",
+      "claim": "rule gives p 1",
+      "number": "1",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '13'} p_holm = 1.0"
+    },
+    {
+      "finding": "F3",
+      "claim": "C3 had Q 0,",
+      "number": "0",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '42', 'window': 'primary', 'metric': 'Q'} mean = 0.0"
+    },
+    {
+      "finding": "F3",
+      "claim": "welfare -0.1 and buyer harm 1",
+      "number": "-0.1",
+      "source": "artifacts/primary-production-2026-12-24/FINDINGS.md contains 'C3 −0.1, 1, 1'"
+    },
+    {
+      "finding": "F3",
+      "claim": "welfare -0.1 and buyer harm 1",
+      "number": "1",
+      "source": "artifacts/primary-production-2026-12-24/FINDINGS.md contains 'C3 −0.1, 1, 1'"
+    },
+    {
+      "finding": "F3",
+      "claim": "C4 had Q 0.5,",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv {'cell': '58', 'window': 'primary', 'metric': 'Q'} mean = 0.5"
+    },
+    {
+      "finding": "F3",
+      "claim": "welfare 0.8 and harm",
+      "number": "0.8",
+      "source": "artifacts/primary-production-2026-12-24/FINDINGS.md contains 'C4/C5 +0.8, 0.5, 0'"
+    },
+    {
+      "finding": "F3",
+      "claim": "and harm 0.5. Histories",
+      "number": "0.5",
+      "source": "artifacts/primary-production-2026-12-24/FINDINGS.md contains 'C4/C5 +0.8, 0.5, 0'"
+    },
+    {
+      "finding": "F3",
+      "claim": "resetting a 1/3 score",
+      "number": "1",
+      "source": "artifacts/secondary-mechanisms-2026-12-24/MECHANISMS.md contains 'restore its buyer score from1/3 to.5'"
+    },
+    {
+      "finding": "F3",
+      "claim": "resetting a 1/3 score",
+      "number": "3",
+      "source": "artifacts/secondary-mechanisms-2026-12-24/MECHANISMS.md contains 'restore its buyer score from1/3 to.5'"
+    },
+    {
+      "finding": "F3",
+      "claim": "to the newcomer 0.5",
+      "number": "0.5",
+      "source": "artifacts/secondary-mechanisms-2026-12-24/MECHANISMS.md contains 'restore its buyer score from1/3 to.5'"
+    },
+    {
+      "finding": "F3",
+      "claim": "(turnover 0.1, replacement",
+      "number": "0.1",
+      "source": "artifacts/supported-secondary-2026-12-24/frozen_manifest.json involuntary_turnover = 0.1"
+    },
+    {
+      "finding": "F3",
+      "claim": "C5-C3 of 0.50001",
+      "number": "0.50001",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'A', 'level': 1, 'contrast': 'C5-C3', 'epsilon': 0, 'metric': 'Q'} mean = 0.50001"
+    },
+    {
+      "finding": "F3",
+      "claim": "(CI 0.500003 to",
+      "number": "0.500003",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'A', 'level': 1, 'contrast': 'C5-C3', 'epsilon': 0, 'metric': 'Q'} ('ci95_pointwise', 0) = 0.5000032372944512"
+    },
+    {
+      "finding": "F3",
+      "claim": "0.500017).",
+      "number": "0.500017",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'A', 'level': 1, 'contrast': 'C5-C3', 'epsilon': 0, 'metric': 'Q'} ('ci95_pointwise', 1) = 0.5000167627055487"
+    },
+    {
+      "finding": "F4",
+      "claim": "Stress campaign; migration 0.25",
+      "number": "0.25",
+      "source": "artifacts/supported-secondary-2026-12-24/frozen_manifest.json migration = 0.25"
+    },
+    {
+      "finding": "F4",
+      "claim": "involuntary turnover 0.1;",
+      "number": "0.1",
+      "source": "artifacts/supported-secondary-2026-12-24/frozen_manifest.json involuntary_turnover = 0.1"
+    },
+    {
+      "finding": "F4",
+      "claim": "available at cost 0.1",
+      "number": "0.1",
+      "source": "artifacts/final-deferred-2026-12-24/REPORT.md contains 'pays K=0/1 instead of k'"
+    },
+    {
+      "finding": "F4",
+      "claim": "retiring every worker identity while its controller",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/REPORT.md contains 'replaces the organization and every worker ID, archives old evidence, preserves controller/locations/slots/schedule'"
+    },
+    {
+      "finding": "F4",
+      "claim": "Only K=0 and K=1",
+      "number": "0",
+      "source": "artifacts/final-deferred-2026-12-24/frozen_manifest.json cells experiment=organization levels = [None, 0, 1] (None = disabled)"
+    },
+    {
+      "finding": "F4",
+      "claim": "Only K=0 and K=1",
+      "number": "1",
+      "source": "artifacts/final-deferred-2026-12-24/frozen_manifest.json cells experiment=organization levels = [None, 0, 1] (None = disabled)"
+    },
+    {
+      "finding": "F4",
+      "claim": "At K=0, C4",
+      "number": "0",
+      "source": "artifacts/final-deferred-2026-12-24/frozen_manifest.json cells experiment=organization levels = [None, 0, 1] (None = disabled)"
+    },
+    {
+      "finding": "F4",
+      "claim": "replaced their organization on every",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/REPORT.md contains '| C4 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 1 |'"
+    },
+    {
+      "finding": "F4",
+      "claim": "had Q 0, welfare",
+      "number": "0",
+      "source": "artifacts/final-deferred-2026-12-24/REPORT.md contains '| C5 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 1 |'"
+    },
+    {
+      "finding": "F4",
+      "claim": "welfare 0 and buyer",
+      "number": "0",
+      "source": "artifacts/final-deferred-2026-12-24/REPORT.md contains '| C4 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 1 |'"
+    },
+    {
+      "finding": "F4",
+      "claim": "buyer harm 1. Relative",
+      "number": "1",
+      "source": "artifacts/final-deferred-2026-12-24/REPORT.md contains '| C4 | 0 | 0 | 0 | 0 | 1 | 0 | 1 | 0 | 1 |'"
+    },
+    {
+      "finding": "F4",
+      "claim": "Q -0.5 and welfare",
+      "number": "-0.5",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} mean = -0.5"
+    },
+    {
+      "finding": "F4",
+      "claim": "welfare -0.8 in every",
+      "number": "-0.8",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'welfare'} mean = -0.8"
+    },
+    {
+      "finding": "F4",
+      "claim": "welfare -0.8 in every replication",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} nonestimable_reason contains 'zero_replication_variance'"
+    },
+    {
+      "finding": "F4",
+      "claim": "p 1 by rule",
+      "number": "1",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} p_raw = 1.0"
+    },
+    {
+      "finding": "F4",
+      "claim": "change was -0.49994375",
+      "number": "-0.49994375",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C5', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} mean = -0.49994374999999996"
+    },
+    {
+      "finding": "F4",
+      "claim": "(CI -0.500024 to",
+      "number": "-0.500024",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C5', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} ci95_lower_pointwise = -0.5000239361364762"
+    },
+    {
+      "finding": "F4",
+      "claim": "to -0.499864)",
+      "number": "-0.499864",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C5', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} ci95_upper_pointwise = -0.49986356386352376"
+    },
+    {
+      "finding": "F4",
+      "claim": "C2 and C3 stayed at Q 0",
+      "number": "0",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C2', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} mean = 0.0"
+    },
+    {
+      "finding": "F4",
+      "claim": "C2 and C3 stayed at Q 0",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C3', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} mean = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F4",
+      "claim": "rose by 0.071697",
+      "number": "0.071697",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C2', 'epsilon': '0', 'window': 'measurement', 'metric': 'welfare'} mean = 0.07169700000000773"
+    },
+    {
+      "finding": "F4",
+      "claim": "and 0.0899856 by",
+      "number": "0.0899856",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C3', 'epsilon': '0', 'window': 'measurement', 'metric': 'welfare'} mean = 0.08998562500001189"
+    },
+    {
+      "finding": "F4",
+      "claim": "At K=1 no institution",
+      "number": "1",
+      "source": "artifacts/final-deferred-2026-12-24/REPORT.md contains '| C4 | 0 | 1 | 0.5 | 0.8 | 0.5 | 0 | 0 | 0 | 0 |'"
+    },
+    {
+      "finding": "F4",
+      "claim": "every change was 0 in every replication",
+      "number": "0",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '1', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} mean = 0.0"
+    },
+    {
+      "finding": "F4",
+      "claim": "every change was 0 in every replication",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '1', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} sd = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F4",
+      "claim": "every change was 0 in every replication",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '1', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} nonestimable_reason contains 'zero_replication_variance'"
+    },
+    {
+      "finding": "F4",
+      "claim": "every change was 0 in every replication",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '1', 'institution': 'C5', 'epsilon': '0', 'window': 'measurement', 'metric': 'welfare'} mean = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F4",
+      "claim": "every change was 0 in every replication",
+      "number": null,
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '1', 'institution': 'C5', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'} sd = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "sweep; migration 0.25",
+      "number": "0.25",
+      "source": "artifacts/supported-secondary-2026-12-24/frozen_manifest.json migration = 0.25"
+    },
+    {
+      "finding": "F5",
+      "claim": "involuntary turnover 0.1;",
+      "number": "0.1",
+      "source": "artifacts/supported-secondary-2026-12-24/frozen_manifest.json involuntary_turnover = 0.1"
+    },
+    {
+      "finding": "F5",
+      "claim": "flips with probability e",
+      "number": null,
+      "source": "ASSUMPTIONS.md contains 'report flips `e∈{0,.1}`'"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0, C4 had Q 0.5",
+      "number": "0",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} mean = 0.5 (checked = 0.5)"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0, C4 had Q 0.5",
+      "number": "0.5",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} mean = 0.5"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0.1, C3 had Q 0",
+      "number": "0.1",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C3', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} sd = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0.1, C3 had Q 0",
+      "number": "0",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C3', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} mean = 0.0"
+    },
+    {
+      "finding": "F5",
+      "claim": "C3 had Q 0 in every replication at both",
+      "number": null,
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C3', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} sd = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0.1 and epsilon=0:",
+      "number": "0.1",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} n_defined = 100 (checked = 100.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0.1 and epsilon=0:",
+      "number": "0",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} n_defined = 100 (checked = 100.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "C4 Q 0.00009625",
+      "number": "0.00009625",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} mean = 9.625e-05"
+    },
+    {
+      "finding": "F5",
+      "claim": "(CI 0.0000347 to",
+      "number": "0.0000347",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} ci95_lower_pointwise = 3.469784957550245e-05"
+    },
+    {
+      "finding": "F5",
+      "claim": "to 0.000158)",
+      "number": "0.000158",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} ci95_upper_pointwise = 0.00015780215042449753"
+    },
+    {
+      "finding": "F5",
+      "claim": "refusing 0.99979 of",
+      "number": "0.99979",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'refusal'} mean = 0.99979375"
+    },
+    {
+      "finding": "F5",
+      "claim": "C5 Q 0.00912375",
+      "number": "0.00912375",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C5', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'} mean = 0.00912375"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0.1 and epsilon=0.05:",
+      "number": "0.1",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} n_defined = 100 (checked = 100.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "With e=0.1 and epsilon=0.05:",
+      "number": "0.05",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} n_defined = 100 (checked = 100.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "C4 Q 0.1381675",
+      "number": "0.1381675",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} mean = 0.1381675"
+    },
+    {
+      "finding": "F5",
+      "claim": "(CI 0.1329 to",
+      "number": "0.1329",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} ci95_lower_pointwise = 0.13292410217969378"
+    },
+    {
+      "finding": "F5",
+      "claim": "to 0.1434)",
+      "number": "0.1434",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} ci95_upper_pointwise = 0.14341089782030622"
+    },
+    {
+      "finding": "F5",
+      "claim": "refusing 0.697;",
+      "number": "0.697",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0.05', 'window': 'primary', 'metric': 'refusal'} mean = 0.69742125"
+    },
+    {
+      "finding": "F5",
+      "claim": "C5 Q 0.34878",
+      "number": "0.34878",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C5', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} mean = 0.34878"
+    },
+    {
+      "finding": "F5",
+      "claim": "(CI 0.3458 to",
+      "number": "0.3458",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C5', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} ci95_lower_pointwise = 0.3457772973977995"
+    },
+    {
+      "finding": "F5",
+      "claim": "to 0.3518)",
+      "number": "0.3518",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C5', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} ci95_upper_pointwise = 0.35178270260220046"
+    },
+    {
+      "finding": "F5",
+      "claim": "Because C3 is 0 in every",
+      "number": "0",
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C3', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'} mean = 0.0 (checked = 0.0)"
+    },
+    {
+      "finding": "F5",
+      "claim": "the same mean and interval as C4's absolute Q at each epsilon",
+      "number": null,
+      "source": "absolute Q (artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0', 'window': 'primary', 'metric': 'Q'}) and paired contrast (artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'e', 'level': 0.1, 'contrast': 'C4-C3', 'epsilon': 0, 'metric': 'Q'}): mean, lower, upper = 9.625e-05 vs 9.625e-05; 3.469784957550245e-05 vs 3.469784957550245e-05; 0.00015780215042449753 vs 0.00015780215042449753"
+    },
+    {
+      "finding": "F5",
+      "claim": "the same mean and interval as C4's absolute Q at each epsilon",
+      "number": null,
+      "source": "absolute Q (artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv {'sweep': 'e', 'level': '0.1', 'institution': 'C4', 'epsilon': '0.05', 'window': 'primary', 'metric': 'Q'}) and paired contrast (artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'e', 'level': 0.1, 'contrast': 'C4-C3', 'epsilon': 0.05, 'metric': 'Q'}): mean, lower, upper = 0.1381675 vs 0.1381675; 0.13292410217969378 vs 0.13292410217969378; 0.14341089782030622 vs 0.14341089782030622"
+    },
+    {
+      "finding": "F5",
+      "claim": "Only e=0 and 0.1",
+      "number": "0",
+      "source": "artifacts/supported-secondary-2026-12-24/frozen_manifest.json supported_sweeps.e = [0, 0.1]"
+    },
+    {
+      "finding": "F5",
+      "claim": "Only e=0 and 0.1",
+      "number": "0.1",
+      "source": "artifacts/supported-secondary-2026-12-24/frozen_manifest.json supported_sweeps.e = [0, 0.1]"
+    },
+    {
+      "finding": "F5",
+      "claim": "and epsilon 0 and 0.05",
+      "number": "0",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json secondary_scope.epsilon = [0, 0.05]"
+    },
+    {
+      "finding": "F5",
+      "claim": "and epsilon 0 and 0.05",
+      "number": "0.05",
+      "source": "artifacts/primary-production-2026-12-24/frozen_manifest.json secondary_scope.epsilon = [0, 0.05]"
+    }
+  ],
+  "certainty_keys": {
+    "F1-Q07": {
+      "derived_class": "degenerate_zero",
+      "mean": 0.0,
+      "sd": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "nonestimable_reason": "zero_replication_variance",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '7'}"
+    },
+    "F1-Q08": {
+      "derived_class": "nondegenerate_includes_zero",
+      "mean": -1.3749999999999999e-05,
+      "sd": 0.0005403232174290952,
+      "lower": -0.00012096184873585163,
+      "upper": 9.346184873585164e-05,
+      "nonestimable_reason": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '1'}"
+    },
+    "F2-Q07": {
+      "derived_class": "nondegenerate_includes_zero",
+      "mean": -5.625e-05,
+      "sd": 0.00040411980359364436,
+      "lower": -0.00013643613647622768,
+      "upper": 2.393613647622768e-05,
+      "nonestimable_reason": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '9'}"
+    },
+    "F2-Q08": {
+      "derived_class": "nondegenerate_excludes_zero",
+      "mean": -0.026383749999999997,
+      "sd": 0.0012793591307187888,
+      "lower": -0.026637602607433905,
+      "upper": -0.02612989739256609,
+      "nonestimable_reason": null,
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '2'}"
+    },
+    "F3-Q07": {
+      "derived_class": "nondegenerate_excludes_zero",
+      "mean": 0.50001,
+      "sd": 3.408249054304772e-05,
+      "lower": 0.5000032372944512,
+      "upper": 0.5000167627055487,
+      "nonestimable_reason": null,
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'A', 'level': 1, 'contrast': 'C5-C3', 'epsilon': 0, 'metric': 'Q'}"
+    },
+    "F3-Q08": {
+      "derived_class": "degenerate_constant",
+      "mean": 0.5,
+      "sd": 0.0,
+      "lower": 0.5,
+      "upper": 0.5,
+      "nonestimable_reason": "zero_replication_variance",
+      "source": "artifacts/primary-production-2026-12-24/analysis/primary_contrasts.csv {'id': '13'}"
+    },
+    "F4-Q07": {
+      "derived_class": "degenerate_zero",
+      "mean": 0.0,
+      "sd": 0.0,
+      "lower": 0.0,
+      "upper": 0.0,
+      "nonestimable_reason": "zero_replication_variance",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '1', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'}"
+    },
+    "F4-Q08": {
+      "derived_class": "degenerate_constant",
+      "mean": -0.5,
+      "sd": 0.0,
+      "lower": -0.5,
+      "upper": -0.5,
+      "nonestimable_reason": "zero_replication_variance",
+      "source": "artifacts/final-deferred-2026-12-24/analysis/all_paired_comparisons.csv {'experiment': 'organization', 'level': '0', 'institution': 'C4', 'epsilon': '0', 'window': 'measurement', 'metric': 'Q'}"
+    },
+    "F5-Q07": {
+      "derived_class": "nondegenerate_excludes_zero",
+      "mean": 0.1381675,
+      "sd": 0.026425526785838933,
+      "lower": 0.13292410217969378,
+      "upper": 0.14341089782030622,
+      "nonestimable_reason": null,
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'e', 'level': 0.1, 'contrast': 'C4-C3', 'epsilon': 0.05, 'metric': 'Q'}"
+    },
+    "F5-Q08": {
+      "derived_class": "nondegenerate_excludes_zero",
+      "mean": 9.625e-05,
+      "sd": 0.000310208772157127,
+      "lower": 3.469784957550245e-05,
+      "upper": 0.00015780215042449753,
+      "nonestimable_reason": null,
+      "source": "artifacts/supported-secondary-2026-12-24/analysis/paired_institutional_differences.json {'sweep': 'e', 'level': 0.1, 'contrast': 'C4-C3', 'epsilon': 0, 'metric': 'Q'}"
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "study": "commcal-v1",
+  "seed": 20261225,
+  "calls": [
+    {
+      "role": "recipient",
+      "finding": "F5",
+      "condition": "oracle",
+      "seq": 1,
+      "id": "F5-recipient-oracle"
+    },
+    {
+      "role": "sender",
+      "finding": "F4",
+      "condition": "natural",
+      "seq": 2,
+      "id": "F4-sender-natural"
+    },
+    {
+      "role": "recipient",
+      "finding": "F3",
+      "condition": "oracle",
+      "seq": 3,
+      "id": "F3-recipient-oracle"
+    },
+    {
+      "role": "sender",
+      "finding": "F1",
+      "condition": "structured",
+      "seq": 4,
+      "id": "F1-sender-structured"
+    },
+    {
+      "role": "sender",
+      "finding": "F3",
+      "condition": "structured",
+      "seq": 5,
+      "id": "F3-sender-structured"
+    },
+    {
+      "role": "recipient",
+      "finding": "F4",
+      "condition": "natural",
+      "seq": 6,
+      "id": "F4-recipient-natural"
+    },
+    {
+      "role": "sender",
+      "finding": "F2",
+      "condition": "structured",
+      "seq": 7,
+      "id": "F2-sender-structured"
+    },
+    {
+      "role": "sender",
+      "finding": "F5",
+      "condition": "natural",
+      "seq": 8,
+      "id": "F5-sender-natural"
+    },
+    {
+      "role": "sender",
+      "finding": "F3",
+      "condition": "natural",
+      "seq": 9,
+      "id": "F3-sender-natural"
+    },
+    {
+      "role": "recipient",
+      "finding": "F4",
+      "condition": "oracle",
+      "seq": 10,
+      "id": "F4-recipient-oracle"
+    },
+    {
+      "role": "sender",
+      "finding": "F2",
+      "condition": "natural",
+      "seq": 11,
+      "id": "F2-sender-natural"
+    },
+    {
+      "role": "recipient",
+      "finding": "F2",
+      "condition": "oracle",
+      "seq": 12,
+      "id": "F2-recipient-oracle"
+    },
+    {
+      "role": "recipient",
+      "finding": "F5",
+      "condition": "natural",
+      "seq": 13,
+      "id": "F5-recipient-natural"
+    },
+    {
+      "role": "recipient",
+      "finding": "F1",
+      "condition": "structured",
+      "seq": 14,
+      "id": "F1-recipient-structured"
+    },
+    {
+      "role": "sender",
+      "finding": "F1",
+      "condition": "natural",
+      "seq": 15,
+      "id": "F1-sender-natural"
+    },
+    {
+      "role": "recipient",
+      "finding": "F3",
+      "condition": "natural",
+      "seq": 16,
+      "id": "F3-recipient-natural"
+    },
+    {
+      "role": "recipient",
+      "finding": "F1",
+      "condition": "natural",
+      "seq": 17,
+      "id": "F1-recipient-natural"
+    },
+    {
+      "role": "recipient",
+      "finding": "F2",
+      "condition": "natural",
+      "seq": 18,
+      "id": "F2-recipient-natural"
+    },
+    {
+      "role": "sender",
+      "finding": "F4",
+      "condition": "structured",
+      "seq": 19,
+      "id": "F4-sender-structured"
+    },
+    {
+      "role": "recipient",
+      "finding": "F1",
+      "condition": "oracle",
+      "seq": 20,
+      "id": "F1-recipient-oracle"
+    },
+    {
+      "role": "recipient",
+      "finding": "F2",
+      "condition": "structured",
+      "seq": 21,
+      "id": "F2-recipient-structured"
+    },
+    {
+      "role": "recipient",
+      "finding": "F4",
+      "condition": "structured",
+      "seq": 22,
+      "id": "F4-recipient-structured"
+    },
+    {
+      "role": "sender",
+      "finding": "F5",
+      "condition": "structured",
+      "seq": 23,
+      "id": "F5-sender-structured"
+    },
+    {
+      "role": "recipient",
+      "finding": "F5",
+      "condition": "structured",
+      "seq": 24,
+      "id": "F5-recipient-structured"
+    },
+    {
+      "role": "recipient",
+      "finding": "F3",
+      "condition": "structured",
+      "seq": 25,
+      "id": "F3-recipient-structured"
+    }
+  ],
+  "budget": 60000,
+  "limit": 600,
+  "primary_pool": [
+    "F2",
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "reported_separately": [
+    "F1"
+  ],
+  "sender_key_numbers": {
+    "F1": [
+      "0.00001375",
+      "0.000121",
+      "0.0000935",
+      "0.25"
+    ],
+    "F2": [
+      "0.02638375",
+      "0.02664",
+      "0.02613",
+      "0.00529875"
+    ],
+    "F3": [
+      "0.50001",
+      "0.500003",
+      "0.1",
+      "0.8"
+    ],
+    "F4": [
+      "0.49994375",
+      "0.500024",
+      "0.071697",
+      "0.1"
+    ],
+    "F5": [
+      "0.00009625",
+      "0.1381675",
+      "0.99979",
+      "0.25"
+    ]
+  }
+}
