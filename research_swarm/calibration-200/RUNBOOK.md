@@ -1,6 +1,6 @@
 # coord200 operator runbook
 
-Prepared 2026-12-25 for commit `5723277956c9b7cb1935024625a1f207602c5351` and workflow `c101b1be708983cf8b1c858c28657889a9c7c854f474e6322e9a742dc3049fd5`. **Nothing here is authorized until the owner authorizes it in writing for this commit and these manifests.** Run every block in the operator's own terminal, from the repository root, with bash. Coding agents must not run sections 2–6.
+Prepared 2026-12-25 for implementation commit `5723277956c9b7cb1935024625a1f207602c5351` and workflow `c101b1be708983cf8b1c858c28657889a9c7c854f474e6322e9a742dc3049fd5`. **Nothing here is authorized until the owner authorizes it in writing for this commit and these manifests.** Run every block in the operator's own terminal, from the repository root, with bash. Coding agents must not run sections 2–6.
 
 Frozen order: (1) `coord200-combined`, (2) `coord200-separate`. **Run each condition in its own fresh UTC day.** Section 0 explains why.
 
@@ -24,7 +24,11 @@ Start a condition early in a UTC day, for example after 00:15 UTC. New calls are
 
 ```bash
 cd "$(git rev-parse --show-toplevel)"
-test "$(git rev-parse HEAD)" = 5723277956c9b7cb1935024625a1f207602c5351 && git diff --quiet HEAD -- research_swarm agentonomics RESEARCH_MEMO.md && echo "commit OK"
+# Later documentation-only commits are allowed. The frozen implementation commit must be an ancestor of HEAD,
+# and no fingerprinted, frozen or manifest file may differ from it, either committed or in the working tree.
+impl=5723277956c9b7cb1935024625a1f207602c5351
+frozen=(RESEARCH_MEMO.md agentonomics research_swarm/evaluator.py research_swarm/store.py research_swarm/live.py research_swarm/__main__.py research_swarm/investigator research_swarm/confirmation.py research_swarm/test_confirmation.py research_swarm/calibration-200/combined.json research_swarm/calibration-200/separate.json research_swarm/calibration-200/confirmation_panel.json research_swarm/calibration-200/CONFIRMATION_PROTOCOL.md research_swarm/calibration-200/RUBRIC.md research_swarm/calibration-200/SHA256SUMS)
+git merge-base --is-ancestor "$impl" HEAD && git diff --quiet "$impl" -- "${frozen[@]}" && echo "implementation commit OK (HEAD $(git rev-parse --short HEAD))"
 test "$(python3 -c 'from research_swarm.investigator import work;print(work.fingerprint())')" = c101b1be708983cf8b1c858c28657889a9c7c854f474e6322e9a742dc3049fd5 && echo "fingerprint OK"
 common=(--arm swarm --agents 5 --turns 20 --profile pilot --archive on-demand --budget 250000 --daily-cap 1000000)
 for c in combined separate; do python3 -m research_swarm.investigator manifest --study "coord200-$c" --submission "$c" "${common[@]}" | diff -u "research_swarm/calibration-200/$c.json" - && echo "$c manifest OK"; done
