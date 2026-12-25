@@ -14,9 +14,10 @@ import time
 
 from research_swarm import store
 from research_swarm.__main__ import HOME
-from research_swarm.live import Gate, MAX_DAILY, MODEL, OUTPUT
+from research_swarm.live import MAX_DAILY, MODEL, OUTPUT
 from . import diagnostic as lab, work
 from .replay import replay
+from .trace import TracedGate
 
 PROGRAM = """Study trust, autonomous coordination and institutional design using available evidence.
 The initial diagnostic asks when reputation and reset costs change cooperation. You choose your
@@ -116,15 +117,23 @@ async def run(db,ledger,args,gate=None):
     checked=0.
 
     async def turn(actor,call,view,request):
-        if gate:
-            raw,used=await asyncio.to_thread(gate.infer,request)
-        else:
-            raw=lab.canonical(fixture(args,actor,view))
-            used=(len(lab.canonical(request))+len(raw)+3)//4
-            await asyncio.sleep(0)
+        trace={}
+        try:
+            if gate:
+                raw,used=await asyncio.to_thread(gate.infer,request,trace)
+            else:
+                raw=lab.canonical(fixture(args,actor,view))
+                used=(len(lab.canonical(request))+len(raw)+3)//4
+                trace.update(outcome="fixture",response=dict(choices=[dict(index=0,finish_reason=None,content=raw)],
+                                                              usage=dict(estimated_total_tokens=used)))
+                await asyncio.sleep(0)
+        finally:
+            # Before any overrun stop or normalization, so failures and crashes stay visible.
+            work.record_response(db,call,actor,trace)
         reserved=ledger.execute("SELECT reserved FROM calls WHERE id=?",(call,)).fetchone()[0]
         if used>reserved:
             charge(ledger,call,used)
+        provided=raw
         if args.submission=="separate":
             try:
                 action=json.loads(raw)
@@ -132,7 +141,7 @@ async def run(db,ledger,args,gate=None):
                     raw='{"kind":"combined submission disabled"}'
             except (TypeError,ValueError,RecursionError):
                 pass
-        work.settle(db,call,actor,raw,view,used,args.arm=="swarm")
+        work.settle(db,call,actor,raw,view,used,args.arm=="swarm",provided)
         charge(ledger,call,used)
 
     async def job(row):
@@ -278,7 +287,7 @@ def main():
                     gate=None
                     if args.live:
                         stopped=ledger.execute("SELECT coalesce(max(ts),0) FROM events WHERE kind IN ('halt','uncertain')").fetchone()[0]
-                        gate=Gate(directory/"authorization.json",args,stopped)
+                        gate=TracedGate(directory/"authorization.json",args,stopped)
                         if gate.initial.get("workflow")!=config or gate.initial.get("turns")!=args.turns:
                             raise ValueError("investigator grant scope mismatch")
                     work.initialize(db,config)

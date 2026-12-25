@@ -22,6 +22,12 @@ CREATE TABLE IF NOT EXISTS questions(id INTEGER PRIMARY KEY, owner INT, state TE
 CREATE TABLE IF NOT EXISTS jobs(id INTEGER PRIMARY KEY, scope INT,spec TEXT,status TEXT,result INT, UNIQUE(scope,spec));
 CREATE TABLE IF NOT EXISTS requests(event INTEGER PRIMARY KEY,job INT,actor INT);
 CREATE TABLE IF NOT EXISTS turns(call INTEGER PRIMARY KEY,actor INT,action INT,used INT);
+CREATE TABLE IF NOT EXISTS responses(call INTEGER PRIMARY KEY,ts REAL,actor INT,outcome TEXT,finish TEXT,trace TEXT);
+CREATE TABLE IF NOT EXISTS validations(call INTEGER PRIMARY KEY,status TEXT,reason TEXT,action INT,normalized TEXT);
+CREATE TRIGGER IF NOT EXISTS responses_u BEFORE UPDATE ON responses BEGIN SELECT RAISE(ABORT,'immutable'); END;
+CREATE TRIGGER IF NOT EXISTS responses_d BEFORE DELETE ON responses BEGIN SELECT RAISE(ABORT,'immutable'); END;
+CREATE TRIGGER IF NOT EXISTS validations_u BEFORE UPDATE ON validations BEGIN SELECT RAISE(ABORT,'immutable'); END;
+CREATE TRIGGER IF NOT EXISTS validations_d BEFORE DELETE ON validations BEGIN SELECT RAISE(ABORT,'immutable'); END;
 """
 ACTIONS = {"question","offer","claim","release","abandon","resolve","review","hypothesis",
            "message","search","wait","primitive","submit"}
@@ -215,18 +221,33 @@ def act(db, actor, action, seen, shared):
     return eid
 
 
-def settle(db, call, actor, raw, view, used, shared):
+def record_response(db, call, actor, trace):
+    """Persist the provider reply (or its absence) before normalization, in its own commit."""
+    trace=dict(trace) if trace else {"outcome":"untraced"}
+    choices=(trace.get("response") or {}).get("choices") or [{}]
+    with transaction(db):
+        db.execute("INSERT INTO responses VALUES(?,?,?,?,?,?)",
+                   (call,time.time(),actor,str(trace.get("outcome")),choices[0].get("finish_reason"),
+                    json.dumps(trace,sort_keys=True,default=str)))
+
+
+def settle(db, call, actor, raw, view, used, shared, provided=None):
+    """``provided`` is the provider's content when the controller rewrote it before validation."""
     with transaction(db):
         seen=[r["id"] for r in view["records"]]
         db.execute("UPDATE actors SET sleep=0,cursor=? WHERE id=?",(view["cursor"],actor))
         db.execute("SAVEPOINT action")
         try:
             eid=act(db,actor,json.loads(raw),seen,shared)
+            status,reason="accepted",None
         except (TypeError,ValueError,KeyError,RecursionError) as exc:
             db.execute("ROLLBACK TO action")
+            status,reason="rejected",f"{type(exc).__name__}: {exc}"[:200]
             eid=event(db,"rejected",actor,actor,{"text":str(exc)[:200]})
         db.execute("RELEASE action")
         db.execute("INSERT INTO turns VALUES(?,?,?,?)",(call,actor,eid,used))
+        normalized=raw if provided is not None and provided!=raw else None
+        db.execute("INSERT INTO validations VALUES(?,?,?,?,?)",(call,status,reason,eid,normalized))
 
 
 def notify(db, actor, submission, job, receipt):
@@ -302,7 +323,23 @@ def report(db):
                 duplicates.setdefault(key,r["id"])
             scientific.append(item)
     result["turns"]=[dict(r) for r in db.execute("SELECT * FROM turns ORDER BY action")]
+    result["responses"]=responses(db)
     result["archive"]=scientific
     result["revision_citations"]={k:{"downstream":uses,"first_direct_exposure":seen}
                                   for k,(_,uses,seen) in stale.items()}
     return result
+
+
+def responses(db):
+    """Per-call decision trace: provider reply as received, then validation disposition.
+
+    A response without a validation row was received but never settled (for example a crash
+    or an overrun stop); a validation without a response predates trace capture.
+    """
+    rows=db.execute("""SELECT r.call,r.ts,r.actor,r.outcome,r.finish,r.trace,v.status,v.reason,v.action,v.normalized
+      FROM responses r LEFT JOIN validations v ON v.call=r.call ORDER BY r.call""")
+    return [dict(call=r["call"],ts=r["ts"],actor=r["actor"],outcome=r["outcome"],finish_reason=r["finish"],
+                 trace=json.loads(r["trace"]),
+                 validation=None if r["status"] is None else
+                 dict(status=r["status"],reason=r["reason"],action=r["action"],normalized=r["normalized"]))
+            for r in rows]

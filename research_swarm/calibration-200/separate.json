@@ -7,7 +7,7 @@
     "submission": "separate",
     "archive": "on-demand",
     "budget": 250000,
-    "version": "c579705f428d7ff0d5d19dd28f364ff4bcac2362cb1b6a9bd6855369981ca493",
+    "version": "c101b1be708983cf8b1c858c28657889a9c7c854f474e6322e9a742dc3049fd5",
     "model": "gpt-5.4-mini-2026-03-17"
   },
   "turns": 20

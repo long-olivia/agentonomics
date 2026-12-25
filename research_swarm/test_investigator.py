@@ -146,7 +146,7 @@ def test_scheduler_and_checkpoint(tmp_path,arm,n,monkeypatch):
     ledger=store.connect(tmp_path/"billing")
     work.initialize(db,config)
     engine.register(ledger,args.key,config)
-    monkeypatch.setattr(engine.Gate,"infer",lambda *a:pytest.fail("network"))
+    monkeypatch.setattr(engine.TracedGate,"infer",lambda *a:pytest.fail("network"))
     asyncio.run(engine.run(db,ledger,args))
     db.close()
     db=work.connect(path)
@@ -260,13 +260,16 @@ def test_live_driver_requires_monitor_and_stops_on_failure(tmp_path,monkeypatch)
         def ready(self,now):
             assert self.checked
             return 0
-        def infer(self,request):
+        def infer(self,request,trace):
             assert request["max_completion_tokens"]==768
+            trace.update(outcome="unavailable",error="RuntimeError: provider authorization revoked")
             raise RuntimeError("provider authorization revoked")
     with pytest.raises(RuntimeError,match="revoked"):
         asyncio.run(engine.run(db,ledger,args,Provider()))
     assert ledger.execute("SELECT count(*) FROM calls").fetchone()[0]==1
     assert work.summary(db)["accounted_tokens"]==0
+    (r,)=work.responses(db)
+    assert (r["outcome"],r["validation"])==("unavailable",None) and "revoked" in r["trace"]["error"]
     store.recover(ledger)
     assert ledger.execute("SELECT status FROM calls").fetchone()[0]=="uncertain"
     db.close()
@@ -309,7 +312,7 @@ def test_finite_live_calibration_cannot_restart_its_call_allowance(tmp_path,monk
             self.checked=time.time()
         def ready(self,now):
             return 0
-        def infer(self,request):
+        def infer(self,request,trace):
             return json.dumps(dict(kind="hypothesis",text="A",refs=[])),640
     asyncio.run(engine.run(db,ledger,args,Provider()))
     asyncio.run(engine.run(db,ledger,args,Provider()))
@@ -337,3 +340,177 @@ def test_stale_simultaneous_claims_have_one_owner(tmp_path):
     assert work.summary(db)["events"]["rejected"]==1
     assert work.summary(db)["questions"][0]["owner"] in (1,2)
     db.close()
+
+
+# --- Response trace preservation (no provider traffic; fake HTTP layer) ---------------------
+
+KEY="sk-proj-FAKE-0123456789abcdef"
+ADMIN="sk-admin-FAKE-0123456789abcdef"
+
+
+def completion(content,finish="stop",**extra):
+    usage=dict(prompt_tokens=500,completion_tokens=140,total_tokens=640,
+               prompt_tokens_details=dict(cached_tokens=0),
+               completion_tokens_details=dict(reasoning_tokens=64))
+    return dict(id="chatcmpl-test",object="chat.completion",created=1,model=engine.MODEL,
+                system_fingerprint="fp_test",service_tier="default",usage=usage,
+                choices=[dict(index=0,finish_reason=finish,message=dict(role="assistant",content=content,refusal=None))],
+                **extra)
+
+
+def traced(monkeypatch,tmp_path,replies):
+    from research_swarm import live
+    from research_swarm.investigator import trace as tracing
+    monkeypatch.setenv("OPENAI_API_KEY",KEY)
+    monkeypatch.setenv("OPENAI_ADMIN_KEY",ADMIN)
+    monkeypatch.setenv("OPENAI_ORG_ID","org-FAKEORGANIZATION")
+    monkeypatch.setenv("OPENAI_PROJECT_ID","proj_FAKEPROJECT")
+    sent=[]
+    def fake(path,key,org,project=None,body=None):
+        assert path=="chat/completions" and key==KEY
+        sent.append(body)
+        reply=replies.pop(0)
+        if isinstance(reply,Exception):
+            raise reply
+        return reply
+    monkeypatch.setattr(live,"request",fake)
+    class Gate(tracing.TracedGate):
+        def __init__(self):
+            self.key,self.org,self.project=KEY,"org-FAKEORGANIZATION","proj_FAKEPROJECT"
+            self.checked=0
+        def refresh(self):
+            self.checked=time.time()
+        def ready(self,now):
+            return 0
+    monkeypatch.setattr(engine,"HOME",tmp_path)
+    return Gate(),sent
+
+
+def live_study(tmp_path,submission,agents=1,turns=1):
+    cfg=settings(agents=agents,arm="single" if agents==1 else "swarm",submission=submission)
+    args=SimpleNamespace(**cfg,key=f"investigator/test/{cfg['arm']}",turns=turns,daily_cap=100000)
+    ledger=store.connect(tmp_path/"ledger")
+    db=work.connect(tmp_path/"study")
+    work.initialize(db,cfg)
+    engine.register(ledger,args.key,cfg)
+    return args,ledger,db
+
+
+def secrets_absent(db,tmp_path):
+    dump="\n".join(db.iterdump())
+    for secret in (KEY,ADMIN,"org-FAKEORGANIZATION","proj_FAKEPROJECT","Authorization","Bearer"):
+        assert secret not in dump
+
+
+def test_separate_condition_preserves_original_reply_before_rewrite(tmp_path,monkeypatch):
+    original=json.dumps(dict(kind="review",text="Test the fee.",refs=[1],experiment=SPEC,prediction="Q rises"))
+    leak=completion(original,headers={"Authorization":"Bearer "+KEY},api_key=KEY)
+    gate,sent=traced(monkeypatch,tmp_path,[leak])
+    args,ledger,db=live_study(tmp_path,"separate")
+    asyncio.run(engine.run(db,ledger,args,gate))
+    (r,)=work.responses(db)
+    assert r["outcome"]=="valid_receipt" and r["finish_reason"]=="stop"
+    assert r["trace"]["response"]["choices"][0]["content"]==original
+    assert r["trace"]["response"]["usage"]["completion_tokens_details"]=={"reasoning_tokens":64}
+    assert "headers" not in r["trace"]["response"] and "api_key" not in r["trace"]["response"]
+    v=r["validation"]
+    assert v["status"]=="rejected" and "unknown action" in v["reason"]
+    assert v["normalized"]=='{"kind":"combined submission disabled"}'
+    assert work.summary(db)["jobs"]=={}
+    assert ledger.execute("SELECT charged,status FROM calls").fetchone()[:]==(640,"done")
+    exposure=db.execute("SELECT body FROM events WHERE kind='exposure'").fetchone()[0]
+    assert json.loads(exposure)["call"]==r["call"]
+    assert "responses" in work.report(db)
+    secrets_absent(db,tmp_path)
+    ledger.close(); db.close()
+
+
+@pytest.mark.parametrize("content,finish,reason",[
+    ('{"kind":"review","text":"trunc',"length","JSONDecodeError"),
+    (None,"content_filter","TypeError"),
+])
+def test_malformed_and_truncated_replies_are_kept_verbatim(tmp_path,monkeypatch,content,finish,reason):
+    gate,_=traced(monkeypatch,tmp_path,[completion(content,finish)])
+    args,ledger,db=live_study(tmp_path,"combined")
+    asyncio.run(engine.run(db,ledger,args,gate))
+    (r,)=work.responses(db)
+    assert r["finish_reason"]==finish and r["trace"]["response"]["choices"][0]["content"]==content
+    assert r["validation"]["status"]=="rejected" and r["validation"]["reason"].startswith(reason)
+    assert r["validation"]["normalized"] is None
+    ledger.close(); db.close()
+
+
+def test_combined_condition_accepts_and_links_action(tmp_path,monkeypatch):
+    reply=json.dumps(dict(kind="question",text="Does C4 recover?",refs=[1],experiment=SPEC,prediction="Q rises"))
+    gate,_=traced(monkeypatch,tmp_path,[completion(reply)])
+    args,ledger,db=live_study(tmp_path,"combined")
+    asyncio.run(engine.run(db,ledger,args,gate))
+    (r,)=work.responses(db)
+    turn_row=db.execute("SELECT action FROM turns WHERE call=?",(r["call"],)).fetchone()
+    assert r["validation"]==dict(status="accepted",reason=None,action=turn_row[0],normalized=None)
+    assert work.summary(db)["jobs"]=={"done":1}
+    ledger.close(); db.close()
+
+
+def test_provider_error_and_bad_receipt_are_recorded_without_secrets(tmp_path,monkeypatch):
+    gate,_=traced(monkeypatch,tmp_path,[RuntimeError("provider HTTP 429 "+KEY)])
+    args,ledger,db=live_study(tmp_path,"combined")
+    with pytest.raises(RuntimeError,match="429"):
+        asyncio.run(engine.run(db,ledger,args,gate))
+    (r,)=work.responses(db)
+    assert r["outcome"]=="unavailable" and r["validation"] is None and "[redacted]" in r["trace"]["error"]
+    secrets_absent(db,tmp_path)
+    ledger.close(); db.close()
+    for f in tmp_path.glob("study*"): f.unlink()
+    for f in tmp_path.glob("ledger*"): f.unlink()
+    bad=completion('{"kind":"wait","text":"w","refs":[]}')
+    bad["usage"]["total_tokens"]=1
+    gate,_=traced(monkeypatch,tmp_path,[bad])
+    args,ledger,db=live_study(tmp_path,"combined")
+    with pytest.raises(ValueError,match="incomplete token receipt"):
+        asyncio.run(engine.run(db,ledger,args,gate))
+    (r,)=work.responses(db)
+    assert r["outcome"]=="invalid_receipt" and r["trace"]["response"]["usage"]["total_tokens"]==1
+    store.recover(ledger)
+    assert ledger.execute("SELECT status FROM calls").fetchone()[0]=="uncertain"
+    ledger.close(); db.close()
+
+
+def test_traced_gate_matches_legacy_acceptance(monkeypatch,tmp_path):
+    from research_swarm import live
+    cases=[completion("{}"),dict(completion("{}"),model="other"),
+           dict(completion("{}"),usage=dict(prompt_tokens=1,completion_tokens=1,total_tokens=3))]
+    for case in cases:
+        outcomes=[]
+        for cls in ("legacy","traced"):
+            gate,_=traced(monkeypatch,tmp_path,[json.loads(json.dumps(case))])
+            call=(lambda b:live.Gate.infer(gate,b)) if cls=="legacy" else gate.infer
+            try:
+                outcomes.append(call({}))
+            except Exception as exc:
+                outcomes.append((type(exc),str(exc)))
+        assert outcomes[0]==outcomes[1]
+
+
+def test_trace_survives_crash_before_settlement_and_restart(tmp_path,monkeypatch):
+    reply=json.dumps(dict(kind="hypothesis",text="A",refs=[]))
+    gate,_=traced(monkeypatch,tmp_path,[completion(reply),completion(reply)])
+    args,ledger,db=live_study(tmp_path,"combined",turns=2)
+    def crash(*a,**k):
+        raise KeyboardInterrupt
+    monkeypatch.setattr(work,"settle",crash)
+    with pytest.raises(KeyboardInterrupt):
+        asyncio.run(engine.run(db,ledger,args,gate))
+    ledger.close(); db.close()
+    monkeypatch.undo()
+    gate,_=traced(monkeypatch,tmp_path,[completion(reply)])
+    ledger=store.connect(tmp_path/"ledger"); db=work.connect(tmp_path/"study")
+    store.recover(ledger)
+    asyncio.run(engine.run(db,ledger,args,gate))
+    first,second=work.responses(db)
+    assert first["outcome"]=="valid_receipt" and first["validation"] is None
+    assert second["validation"]["status"]=="accepted"
+    assert [r[0] for r in ledger.execute("SELECT status FROM calls ORDER BY id")]==["uncertain","done"]
+    with pytest.raises(sqlite3.IntegrityError):
+        db.execute("DELETE FROM responses")
+    ledger.close(); db.close()
