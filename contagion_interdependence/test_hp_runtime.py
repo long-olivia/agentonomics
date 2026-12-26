@@ -24,8 +24,9 @@ from epistemic_contagion import log, world as v1_world  # noqa: E402
 from research_swarm import live, store  # noqa: E402
 
 VERIFY = hp.verify
-NOON = 1798329600 + 12 * 3600           # 2026-12-27 12:00 UTC
-FLAGS = ["--eligibility-verified", "--sharing-verified", "--balance-verified", "--no-other-api-use"]
+NOON = 1798243200 + 12 * 3600           # 2026-12-26 12:00 UTC
+COST = "0.31288125"
+FLAGS = ["--eligibility-verified", "--sharing-verified", "--balance-verified", "--no-other-api-use", "--december-25-cost-verified"]
 UNKNOWN = "E1234567"
 
 
@@ -52,9 +53,10 @@ def sharing(view, system):
 class Provider:
     """Fake endpoint plus billing pages. ``plan(n, view)`` may raise before a request is answered."""
 
-    def __init__(self, policy=sharing, plan=None, usage=0, cost="0", yesterday="0"):
+    def __init__(self, policy=sharing, plan=None, usage=None, cost="0", yesterday=COST):
         self.policy, self.plan = policy, plan or (lambda n, view: None)
         self.usage, self.cost, self.yesterday, self.lock, self.bodies = usage, cost, yesterday, threading.Lock(), []
+        self.before, self.served = hp.EARLIER_TOKENS - 6_910, 0       # today's usage as reported, without any lag
 
     def __call__(self, path, key, org, project=None, body=None):
         if path != "chat/completions":
@@ -63,7 +65,8 @@ class Provider:
                 row = lambda v: [dict(amount=dict(value=v, currency="usd"), project_id=fake.FAKE["OPENAI_PROJECT_ID"])]
                 return dict(has_more=False, data=[dict(start_time=start, results=row(self.yesterday)),
                                                   dict(start_time=start + 86400, results=row(self.cost))])
-            return dict(has_more=False, data=[dict(start_time=start, results=[dict(input_tokens=self.usage, output_tokens=0)])])
+            return dict(has_more=False, data=[dict(start_time=start, results=[dict(
+                input_tokens=self.before + self.served if self.usage is None else self.usage, output_tokens=0)])])
         with self.lock:
             self.bodies.append(body)
             n = len(self.bodies)
@@ -71,6 +74,8 @@ class Provider:
         self.plan(n, view)
         raw = json.dumps(self.policy(view, body["messages"][0]["content"]))
         p, c = sum(len(m["content"]) for m in body["messages"]) // 4, len(raw) // 4 + 100
+        with self.lock:
+            self.served += p + c
         return {"id": f"c-{n}", "model": live.MODEL, "system_fingerprint": "fp", "service_tier": "default",
                 "choices": [{"index": 0, "finish_reason": "stop", "message": {"role": "assistant", "content": raw, "refusal": None}}],
                 "usage": {"prompt_tokens": p, "completion_tokens": c, "total_tokens": p + c}}
@@ -83,7 +88,7 @@ class Env:
 
 @pytest.fixture
 def env(tmp_path, monkeypatch):
-    """Noon on 2026-12-27 UTC, a scratch HOME whose ledger holds v1's rows from the day before."""
+    """Noon on 2026-12-26 UTC, a scratch HOME whose ledger holds v1's rows and v2's totals from that day."""
     for k, v in fake.FAKE.items():
         monkeypatch.setenv(k, v)
     monkeypatch.setattr(hp, "verify", lambda: "hp-test-digest")
@@ -95,6 +100,9 @@ def env(tmp_path, monkeypatch):
     db.execute("INSERT INTO arms VALUES(?,10,900000,'v1')", (hp.v1.KEY,))
     db.executemany("INSERT INTO calls(id,agent,day,reserved,charged,status,arm,seen,cursor) VALUES(?,?,?,?,?,?,?,'[]',0)",
                    [(*r, hp.v1.KEY) for r in hp.v2.V1_ROWS])
+    db.execute("INSERT INTO arms VALUES(?,10,900000,'v2')", (hp.v2.KEY,))
+    db.executemany("INSERT INTO calls(agent,day,reserved,charged,status,arm,seen,cursor) VALUES(0,?,9562,?,'done',?,'[]',0)",
+                   [(hp.EARLIER_DAY, 416_802 // 181 + (i < 416_802 % 181), hp.v2.KEY) for i in range(181)])
     db.close()
     config = hp.run_config
     monkeypatch.setattr(hp, "run_config", lambda r: replace(config(r), turns=4))
@@ -321,12 +329,16 @@ def test_experiments_other_sites_and_old_formats_are_refused(env):
 
 # ---------- both runs, outputs and earlier modules ----------
 
-def test_both_runs_complete_on_consecutive_days_and_are_reported_separately(env):
-    first = go(env, Provider())
-    with pytest.raises(SystemExit, match="another study used"):
-        install.main(["--run", "2", *FLAGS], home=env.home)
-    env.clock[0] += 86400
-    second = go(env, Provider(), run=2)
+def test_both_runs_complete_on_one_day_and_are_reported_separately(env):
+    p = Provider()
+    first = go(env, p)
+    env.monkeypatch.setattr(live, "request", p)
+    lines = []
+    assert hp.preflight(2, env.home, now_fn=time.time, say=lines.append), lines
+    second = go(env, p, run=2)
+    used = first["ledger"]["done"]["charged"]
+    assert first["opening"]["ledger_today"] == 436_333 and second["opening"]["ledger_today"] == 436_333 + used
+    assert second["opening"]["provider_today"] == 436_333 - 6_910 + used and store.utc_day(time.time()) == hp.EARLIER_DAY
     for r, s in ((1, first), (2, second)):
         f = loaded(r, "feasibility.json")
         assert s["status"] == "complete" and s["run"] == r and s == json.loads(json.dumps(loaded(r, "pilot_summary.json")))

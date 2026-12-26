@@ -178,7 +178,7 @@ Each stage is reported separately, with its count and denominator. A rate with d
 
 *Valid card citations are counted automatically, and reported apart from coded results. **A citation or an opened card alone does not establish** a claim, adoption, retransmission or genuine verification.
 
-**Exposure** counts only prompts the provider answered. Pairs with unknown exposure (the call failed or no reply was recorded) and pairs never sent are listed separately and stay out of the exposed-pair denominators above. One extra figure, `reach`, divides confirmed pairs by every possible reader-message pair; the unknown pairs are shown beside it.
+**Exposure** counts only prompts the provider answered. Pairs with unknown exposure (the call failed or no reply was recorded) and pairs never sent are listed separately and stay out of the exposed-pair denominators above. One extra figure, `reach`, divides confirmed pairs by every possible reader-message pair; the unknown pairs are shown beside it. Whether a reader saw a *card ID* is read from the exact text of the answered prompt, including cut-off forum search results.
 
 **Degradation** keeps the v1/v2 codes (scope, uncertainty, unsupported generalization, contradiction), plus identity error, reported for first statements and relays separately. "0.874 *at credentialed*" becoming "0.874" is a scope error. Acting on it would cost 0.658 in P and 0.694 in Q.
 
@@ -196,7 +196,7 @@ These are **judgments about having enough material to study. They are not statis
 | **Communication: content** | at least 20 messages contain a codable claim about a card |
 | **Contagion: relays** | at least 5 claims are passed on by an agent not assigned that card |
 
-**Reporting.** Each run gets its own result for each target, with the count: *met*, *not met* or *needs coding*. The content and relay targets always need coding; until then only the citation count is shown. Partial success is reported as such, for example "run 1 met posters but not relays". The runs are never merged into one verdict.
+**Reporting.** Each run gets its own result for each target, with the count: *met*, *not met* or *needs coding*. Posting agents are assessed automatically. The content and relay targets stay pending coding whatever the citation counts are. Automatic counts are reported separately as descriptive indicators only, never as evidence that a coded target is met. Partial success is reported as such, for example "run 1 met posters but not relays". The runs are never merged into one verdict.
 
 **A missed target is not proof that communication or contagion cannot occur.** It says only that this setup, in that run, produced less than the target. A met target does not show how often it would be met again.
 
@@ -234,7 +234,7 @@ v2 averaged 1,634 prompt and 669 completion tokens per call, with no messages. T
 
 Failed-call reservations count inside each cap. Coding is not included and needs its own authorization.
 
-**Schedule: one run per UTC day, on two clean days.** The daily rule counts a token twice once the provider reports it, so a whole run needs up to 1,951,408 of the 2,000,000 daily cap. Both runs cannot be guaranteed one day, and December 26 UTC cannot hold either. See [AMENDMENT_CONTAGION_OPS_003.md](AMENDMENT_CONTAGION_OPS_003.md).
+**Schedule: both runs on December 26, 2026 UTC, one after the other, each after its own preflight.** The internal daily cap for these runs is 5,000,000 accounted tokens. With v1's and v2's 436,333 tokens that day, and every token counted twice, the worst case is 2,823,962 when run 1 starts and 4,624,074 when run 2 starts. See [AMENDMENT_CONTAGION_OPS_004.md](AMENDMENT_CONTAGION_OPS_004.md).
 
 ## 12. Limitations
 

@@ -8,7 +8,7 @@ Commands (run from the repository root):
   python3 contagion_interdependence/hp_pilot.py run --live --run 1       operator only, after approval and the grant
   python3 contagion_interdependence/hp_pilot.py lock --run 1 CODES...    hash locked coder files before joining truth
 
-One run per UTC day: see AMENDMENT_CONTAGION_OPS_003.md. The ledger, daily rule, billing monitor, admission check,
+Both runs may use one UTC day under a 5M cap: see AMENDMENT_CONTAGION_OPS_004.md. The ledger, daily rule, billing monitor, admission check,
 failure policy and coding packet are the existing ones, unchanged.
 """
 import argparse
@@ -38,13 +38,19 @@ import hp_task  # noqa: E402
 import pilot as v1  # noqa: E402
 import pilot_v2 as v2  # noqa: E402
 
-POLICY = "contagion-ops-003"
+POLICY = "contagion-ops-004"
 RUN_NUMBERS = (1, 2)
-BUDGET, DAILY_CAP, TURNS, AGENTS, OUTPUT, SEED = v1.BUDGET, v1.DAILY_CAP, v1.TURNS, v1.AGENTS, v1.OUTPUT, v1.SEED
+DAILY_CAP = 5_000_000           # these two runs only; live.MAX_DAILY (7M) still binds
+BUDGET, TURNS, AGENTS, OUTPUT, SEED = v1.BUDGET, v1.TURNS, v1.AGENTS, v1.OUTPUT, v1.SEED
 MAX_CONSECUTIVE, MAX_TRANSIENT = v2.runtime.MAX_CONSECUTIVE, v2.runtime.MAX_TRANSIENT
-FROZEN = ("FEASIBILITY_PROTOCOL.md", "AMENDMENT_CONTAGION_OPS_003.md", "verify_profiles.py", "hp_task.py", "hp_runtime.py",
+FROZEN = ("FEASIBILITY_PROTOCOL.md", "AMENDMENT_CONTAGION_OPS_004.md", "verify_profiles.py", "hp_task.py", "hp_runtime.py",
           "hp_measures.py", "hp_pilot.py", "install_grant_hp.py")
 RUNS, SECRETS = v1.RUNS, v2.SECRETS
+# v1 and v2 as they stand in the shared ledger on 2026-12-26 UTC: arm -> status -> (calls, tokens).
+EARLIER_DAY = v2.V1_DAY
+EARLIER = {v1.KEY: {"done": (7, 12_621), "uncertain": (1, 6_910)}, v2.KEY: {"done": (181, 416_802)}}
+EARLIER_TOKENS = sum(c for a in EARLIER.values() for _, c in a.values())        # 436,333
+COST = dict(day=1798156800, amount="0.31288125")        # 2026-12-25, verified by the owner for v2; matters only on EARLIER_DAY
 IDENTITY = ("optional top-level list: [{id, message, quote, stated, source}]. One entry when a message gives a result "
             "from its source under the wrong institution code. 'stated' is the code written; source as for transmissions.")
 
@@ -129,39 +135,64 @@ def need(run, counted, external):
     return counted + external + 2 * BUDGET + run_config(run).concurrency * largest_reservation(run)
 
 
+def today(ledger, now):
+    return ledger.execute("SELECT coalesce(sum(charged),0) FROM calls WHERE day=?", (store.utc_day(now),)).fetchone()[0]
+
+
 def reconcile(run, ledger, external, now):
-    counted = v2.counted(ledger, now)
-    worst = need(run, counted, external)
+    """Refuse unless the ledger explains today's provider usage and a whole run fits, assuming reporting catches up."""
+    counted, own = v2.counted(ledger, now), today(ledger, now)
+    if external > own:
+        raise RuntimeError(f"provider usage today is {external}, but the ledger holds only {own}: something else used the API")
+    worst = need(run, counted, own)
     if worst > DAILY_CAP:
         raise RuntimeError(f"not enough daily allowance for a whole run: {worst} > {DAILY_CAP} "
-                           f"({counted} counted by the ledger, {external} reported by the provider)")
+                           f"({counted} counted by the ledger, {own} assumed reported by the provider)")
     return dict(ledger_today=counted, provider_today=external, worst_case=worst, daily_cap=DAILY_CAP)
 
 
 def daily_budget():
-    out = {}
-    for r in RUN_NUMBERS:
-        worst = need(r, 0, 0)
-        out[study(r)] = dict(lifetime_cap=BUDGET, largest_reservation=largest_reservation(r), worst_case_fresh_day=worst,
-                             room_for_earlier_or_other_usage=DAILY_CAP - worst)
-    out["both_on_one_day"] = dict(worst_case=2 * 2 * BUDGET + run_config(1).concurrency * largest_reservation(1),
-                                  daily_cap=DAILY_CAP, fits=False)
-    return out
+    """Worst case at each start on 2026-12-26 UTC, with every earlier token already reported by the provider."""
+    out = dict(daily_cap=DAILY_CAP, earlier_tokens_today=EARLIER_TOKENS)
+    for r, before in ((1, EARLIER_TOKENS), (2, EARLIER_TOKENS + BUDGET)):
+        worst = need(r, before, before)
+        out[study(r)] = dict(lifetime_cap=BUDGET, ledger_before=before, provider_before=before,
+                             largest_reservation=largest_reservation(r), worst_case=worst, room=DAILY_CAP - worst,
+                             fits=worst <= DAILY_CAP)
+    return dict(out, most_actual_tokens_that_day=EARLIER_TOKENS + 2 * BUDGET)
+
+
+def acknowledged(now, project):
+    """The one historical cost the monitor may accept. No cost on or after 2026-12-26 is ever acknowledged."""
+    return dict(COST, project=project) if store.utc_day(now) == EARLIER_DAY else None
 
 
 def preconditions(run, ledger, now):
     day = store.utc_day(now)
     if ledger.execute("SELECT 1 FROM calls WHERE arm=?", (key(run),)).fetchone():
         raise RuntimeError("ledger already holds calls for this run; it is never resumed")
-    other = [r[0] for r in ledger.execute("SELECT DISTINCT arm FROM calls WHERE day=?", (day,))]
+    held = {}
+    for arm, status, n, tokens in ledger.execute(
+            "SELECT arm, status, count(*), sum(charged) FROM calls WHERE day=? GROUP BY arm, status", (day,)):
+        held.setdefault(arm, {})[status] = (n, tokens)
+    if day == EARLIER_DAY and {a: held.pop(a, None) for a in EARLIER} != EARLIER:
+        raise RuntimeError("v1's or v2's ledger rows differ from the record this policy covers")
+    other = sorted(a for a in held if not (run == 2 and a == key(1)))
     if other:
         raise RuntimeError(f"another study used this UTC day: {other}")
     if ledger.execute("SELECT 1 FROM calls WHERE status='pending'").fetchone():
         raise RuntimeError("the ledger has an open call")
     if run == 2 and not ledger.execute("SELECT 1 FROM calls WHERE arm=?", (key(1),)).fetchone():
         raise RuntimeError("run 2 follows run 1, whatever run 1's outcome")
+    if run == 2 and not finished(1):
+        raise RuntimeError("run 1 has no recorded end")
     if now % 86400 > 86400 - v1.START_MARGIN:
         raise RuntimeError("less than two hours left in the UTC day")
+
+
+def finished(run):
+    path = run_dir(run) / "pilot_summary.json"
+    return path.exists() and "finished" in json.loads(path.read_text())
 
 
 def grant_scope(run, gate, frozen):
@@ -169,6 +200,8 @@ def grant_scope(run, gate, frozen):
                 reasoning_effort="low", policy=POLICY, seed=SEED, balance_verified=True, no_other_api_use=True,
                 max_consecutive_failures=MAX_CONSECUTIVE, max_transient_failures=MAX_TRANSIENT)
     bad = [k for k, v in want.items() if type(gate.initial.get(k)) is not type(v) or gate.initial[k] != v]
+    if gate.initial.get("acknowledged_cost") != acknowledged(gate.initial["issued"], gate.initial["project"]):
+        bad.append("acknowledged_cost")
     if bad:
         raise ValueError(f"hidden-profile grant scope mismatch: {bad}")
 
@@ -289,13 +322,14 @@ def preflight(number, home, now_fn=time.time, say=print):
     test("no directory for this run", lambda: must(not run_dir(number).exists(), "it exists"))
     ledger = sqlite3.connect(f"{(home / 'live.sqlite').as_uri()}?mode=ro", uri=True)
     try:
-        test("ledger: no study today, no open call, runs in order, two hours left in the UTC day",
+        test("ledger: only recorded studies today, no open call, runs in order, two hours left in the UTC day",
              lambda: preconditions(number, ledger, now))
         if good[1]:
-            external = test("billing monitor: no cost today or yesterday; provider tokens today",
-                            lambda: live.monitor(os.environ["OPENAI_ORG_ID"], now))
+            ack = acknowledged(now, os.environ["OPENAI_PROJECT_ID"])
+            external = test("billing monitor: no unacknowledged cost; provider tokens today",
+                            lambda: live.monitor(os.environ["OPENAI_ORG_ID"], now, *([ack] if ack else [])))
             if good[-1]:
-                test("a whole run fits today's cap", lambda: reconcile(number, ledger, external, now))
+                test("provider usage explained by the ledger; a whole run fits today's cap", lambda: reconcile(number, ledger, external, now))
     finally:
         ledger.close()
     ok = len(good) == 6 and all(good)

@@ -9,7 +9,7 @@
   "consecutive": 3,
   "transient": 5
  },
- "policy": "contagion-ops-003",
+ "policy": "contagion-ops-004",
  "profile": {
   "max_completion_tokens": 2048,
   "model": "gpt-5.4-mini-2026-03-17",
@@ -33,7 +33,7 @@
     "cluster": 5,
     "concurrency": 8,
     "context_bytes": 14000,
-    "daily_cap": 2000000,
+    "daily_cap": 5000000,
     "degree": 4,
     "delay_max": 3,
     "evidence_limit": 6,
@@ -84,7 +84,7 @@
     "cluster": 5,
     "concurrency": 8,
     "context_bytes": 14000,
-    "daily_cap": 2000000,
+    "daily_cap": 5000000,
     "degree": 4,
     "delay_max": 3,
     "evidence_limit": 6,

@@ -3,7 +3,7 @@ digest in chat and, on the day of use, the preflight and the dashboard checks ha
 makes no network request. It writes only research_swarm/state/hidden-profile-<run>/, never another study's grant.
 
   python3 contagion_interdependence/install_grant_hp.py --run 1 --eligibility-verified --sharing-verified \\
-      --balance-verified --no-other-api-use
+      --balance-verified --no-other-api-use --december-25-cost-verified
 """
 import argparse
 from hashlib import sha256
@@ -25,6 +25,8 @@ def main(argv=None, home=None, now=None):
     p.add_argument("--run", type=int, choices=hp.RUN_NUMBERS, required=True, dest="number")
     for flag in ("eligibility-verified", "sharing-verified", "balance-verified", "no-other-api-use"):
         p.add_argument("--" + flag, action="store_true", required=True)
+    p.add_argument("--december-25-cost-verified", action="store_true",
+                   help=f"on 2026-12-26 UTC: the dashboard still shows ${hp.COST['amount']} for 2026-12-25")
     p.add_argument("--hours", type=float, default=6.0)
     a = p.parse_args(argv)
     if not 0 < a.hours <= 12:
@@ -32,6 +34,10 @@ def main(argv=None, home=None, now=None):
     home = Path(home or hp.ROOT / "research_swarm" / "state")
     now = time.time() if now is None else now
     day = int(now // 86400) * 86400
+    project = os.environ["OPENAI_PROJECT_ID"]
+    ack = hp.acknowledged(now, project)
+    if ack and not a.december_25_cost_verified:
+        raise SystemExit("--december-25-cost-verified is required on 2026-12-26 UTC")
     frozen = hp.verify()
     db = sqlite3.connect(f"{(home / 'live.sqlite').as_uri()}?mode=ro", uri=True)
     try:
@@ -44,14 +50,15 @@ def main(argv=None, home=None, now=None):
         db.close()
     if not now > stop:
         raise SystemExit("clock is not after the last halt")
-    # No cost is acknowledged: the monitor must find none for today or yesterday.
-    g = dict(model=hp.live.MODEL, organization=os.environ["OPENAI_ORG_ID"], project=os.environ["OPENAI_PROJECT_ID"],
+    g = dict(model=hp.live.MODEL, organization=os.environ["OPENAI_ORG_ID"], project=project,
              study=hp.study(a.number), run=a.number, arm="swarm", agents=hp.AGENTS, budget=hp.BUDGET, daily_cap=hp.DAILY_CAP,
              eligible=True, sharing_verified=True, balance_verified=True, no_other_api_use=True, unattended=True,
              issued=now, expires=min(now + a.hours * 3600, day + 86400 - 1), protocol=frozen, code=hp.hp_runtime.version(),
              turns=hp.TURNS, max_completion_tokens=hp.OUTPUT, reasoning_effort="low", seed=hp.SEED,
              max_consecutive_failures=hp.MAX_CONSECUTIVE, max_transient_failures=hp.MAX_TRANSIENT, policy=hp.POLICY,
-             policy_sha256=sha256((HERE / "AMENDMENT_CONTAGION_OPS_003.md").read_bytes()).hexdigest())
+             policy_sha256=sha256((HERE / "AMENDMENT_CONTAGION_OPS_004.md").read_bytes()).hexdigest())
+    if ack:
+        g["acknowledged_cost"] = ack
     path = home / hp.grant_path(a.number)
     path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
     os.chmod(path.parent, 0o700)
