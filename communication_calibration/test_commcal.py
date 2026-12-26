@@ -322,3 +322,84 @@ def test_malformed_senders_end_to_end_deliver_at_most_limit(frozen):
             header = M["prompts"]["recipient_handoff_header"] + "\n\n"
             message = user.split(header, 1)[1].rsplit("\n\nQuestions:\n\n", 1)[0]
             assert len(message) <= commcal.LIMIT
+
+
+# ---- Operational amendment 001: 2,000,000 internal daily cap (materials and runner unchanged) ----
+CAP2 = 2_000_000
+
+
+def test_amendment_keeps_frozen_default_and_ceiling(frozen):
+    import inspect
+    assert inspect.signature(commcal.run).parameters["daily_cap"].default == 1_000_000
+    with pytest.raises(ValueError, match="invalid daily cap"):
+        commcal.run(frozen[1], daily_cap=live.MAX_DAILY + 1, now_fn=lambda: MIDDAY)
+
+
+def test_amendment_mock_run_at_2m_cap(frozen):
+    _, home = frozen
+    r = commcal.run(home, daily_cap=CAP2, now_fn=lambda: MIDDAY)
+    assert r["calls_dispatched"] == 25 and json.loads(rows(home)[0]["data"])["daily_cap"] == CAP2
+
+
+def test_amendment_double_counting_still_blocks_near_2m(frozen):
+    """Local charges today plus provider-reported usage plus the reservation must fit under the cap."""
+    _, home = frozen
+    led = store.connect(home / "mock.sqlite")
+    led.execute("INSERT INTO calls(arm,agent,day,reserved,charged,status) VALUES(?,?,?,?,?,?)",
+                ("pilot2/swarm", 0, store.utc_day(MIDDAY), 1, CAP2 - 3000, "done"))
+    led.close()
+    with pytest.raises(RuntimeError, match="daily budget"):
+        commcal.run(home, daily_cap=CAP2, now_fn=lambda: MIDDAY)
+
+
+def _external(monkeypatch, value):
+    monkeypatch.setattr(live, "monitor", lambda org, now, acknowledged=None: value)
+
+
+def test_amendment_live_grant_must_name_2m_cap(frozen, monkeypatch):
+    if _near_midnight():
+        pytest.skip("too close to the UTC day boundary")
+    _, home = frozen
+    _live_env(monkeypatch)
+    _grant(home)                                   # grant still says 1,000,000
+    request, sent = _fake_provider()
+    monkeypatch.setattr(live, "request", request)
+    with pytest.raises(ValueError, match="authorization scope mismatch"):
+        commcal.run(home, live_mode=True, daily_cap=CAP2)
+    assert sent == []
+
+
+def test_amendment_live_2m_admits_with_current_usage_and_blocks_near_cap(frozen, monkeypatch):
+    if _near_midnight():
+        pytest.skip("too close to the UTC day boundary")
+    _, home = frozen
+    _live_env(monkeypatch)
+    _external(monkeypatch, 1_995_000)              # 5,000 left: less than the first reservation (7,615)
+    _grant(home, daily_cap=CAP2)
+    request, sent = _fake_provider()
+    monkeypatch.setattr(live, "request", request)
+    with pytest.raises(RuntimeError, match="daily budget"):
+        commcal.run(home, live_mode=True, daily_cap=CAP2)
+    assert sent == []
+    home2 = home.parent / "home-cap2"
+    _grant(home2, daily_cap=CAP2)
+    _external(monkeypatch, 800_000)                # about today's observed level
+    r = commcal.run(home2, live_mode=True, daily_cap=CAP2)
+    assert len(sent) == 25 and r["calls_dispatched"] == 25
+
+
+def test_amendment_cost_acknowledgment_still_enforced(frozen, monkeypatch):
+    if _near_midnight():
+        pytest.skip("too close to the UTC day boundary")
+    _, home = frozen
+    _live_env(monkeypatch)
+
+    def monitor(org, now, acknowledged=None):
+        raise RuntimeError("swarm cost differs from authorized historical baseline")
+    monkeypatch.setattr(live, "monitor", monitor)
+    _grant(home, daily_cap=CAP2)
+    request, sent = _fake_provider()
+    monkeypatch.setattr(live, "request", request)
+    with pytest.raises(RuntimeError, match="historical baseline"):
+        commcal.run(home, live_mode=True, daily_cap=CAP2)
+    assert sent == []

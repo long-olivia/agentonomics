@@ -1,0 +1,136 @@
+{
+ "allocation": {
+  "0": [
+   "E7",
+   "E13",
+   "E21",
+   "E24",
+   "E33",
+   "E36",
+   "E38",
+   "E41",
+   "E42",
+   "E57"
+  ],
+  "1": [
+   "E16",
+   "E18",
+   "E26",
+   "E38",
+   "E46"
+  ],
+  "2": [
+   "E3",
+   "E10",
+   "E11",
+   "E15",
+   "E16",
+   "E31",
+   "E33",
+   "E36",
+   "E50",
+   "E51",
+   "E56"
+  ],
+  "3": [
+   "E5",
+   "E21",
+   "E51",
+   "E56"
+  ],
+  "4": [
+   "E5",
+   "E7",
+   "E10",
+   "E18",
+   "E28",
+   "E31",
+   "E50",
+   "E52"
+  ],
+  "5": [
+   "E9",
+   "E11",
+   "E35",
+   "E46"
+  ],
+  "6": [
+   "E9",
+   "E15",
+   "E22",
+   "E24",
+   "E26",
+   "E35",
+   "E41",
+   "E49",
+   "E54",
+   "E57"
+  ],
+  "7": [
+   "E13",
+   "E52"
+  ],
+  "8": [],
+  "9": [
+   "E3",
+   "E22",
+   "E28",
+   "E42",
+   "E49",
+   "E54"
+  ]
+ },
+ "config": {
+  "actions_per_turn": 3,
+  "agents": 10,
+  "allocation": "per_agent",
+  "budget": 900000,
+  "claims": "prose",
+  "cluster": 5,
+  "concurrency": 8,
+  "context_bytes": 14000,
+  "daily_cap": 2000000,
+  "degree": 4,
+  "delay_max": 3,
+  "evidence_limit": 6,
+  "evidence_mean": 6.0,
+  "evidence_skew": 1.0,
+  "inbox_limit": 6,
+  "inbox_order": "newest",
+  "interval": 10.0,
+  "job_delay": 5,
+  "latency": 3.0,
+  "notify_parent": true,
+  "output_tokens": 2048,
+  "redundancy": 2,
+  "rewire": 0.1,
+  "search_scope": "public",
+  "seed": 2,
+  "state_chars": 1600,
+  "study": "contagion-pilot-v1",
+  "topology": "small_world",
+  "turns": 20,
+  "unique_evidence": 30
+ },
+ "config_digest": "bd8707b1b1b523d20906c0f161d1344e9ca53baf3c89e0aec8b191dbd14d45ba",
+ "engine_version": "e337f1869df6d04f0dccb3cb48fc294dc2b1ed87372756a5f99c0572ef4e65c7",
+ "evidence_sources": {
+  "artifacts/final-deferred-2026-12-24/analysis/all_cell_outcomes.csv": "a7db5a6589e2f80afb14ac87ae1d58694b2d19ef46b7a29f2d96d4c20a40111c",
+  "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv": "38e9aa5746fc2545165882e603941d0f52d26fd9c004d5865c2676564ab606ff",
+  "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv": "5c6c7fd852b5cc66878b237db92eff862533cb45c445f7281332eef32a8c4567"
+ },
+ "instructions_sha256": "83031c05cf0191f615740d3fda4fed2809ed3fbda132c509bcab9021eefd805a",
+ "policy": "contagion-ops-001",
+ "pool_hash": "6a5e03169023ac034e962ddb877d216ab94a3a9eb2425b296757f535755ac739",
+ "profile": {
+  "max_completion_tokens": 2048,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "reasoning_effort": "low",
+  "response_format": {
+   "type": "json_object"
+  },
+  "service_tier": "default",
+  "store": false
+ },
+ "study": "contagion-pilot-v1"
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Epistemic contagion replay</title>
+<style data-inline="style.css"></style>
+</head>
+<body>
+<div id="banner" role="note"><strong id="banner-label"></strong><span id="banner-detail"></span></div>
+<header>
+  <div class="title"><h1>How a claim moves through a swarm</h1><p id="study"></p></div>
+  <fieldset id="layers"><legend>Layers</legend></fieldset>
+  <label class="button">Open file<input id="file" type="file" accept=".json,application/json"></label>
+</header>
+<p id="incomplete" role="note" hidden></p>
+<p id="pauses" role="note" hidden></p>
+<p id="error" role="alert" hidden></p>
+<main>
+  <section id="markets" aria-label="Economic outcomes"><h2>Marketplaces</h2><p class="hint" id="markets-hint"></p><div id="strips"></div><div id="degradation"></div></section>
+  <section id="stage" aria-label="Network">
+    <div class="controls">
+      <label>Trace <select id="claim"></select></label>
+      <label>Agent <select id="agent"></select></label>
+    </div>
+    <div id="net"><canvas id="canvas" role="img" aria-label="Agent network. Use the Agent menu to select an agent."></canvas><div id="tip" hidden></div></div>
+    <ul id="key" aria-label="Key"></ul>
+    <p id="caption"></p>
+  </section>
+  <section id="inspector" aria-label="Inspector"><div id="tabs" role="tablist"></div><div id="panel" role="tabpanel" tabindex="0"></div></section>
+</main>
+<footer>
+  <div class="transport">
+    <button id="play" class="primary">Play</button>
+    <button id="prev" title="Previous event in this trace">Previous step</button>
+    <button id="next" title="Next event in this trace">Next step</button>
+    <label>Speed <select id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select></label>
+    <output id="clock"></output>
+  </div>
+  <div id="timeline"><div id="lane-names" aria-hidden="true"></div><div id="track"><canvas id="lanes" aria-hidden="true"></canvas><input id="scrub" type="range" min="0" step="any" aria-label="Time"></div></div>
+</footer>
+<script>window.REPLAY = /*REPLAY_DATA*/null;</script>
+<script data-inline="app.js"></script>
+</body>
+</html>

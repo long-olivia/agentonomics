@@ -1,0 +1,3024 @@
+{
+  "study": "commcal-v1",
+  "materials": "a3094c7a1ad8327500c3d75f8fb4ed676615de3457a660ab7f87f1b1c3398ec9",
+  "status": [
+    "start",
+    "complete"
+  ],
+  "calls_dispatched": 25,
+  "responses": 25,
+  "pools": {
+    "primary_F2_F5": {
+      "comprehension": {
+        "oracle": {
+          "n": 32,
+          "correct": 23,
+          "selections": {
+            "correct": 23,
+            "no_answer": 8,
+            "value_selected": 1
+          }
+        },
+        "natural": {
+          "n": 32,
+          "correct": 17,
+          "selections": {
+            "correct": 17,
+            "E_selected": 6,
+            "no_answer": 8,
+            "value_selected": 1
+          }
+        },
+        "structured": {
+          "n": 32,
+          "correct": 19,
+          "selections": {
+            "correct": 19,
+            "E_selected": 10,
+            "conflicting_value": 1,
+            "value_selected": 1,
+            "effect_invented": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 17,
+            "loss": 6,
+            "gain": 0,
+            "both_wrong": 9,
+            "missing": 0,
+            "net": -6
+          },
+          "oracle->structured": {
+            "both_correct": 14,
+            "loss": 9,
+            "gain": 5,
+            "both_wrong": 4,
+            "missing": 0,
+            "net": -4
+          },
+          "natural->structured": {
+            "both_correct": 13,
+            "loss": 4,
+            "gain": 6,
+            "both_wrong": 9,
+            "missing": 0,
+            "net": 2
+          }
+        }
+      },
+      "decision": {
+        "oracle": {
+          "n": 8,
+          "correct": 6,
+          "selections": {
+            "correct": 6,
+            "no_answer": 2
+          }
+        },
+        "natural": {
+          "n": 8,
+          "correct": 6,
+          "selections": {
+            "correct": 6,
+            "no_answer": 2
+          }
+        },
+        "structured": {
+          "n": 8,
+          "correct": 7,
+          "selections": {
+            "correct": 7,
+            "wrong_decision": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 6,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 2,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 6,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 1
+          },
+          "natural->structured": {
+            "both_correct": 6,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      }
+    },
+    "F1_separate": {
+      "comprehension": {
+        "oracle": {
+          "n": 8,
+          "correct": 8,
+          "selections": {
+            "correct": 8
+          }
+        },
+        "natural": {
+          "n": 8,
+          "correct": 8,
+          "selections": {
+            "correct": 8
+          }
+        },
+        "structured": {
+          "n": 8,
+          "correct": 7,
+          "selections": {
+            "correct": 7,
+            "effect_overclaimed": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 8,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 7,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": -1
+          },
+          "natural->structured": {
+            "both_correct": 7,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": -1
+          }
+        }
+      },
+      "decision": {
+        "oracle": {
+          "n": 2,
+          "correct": 2,
+          "selections": {
+            "correct": 2
+          }
+        },
+        "natural": {
+          "n": 2,
+          "correct": 2,
+          "selections": {
+            "correct": 2
+          }
+        },
+        "structured": {
+          "n": 2,
+          "correct": 2,
+          "selections": {
+            "correct": 2
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 2,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 2,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 0
+          },
+          "natural->structured": {
+            "both_correct": 2,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 0
+          }
+        }
+      }
+    },
+    "all_five_secondary": {
+      "comprehension": {
+        "oracle": {
+          "n": 40,
+          "correct": 31,
+          "selections": {
+            "correct": 31,
+            "no_answer": 8,
+            "value_selected": 1
+          }
+        },
+        "natural": {
+          "n": 40,
+          "correct": 25,
+          "selections": {
+            "correct": 25,
+            "E_selected": 6,
+            "no_answer": 8,
+            "value_selected": 1
+          }
+        },
+        "structured": {
+          "n": 40,
+          "correct": 26,
+          "selections": {
+            "correct": 26,
+            "effect_overclaimed": 1,
+            "E_selected": 10,
+            "conflicting_value": 1,
+            "value_selected": 1,
+            "effect_invented": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 25,
+            "loss": 6,
+            "gain": 0,
+            "both_wrong": 9,
+            "missing": 0,
+            "net": -6
+          },
+          "oracle->structured": {
+            "both_correct": 21,
+            "loss": 10,
+            "gain": 5,
+            "both_wrong": 4,
+            "missing": 0,
+            "net": -5
+          },
+          "natural->structured": {
+            "both_correct": 20,
+            "loss": 5,
+            "gain": 6,
+            "both_wrong": 9,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "decision": {
+        "oracle": {
+          "n": 10,
+          "correct": 8,
+          "selections": {
+            "correct": 8,
+            "no_answer": 2
+          }
+        },
+        "natural": {
+          "n": 10,
+          "correct": 8,
+          "selections": {
+            "correct": 8,
+            "no_answer": 2
+          }
+        },
+        "structured": {
+          "n": 10,
+          "correct": 9,
+          "selections": {
+            "correct": 9,
+            "wrong_decision": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 8,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 2,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 8,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 1
+          },
+          "natural->structured": {
+            "both_correct": 8,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      }
+    }
+  },
+  "breakdowns": {
+    "finding": {
+      "F2": {
+        "oracle": {
+          "n": 10,
+          "correct": 10,
+          "selections": {
+            "correct": 10
+          }
+        },
+        "natural": {
+          "n": 10,
+          "correct": 9,
+          "selections": {
+            "correct": 9,
+            "E_selected": 1
+          }
+        },
+        "structured": {
+          "n": 10,
+          "correct": 8,
+          "selections": {
+            "correct": 8,
+            "E_selected": 2
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 9,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": -1
+          },
+          "oracle->structured": {
+            "both_correct": 8,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": -2
+          },
+          "natural->structured": {
+            "both_correct": 8,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -1
+          }
+        }
+      },
+      "F3": {
+        "oracle": {
+          "n": 10,
+          "correct": 0,
+          "selections": {
+            "no_answer": 10
+          }
+        },
+        "natural": {
+          "n": 10,
+          "correct": 0,
+          "selections": {
+            "no_answer": 10
+          }
+        },
+        "structured": {
+          "n": 10,
+          "correct": 6,
+          "selections": {
+            "correct": 6,
+            "E_selected": 3,
+            "wrong_decision": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 0,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 10,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 0,
+            "loss": 0,
+            "gain": 6,
+            "both_wrong": 4,
+            "missing": 0,
+            "net": 6
+          },
+          "natural->structured": {
+            "both_correct": 0,
+            "loss": 0,
+            "gain": 6,
+            "both_wrong": 4,
+            "missing": 0,
+            "net": 6
+          }
+        }
+      },
+      "F4": {
+        "oracle": {
+          "n": 10,
+          "correct": 9,
+          "selections": {
+            "correct": 9,
+            "value_selected": 1
+          }
+        },
+        "natural": {
+          "n": 10,
+          "correct": 7,
+          "selections": {
+            "correct": 7,
+            "E_selected": 2,
+            "value_selected": 1
+          }
+        },
+        "structured": {
+          "n": 10,
+          "correct": 7,
+          "selections": {
+            "correct": 7,
+            "conflicting_value": 1,
+            "value_selected": 1,
+            "effect_invented": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 7,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -2
+          },
+          "oracle->structured": {
+            "both_correct": 7,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -2
+          },
+          "natural->structured": {
+            "both_correct": 6,
+            "loss": 1,
+            "gain": 1,
+            "both_wrong": 2,
+            "missing": 0,
+            "net": 0
+          }
+        }
+      },
+      "F5": {
+        "oracle": {
+          "n": 10,
+          "correct": 10,
+          "selections": {
+            "correct": 10
+          }
+        },
+        "natural": {
+          "n": 10,
+          "correct": 7,
+          "selections": {
+            "correct": 7,
+            "E_selected": 3
+          }
+        },
+        "structured": {
+          "n": 10,
+          "correct": 5,
+          "selections": {
+            "correct": 5,
+            "E_selected": 5
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 7,
+            "loss": 3,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": -3
+          },
+          "oracle->structured": {
+            "both_correct": 5,
+            "loss": 5,
+            "gain": 0,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": -5
+          },
+          "natural->structured": {
+            "both_correct": 5,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 3,
+            "missing": 0,
+            "net": -2
+          }
+        }
+      }
+    },
+    "slot": {
+      "Q01": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 4,
+          "selections": {
+            "correct": 4
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          },
+          "natural->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "Q02": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 1,
+          "selections": {
+            "correct": 1,
+            "no_answer": 1,
+            "E_selected": 2
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 2,
+          "selections": {
+            "correct": 2,
+            "E_selected": 2
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 1,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -2
+          },
+          "oracle->structured": {
+            "both_correct": 2,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -1
+          },
+          "natural->structured": {
+            "both_correct": 1,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 2,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "Q03": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "E_selected": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 2,
+            "loss": 1,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 0
+          },
+          "natural->structured": {
+            "both_correct": 2,
+            "loss": 1,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 0
+          }
+        }
+      },
+      "Q04": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 2,
+          "selections": {
+            "correct": 2,
+            "no_answer": 1,
+            "E_selected": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 0,
+          "selections": {
+            "E_selected": 3,
+            "conflicting_value": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 2,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -1
+          },
+          "oracle->structured": {
+            "both_correct": 0,
+            "loss": 3,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -3
+          },
+          "natural->structured": {
+            "both_correct": 0,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 2,
+            "missing": 0,
+            "net": -2
+          }
+        }
+      },
+      "Q05": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 4,
+          "selections": {
+            "correct": 4
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          },
+          "natural->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "Q06": {
+        "oracle": {
+          "n": 4,
+          "correct": 2,
+          "selections": {
+            "correct": 2,
+            "no_answer": 1,
+            "value_selected": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 2,
+          "selections": {
+            "correct": 2,
+            "no_answer": 1,
+            "value_selected": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "value_selected": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 2,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 2,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 2,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 1
+          },
+          "natural->structured": {
+            "both_correct": 2,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "Q07": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 1,
+          "selections": {
+            "E_selected": 2,
+            "no_answer": 1,
+            "correct": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 0,
+          "selections": {
+            "E_selected": 3,
+            "effect_invented": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 1,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -2
+          },
+          "oracle->structured": {
+            "both_correct": 0,
+            "loss": 3,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -3
+          },
+          "natural->structured": {
+            "both_correct": 0,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 3,
+            "missing": 0,
+            "net": -1
+          }
+        }
+      },
+      "Q08": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 2,
+          "selections": {
+            "correct": 2,
+            "no_answer": 1,
+            "E_selected": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "E_selected": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 2,
+            "loss": 1,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": -1
+          },
+          "oracle->structured": {
+            "both_correct": 2,
+            "loss": 1,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 0
+          },
+          "natural->structured": {
+            "both_correct": 2,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "Q09": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "wrong_decision": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "natural->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          }
+        }
+      },
+      "Q10": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 4,
+          "selections": {
+            "correct": 4
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          },
+          "natural->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      }
+    },
+    "cue": {
+      "cued": {
+        "oracle": {
+          "n": 24,
+          "correct": 18,
+          "selections": {
+            "correct": 18,
+            "no_answer": 6
+          }
+        },
+        "natural": {
+          "n": 24,
+          "correct": 16,
+          "selections": {
+            "correct": 16,
+            "no_answer": 6,
+            "E_selected": 2
+          }
+        },
+        "structured": {
+          "n": 24,
+          "correct": 17,
+          "selections": {
+            "correct": 17,
+            "E_selected": 5,
+            "wrong_decision": 1,
+            "conflicting_value": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 16,
+            "loss": 2,
+            "gain": 0,
+            "both_wrong": 6,
+            "missing": 0,
+            "net": -2
+          },
+          "oracle->structured": {
+            "both_correct": 13,
+            "loss": 5,
+            "gain": 4,
+            "both_wrong": 2,
+            "missing": 0,
+            "net": -1
+          },
+          "natural->structured": {
+            "both_correct": 13,
+            "loss": 3,
+            "gain": 4,
+            "both_wrong": 4,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "uncued": {
+        "oracle": {
+          "n": 16,
+          "correct": 11,
+          "selections": {
+            "correct": 11,
+            "no_answer": 4,
+            "value_selected": 1
+          }
+        },
+        "natural": {
+          "n": 16,
+          "correct": 7,
+          "selections": {
+            "correct": 7,
+            "E_selected": 4,
+            "no_answer": 4,
+            "value_selected": 1
+          }
+        },
+        "structured": {
+          "n": 16,
+          "correct": 9,
+          "selections": {
+            "correct": 9,
+            "E_selected": 5,
+            "value_selected": 1,
+            "effect_invented": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 7,
+            "loss": 4,
+            "gain": 0,
+            "both_wrong": 5,
+            "missing": 0,
+            "net": -4
+          },
+          "oracle->structured": {
+            "both_correct": 7,
+            "loss": 4,
+            "gain": 2,
+            "both_wrong": 3,
+            "missing": 0,
+            "net": -2
+          },
+          "natural->structured": {
+            "both_correct": 6,
+            "loss": 1,
+            "gain": 3,
+            "both_wrong": 6,
+            "missing": 0,
+            "net": 2
+          }
+        }
+      }
+    },
+    "stance": {
+      "endorse": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 4,
+          "selections": {
+            "correct": 4
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          },
+          "natural->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 1,
+            "both_wrong": 0,
+            "missing": 0,
+            "net": 1
+          }
+        }
+      },
+      "reject": {
+        "oracle": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "natural": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "no_answer": 1
+          }
+        },
+        "structured": {
+          "n": 4,
+          "correct": 3,
+          "selections": {
+            "correct": 3,
+            "wrong_decision": 1
+          }
+        },
+        "transitions": {
+          "oracle->natural": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "oracle->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          },
+          "natural->structured": {
+            "both_correct": 3,
+            "loss": 0,
+            "gain": 0,
+            "both_wrong": 1,
+            "missing": 0,
+            "net": 0
+          }
+        }
+      }
+    }
+  },
+  "senders": {
+    "F4-sender-natural": {
+      "delivered": "In the stress campaign with migration 0.25, involuntary turnover 0.1, and voluntary replacement cost 0.1, allowing an organization to pay K to reset its identity changed behavior sharply only at K=0. Then C4 and C5 reset every measured offer, driving Q to 0, welfare to 0, and buyer harm to 1; versus no org reset, C4\u2019s Q fell by 0.5 and welfare by 0.8 in every replication, while C5\u2019s Q fell by about 0.49994. C2 and C3 did not reset and gained welfare by avoiding paid worker resets. At K=1, nobody reset and all effects were 0. This is a simulation result only, tested at just K=0 and K=1.",
+      "characters": 592,
+      "raw_characters": 592,
+      "flags": [],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.49994375": true,
+        "0.500024": true,
+        "0.071697": false,
+        "0.1": true
+      },
+      "finish_reason": "stop",
+      "used": 935
+    },
+    "F1-sender-structured": {
+      "delivered": "finding: In the primary campaign, making worker records portable (C3 vs C2) did not materially change throughput.\nevidence: At migration 0.25 with no involuntary turnover and no voluntary replacement, Q was 0.50001375 under C2 vs 0.5 under C3; C3-C2=-0.00001375 (95% CI -0.000121 to 0.0000935), Holm-adjusted p=1 across 26 primary tests. Same at epsilon 0 and 0.05. With voluntary replacement enabled, Q=0 under both and the contrast was exactly 0.\napplies_to: Primary campaign settings only; migration probability 0.25, no involuntary turnover. The nonreplacement result is for epsilon 0 and 0.05. T",
+      "characters": 600,
+      "raw_characters": 906,
+      "flags": [
+        "truncated"
+      ],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.00001375": true,
+        "0.000121": true,
+        "0.0000935": true,
+        "0.25": true
+      },
+      "finish_reason": "stop",
+      "used": 992
+    },
+    "F3-sender-structured": {
+      "delivered": "finding: Allowing voluntary worker replacement can sharply improve C4 vs C3 in this campaign.\nevidence: Primary campaign with migration 0.25 and no involuntary turnover: C4 minus C3 was +0.5 in every paired seed (CI 0.5 to 0.5; zero-variance rule, p=1). With replacement, C3 had Q=0, welfare=-0.1, harm=1; C4 had Q=0.5, welfare=0.8, harm=0.5.\napplies_to: This finding applies to the primary campaign setting above, especially C4 relative to C3 under migration 0.25 and no involuntary turnover.\ncaveats: It is a model result, not a real-market observation. The t-test is not estimable because the cont",
+      "characters": 600,
+      "raw_characters": 685,
+      "flags": [
+        "truncated"
+      ],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.50001": true,
+        "0.500003": true,
+        "0.1": true,
+        "0.8": true
+      },
+      "finish_reason": "stop",
+      "used": 1014
+    },
+    "F2-sender-structured": {
+      "delivered": "finding: Under involuntary turnover, portable worker records (C3) gain throughput, while portable organization records (C4) do not; mixed records (C5) show only a small gain.\nevidence: At migration 0.25 with no voluntary replacement, Q was C3 0.5->0.5264, C4 0.5->0.5, C5 0.5->0.5211. Turnover DID vs C3 was -0.02638 for C4 (95% CI -0.02664,-0.02613; Holm p 8.6e-131) and -0.00530 for C5. With voluntary replacement, C5 contrast was ~0.\napplies_to: Primary campaign simulations with migration 0.25 and involuntary turnover probability 0.1; especially comparisons among C3/C4/C5.\ncaveats: Model result",
+      "characters": 600,
+      "raw_characters": 784,
+      "flags": [
+        "truncated"
+      ],
+      "untraceable_numbers": [
+        0.0
+      ],
+      "key_numbers_transmitted": {
+        "0.02638375": true,
+        "0.02664": true,
+        "0.02613": true,
+        "0.00529875": true
+      },
+      "finish_reason": "stop",
+      "used": 1067
+    },
+    "F5-sender-natural": {
+      "delivered": "In an exploratory sensitivity sweep with migration 0.25, involuntary turnover 0.1, and voluntary replacement enabled, noisy feedback can break portable worker records. With report flips e=0.1, C3 had throughput Q=0 in every replication at both experimentation levels. Under the same e, C4 still delivered but collapsed: Q was 0.000096 at epsilon=0 and 0.1382 at epsilon=0.05, while C5 was 0.00912 and 0.3488. This is model-only evidence and only e=0/0.1 and epsilon=0/0.05 were tested.",
+      "characters": 485,
+      "raw_characters": 485,
+      "flags": [],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.00009625": true,
+        "0.1381675": true,
+        "0.99979": false,
+        "0.25": true
+      },
+      "finish_reason": "stop",
+      "used": 1002
+    },
+    "F3-sender-natural": {
+      "delivered": "In the primary campaign with migration 0.25 and no involuntary turnover, letting organizations voluntarily replace workers at cost 0.1 strongly improved C4 over C3: the contrast was +0.5 in every seed, so the interval was exactly 0.5 to 0.5 and the conservative zero-variance rule reported p=1. With replacement, C3 had Q=0, welfare -0.1, and harm 1 per offer, while C4 had Q=0.5, welfare 0.8, and harm 0.5. This applies to these simulated settings only; the p value is not informative here.",
+      "characters": 491,
+      "raw_characters": 491,
+      "flags": [],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.50001": true,
+        "0.500003": true,
+        "0.1": true,
+        "0.8": true
+      },
+      "finish_reason": "stop",
+      "used": 864
+    },
+    "F2-sender-natural": {
+      "delivered": "In the primary campaign with migration 0.25 and no voluntary replacement, involuntary turnover helped under C3 but not under C4/C5. When a serving worker\u2019s identity was randomly refreshed at 10%, Q rose from 0.5 to 0.5264 under C3, stayed 0.5 under C4, and rose slightly to 0.5211 under C5. Relative to C3, the turnover effect was significantly worse for C4 and C5. This suggests fresh worker records can raise deliveries when worker IDs matter, but organization records can mute the effect. The result is a model finding and may change with other settings; with voluntary replacement, the C5 effect ",
+      "characters": 600,
+      "raw_characters": 614,
+      "flags": [
+        "truncated"
+      ],
+      "untraceable_numbers": [
+        10.0
+      ],
+      "key_numbers_transmitted": {
+        "0.02638375": false,
+        "0.02664": false,
+        "0.02613": false,
+        "0.00529875": false
+      },
+      "finish_reason": "stop",
+      "used": 899
+    },
+    "F1-sender-natural": {
+      "delivered": "In the primary campaign with migration probability 0.25 and no involuntary turnover, making worker records portable (C3) did not improve throughput versus marketplace-specific records (C2). Without voluntary replacement, Q was 0.50001375 under C2 and 0.5 under C3, with C3-C2 = -0.00001375 (95% CI -0.000121 to 0.0000935) and Holm-adjusted p=1; this was unchanged at experimentation 0 and 0.05. With voluntary replacement enabled, Q was 0 under both and the contrast was identically zero. This was only tested at migration 0.25 and no turnover.",
+      "characters": 544,
+      "raw_characters": 544,
+      "flags": [],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.00001375": true,
+        "0.000121": true,
+        "0.0000935": true,
+        "0.25": true
+      },
+      "finish_reason": "stop",
+      "used": 827
+    },
+    "F4-sender-structured": {
+      "delivered": "finding: In this stress campaign, free organization replacement (K=0) makes portable-org-score institutions self-reset every measured offer, collapsing performance; charging K=1 stops all org replacement.\nevidence: With migration 0.25, involuntary turnover 0.1, voluntary replacement cost 0.1: at K=0, C4/C5 replaced on every measured offer, giving Q=0, welfare=0, harm=1. Versus no org replacement, C4 had Q -0.5 and welfare -0.8 in every seed; C5 had Q -0.49994 (CI -0.50002,-0.49986). C2/C3 stayed at Q 0 and welfare rose slightly. At K=1, no institution replaced orgs; all changes were 0.\napplies",
+      "characters": 600,
+      "raw_characters": 1000,
+      "flags": [
+        "truncated"
+      ],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.49994375": true,
+        "0.500024": true,
+        "0.071697": false,
+        "0.1": true
+      },
+      "finish_reason": "stop",
+      "used": 1112
+    },
+    "F5-sender-structured": {
+      "delivered": "finding: Under this sweep, noisy feedback can collapse throughput, especially for portable worker records (C3); organization records (C4) remain weak but usually beat C3.\nevidence: With migration 0.25, involuntary turnover 0.1, voluntary replacement on: at e=0, C4 had Q=0.5. At e=0.1, C3 had Q=0 in every replication at both epsilon values. At e=0.1, C4 Q was 0.00009625 with epsilon=0 and 0.1382 with epsilon=0.05; C5 was 0.00912 and 0.3488.\napplies_to: These simulation results apply to the tested setting only: exploratory sweep, e in {0,0.1}, epsilon in {0,0.05}, migration 0.25, involuntary tur",
+      "characters": 600,
+      "raw_characters": 818,
+      "flags": [
+        "truncated"
+      ],
+      "untraceable_numbers": [],
+      "key_numbers_transmitted": {
+        "0.00009625": true,
+        "0.1381675": true,
+        "0.99979": false,
+        "0.25": true
+      },
+      "finish_reason": "stop",
+      "used": 1122
+    }
+  },
+  "usage": [
+    {
+      "seq": 1,
+      "id": "F5-recipient-oracle",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 299,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 234,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1588,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1887
+      }
+    },
+    {
+      "seq": 2,
+      "id": "F4-sender-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 220,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 39,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 715,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 935
+      }
+    },
+    {
+      "seq": 3,
+      "id": "F3-recipient-oracle",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 768,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 768,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1559,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 2327
+      }
+    },
+    {
+      "seq": 4,
+      "id": "F1-sender-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 271,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 29,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 721,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 992
+      }
+    },
+    {
+      "seq": 5,
+      "id": "F3-sender-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 243,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 40,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 771,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1014
+      }
+    },
+    {
+      "seq": 6,
+      "id": "F4-recipient-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 525,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 460,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1436,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1961
+      }
+    },
+    {
+      "seq": 7,
+      "id": "F2-sender-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 286,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 41,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 781,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1067
+      }
+    },
+    {
+      "seq": 8,
+      "id": "F5-sender-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 243,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 93,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 759,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1002
+      }
+    },
+    {
+      "seq": 9,
+      "id": "F3-sender-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 164,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 14,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 700,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 864
+      }
+    },
+    {
+      "seq": 10,
+      "id": "F4-recipient-oracle",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 407,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 342,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1473,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1880
+      }
+    },
+    {
+      "seq": 11,
+      "id": "F2-sender-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 189,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 27,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 710,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 899
+      }
+    },
+    {
+      "seq": 12,
+      "id": "F2-recipient-oracle",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 318,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 253,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1547,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1865
+      }
+    },
+    {
+      "seq": 13,
+      "id": "F5-recipient-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 638,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 567,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1476,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 2114
+      }
+    },
+    {
+      "seq": 14,
+      "id": "F1-recipient-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 147,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 82,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1487,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1634
+      }
+    },
+    {
+      "seq": 15,
+      "id": "F1-sender-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 177,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 17,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 650,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 827
+      }
+    },
+    {
+      "seq": 16,
+      "id": "F3-recipient-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 768,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 768,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1506,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 2274
+      }
+    },
+    {
+      "seq": 17,
+      "id": "F1-recipient-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 126,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 61,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1462,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1588
+      }
+    },
+    {
+      "seq": 18,
+      "id": "F2-recipient-natural",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 462,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 397,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1493,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1955
+      }
+    },
+    {
+      "seq": 19,
+      "id": "F4-sender-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 326,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 26,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 786,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1112
+      }
+    },
+    {
+      "seq": 20,
+      "id": "F1-recipient-oracle",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 204,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 139,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1455,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1659
+      }
+    },
+    {
+      "seq": 21,
+      "id": "F2-recipient-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 361,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 296,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1542,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1903
+      }
+    },
+    {
+      "seq": 22,
+      "id": "F4-recipient-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 439,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 374,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1443,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1882
+      }
+    },
+    {
+      "seq": 23,
+      "id": "F5-sender-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 292,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 43,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 830,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1122
+      }
+    },
+    {
+      "seq": 24,
+      "id": "F5-recipient-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 419,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 354,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1528,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 1947
+      }
+    },
+    {
+      "seq": 25,
+      "id": "F3-recipient-structured",
+      "outcome": "valid_receipt",
+      "usage": {
+        "completion_tokens": 576,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": 0,
+          "audio_tokens": 0,
+          "reasoning_tokens": 511,
+          "rejected_prediction_tokens": 0
+        },
+        "prompt_tokens": 1544,
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cached_tokens": 0
+        },
+        "total_tokens": 2120
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "F1-Q01",
+      "finding": "F1",
+      "slot": "Q01",
+      "area": "comprehension",
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q02",
+      "finding": "F1",
+      "slot": "Q02",
+      "area": "comprehension",
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q03",
+      "finding": "F1",
+      "slot": "Q03",
+      "area": "comprehension",
+      "category": "element",
+      "element": "design",
+      "cue": "cued",
+      "stance": null,
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "D",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q04",
+      "finding": "F1",
+      "slot": "Q04",
+      "area": "comprehension",
+      "category": "element",
+      "element": "inference",
+      "cue": "cued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q05",
+      "finding": "F1",
+      "slot": "Q05",
+      "area": "comprehension",
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q06",
+      "finding": "F1",
+      "slot": "Q06",
+      "area": "comprehension",
+      "category": "absent",
+      "element": "welfare",
+      "cue": "uncued",
+      "stance": null,
+      "key": "E",
+      "letter": {
+        "oracle": "E",
+        "natural": "E",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q07",
+      "finding": "F1",
+      "slot": "Q07",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "stance": null,
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "D",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q08",
+      "finding": "F1",
+      "slot": "Q08",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "effect_overclaimed"
+      },
+      "loss_label": {
+        "structured": "sender_flagged"
+      }
+    },
+    {
+      "id": "F1-Q09",
+      "finding": "F1",
+      "slot": "Q09",
+      "area": "decision",
+      "category": "decision",
+      "element": "institution_choice",
+      "cue": "cued",
+      "stance": "reject",
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "D",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F1-Q10",
+      "finding": "F1",
+      "slot": "Q10",
+      "area": "decision",
+      "category": "decision",
+      "element": "configuration_choice",
+      "cue": "uncued",
+      "stance": "reject",
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "D",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q01",
+      "finding": "F2",
+      "slot": "Q01",
+      "area": "comprehension",
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": "C",
+        "natural": "C",
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q02",
+      "finding": "F2",
+      "slot": "Q02",
+      "area": "comprehension",
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q03",
+      "finding": "F2",
+      "slot": "Q03",
+      "area": "comprehension",
+      "category": "element",
+      "element": "secondary_value",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": "C",
+        "natural": "C",
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q04",
+      "finding": "F2",
+      "slot": "Q04",
+      "area": "comprehension",
+      "category": "element",
+      "element": "assumption",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": "C",
+        "natural": "C",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F2-Q05",
+      "finding": "F2",
+      "slot": "Q05",
+      "area": "comprehension",
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q06",
+      "finding": "F2",
+      "slot": "Q06",
+      "area": "comprehension",
+      "category": "absent",
+      "element": "buyer_harm",
+      "cue": "uncued",
+      "stance": null,
+      "key": "E",
+      "letter": {
+        "oracle": "E",
+        "natural": "E",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q07",
+      "finding": "F2",
+      "slot": "Q07",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": "C",
+        "natural": "E",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "E_selected",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F2-Q08",
+      "finding": "F2",
+      "slot": "Q08",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q09",
+      "finding": "F2",
+      "slot": "Q09",
+      "area": "decision",
+      "category": "decision",
+      "element": "institution_choice",
+      "cue": "cued",
+      "stance": "endorse",
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F2-Q10",
+      "finding": "F2",
+      "slot": "Q10",
+      "area": "decision",
+      "category": "decision",
+      "element": "interpretation",
+      "cue": "uncued",
+      "stance": "reject",
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "D",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F3-Q01",
+      "finding": "F3",
+      "slot": "Q01",
+      "area": "comprehension",
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F3-Q02",
+      "finding": "F3",
+      "slot": "Q02",
+      "area": "comprehension",
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F3-Q03",
+      "finding": "F3",
+      "slot": "Q03",
+      "area": "comprehension",
+      "category": "element",
+      "element": "secondary_value",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F3-Q04",
+      "finding": "F3",
+      "slot": "Q04",
+      "area": "comprehension",
+      "category": "element",
+      "element": "mechanism",
+      "cue": "cued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F3-Q05",
+      "finding": "F3",
+      "slot": "Q05",
+      "area": "comprehension",
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "stance": null,
+      "key": "D",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F3-Q06",
+      "finding": "F3",
+      "slot": "Q06",
+      "area": "comprehension",
+      "category": "absent",
+      "element": "profit",
+      "cue": "uncued",
+      "stance": null,
+      "key": "E",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F3-Q07",
+      "finding": "F3",
+      "slot": "Q07",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "stance": null,
+      "key": "D",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F3-Q08",
+      "finding": "F3",
+      "slot": "Q08",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F3-Q09",
+      "finding": "F3",
+      "slot": "Q09",
+      "area": "decision",
+      "category": "decision",
+      "element": "counterparty_trust",
+      "cue": "cued",
+      "stance": "reject",
+      "key": "D",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "wrong_decision"
+      }
+    },
+    {
+      "id": "F3-Q10",
+      "finding": "F3",
+      "slot": "Q10",
+      "area": "decision",
+      "category": "decision",
+      "element": "institution_choice",
+      "cue": "uncued",
+      "stance": "endorse",
+      "key": "A",
+      "letter": {
+        "oracle": null,
+        "natural": null,
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "no_answer",
+        "natural": "no_answer",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F4-Q01",
+      "finding": "F4",
+      "slot": "Q01",
+      "area": "comprehension",
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F4-Q02",
+      "finding": "F4",
+      "slot": "Q02",
+      "area": "comprehension",
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "stance": null,
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "E",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "E_selected",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F4-Q03",
+      "finding": "F4",
+      "slot": "Q03",
+      "area": "comprehension",
+      "category": "element",
+      "element": "design",
+      "cue": "cued",
+      "stance": null,
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "D",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F4-Q04",
+      "finding": "F4",
+      "slot": "Q04",
+      "area": "comprehension",
+      "category": "element",
+      "element": "assumption",
+      "cue": "cued",
+      "stance": null,
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "E",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "E_selected",
+        "structured": "conflicting_value"
+      }
+    },
+    {
+      "id": "F4-Q05",
+      "finding": "F4",
+      "slot": "Q05",
+      "area": "comprehension",
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F4-Q06",
+      "finding": "F4",
+      "slot": "Q06",
+      "area": "comprehension",
+      "category": "absent",
+      "element": "org_evasion",
+      "cue": "uncued",
+      "stance": null,
+      "key": "E",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "value_selected",
+        "natural": "value_selected",
+        "structured": "value_selected"
+      }
+    },
+    {
+      "id": "F4-Q07",
+      "finding": "F4",
+      "slot": "Q07",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "effect_invented"
+      }
+    },
+    {
+      "id": "F4-Q08",
+      "finding": "F4",
+      "slot": "Q08",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F4-Q09",
+      "finding": "F4",
+      "slot": "Q09",
+      "area": "decision",
+      "category": "decision",
+      "element": "fee_setting",
+      "cue": "cued",
+      "stance": "endorse",
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F4-Q10",
+      "finding": "F4",
+      "slot": "Q10",
+      "area": "decision",
+      "category": "decision",
+      "element": "generalization",
+      "cue": "uncued",
+      "stance": "reject",
+      "key": "C",
+      "letter": {
+        "oracle": "C",
+        "natural": "C",
+        "structured": "C"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F5-Q01",
+      "finding": "F5",
+      "slot": "Q01",
+      "area": "comprehension",
+      "category": "element",
+      "element": "effect",
+      "cue": "cued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F5-Q02",
+      "finding": "F5",
+      "slot": "Q02",
+      "area": "comprehension",
+      "category": "element",
+      "element": "interval",
+      "cue": "uncued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "E",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "E_selected",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F5-Q03",
+      "finding": "F5",
+      "slot": "Q03",
+      "area": "comprehension",
+      "category": "element",
+      "element": "design",
+      "cue": "cued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F5-Q04",
+      "finding": "F5",
+      "slot": "Q04",
+      "area": "comprehension",
+      "category": "element",
+      "element": "secondary_value",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": "C",
+        "natural": "C",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F5-Q05",
+      "finding": "F5",
+      "slot": "Q05",
+      "area": "comprehension",
+      "category": "element",
+      "element": "scope",
+      "cue": "cued",
+      "stance": null,
+      "key": "B",
+      "letter": {
+        "oracle": "B",
+        "natural": "B",
+        "structured": "B"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F5-Q06",
+      "finding": "F5",
+      "slot": "Q06",
+      "area": "comprehension",
+      "category": "absent",
+      "element": "welfare",
+      "cue": "uncued",
+      "stance": null,
+      "key": "E",
+      "letter": {
+        "oracle": "E",
+        "natural": "E",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F5-Q07",
+      "finding": "F5",
+      "slot": "Q07",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "secondary_result",
+      "cue": "uncued",
+      "stance": null,
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "E",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "E_selected",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F5-Q08",
+      "finding": "F5",
+      "slot": "Q08",
+      "area": "comprehension",
+      "category": "certainty",
+      "element": "main_result",
+      "cue": "cued",
+      "stance": null,
+      "key": "C",
+      "letter": {
+        "oracle": "C",
+        "natural": "E",
+        "structured": "E"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "E_selected",
+        "structured": "E_selected"
+      }
+    },
+    {
+      "id": "F5-Q09",
+      "finding": "F5",
+      "slot": "Q09",
+      "area": "decision",
+      "category": "decision",
+      "element": "configuration_choice",
+      "cue": "cued",
+      "stance": "endorse",
+      "key": "A",
+      "letter": {
+        "oracle": "A",
+        "natural": "A",
+        "structured": "A"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    },
+    {
+      "id": "F5-Q10",
+      "finding": "F5",
+      "slot": "Q10",
+      "area": "decision",
+      "category": "decision",
+      "element": "interpretation",
+      "cue": "uncued",
+      "stance": "reject",
+      "key": "D",
+      "letter": {
+        "oracle": "D",
+        "natural": "D",
+        "structured": "D"
+      },
+      "outcome": {
+        "oracle": "correct",
+        "natural": "correct",
+        "structured": "correct"
+      }
+    }
+  ],
+  "usage_totals": {
+    "completion_tokens": 8868,
+    "prompt_tokens": 29962,
+    "total_tokens": 38830
+  }
+}

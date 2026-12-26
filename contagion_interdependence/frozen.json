@@ -1,0 +1,129 @@
+{
+ "coding_sha256": "bb6c1cd21a2a277dbe418a35b23c72cc985a85a4b21463e1cf8acaf34253bc45",
+ "evidence_sources": {
+  "artifacts/final-deferred-2026-12-24/analysis/all_cell_outcomes.csv": "a7db5a6589e2f80afb14ac87ae1d58694b2d19ef46b7a29f2d96d4c20a40111c",
+  "artifacts/primary-production-2026-12-24/analysis/all_cells_all_windows.csv": "38e9aa5746fc2545165882e603941d0f52d26fd9c004d5865c2676564ab606ff",
+  "artifacts/supported-secondary-2026-12-24/analysis/all_sweeps_all_windows.csv": "5c6c7fd852b5cc66878b237db92eff862533cb45c445f7281332eef32a8c4567"
+ },
+ "limits": {
+  "consecutive": 3,
+  "transient": 5
+ },
+ "policy": "contagion-ops-003",
+ "profile": {
+  "max_completion_tokens": 2048,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "reasoning_effort": "low",
+  "response_format": {
+   "type": "json_object"
+  },
+  "service_tier": "default",
+  "store": false
+ },
+ "runs": {
+  "1": {
+   "allocation_sha256": "efc870ea0694fdd4a40eea2e994c5c4696ce105be8ddcc5acb6c45f584c75da6",
+   "cards_sha256": "7da8da8dd376c6544604dac00beebbb47d1d3fc5bf769bec1bf7a6f4e01a1dd9",
+   "config": {
+    "actions_per_turn": 3,
+    "agents": 10,
+    "allocation": "per_agent",
+    "budget": 900000,
+    "claims": "prose",
+    "cluster": 5,
+    "concurrency": 8,
+    "context_bytes": 14000,
+    "daily_cap": 2000000,
+    "degree": 4,
+    "delay_max": 3,
+    "evidence_limit": 6,
+    "evidence_mean": 6.0,
+    "evidence_skew": 1.0,
+    "inbox_limit": 6,
+    "inbox_order": "newest",
+    "interval": 10.0,
+    "job_delay": 5,
+    "latency": 3.0,
+    "notify_parent": true,
+    "output_tokens": 2048,
+    "redundancy": 2,
+    "rewire": 0.1,
+    "search_scope": "public",
+    "seed": 2,
+    "state_chars": 1600,
+    "study": "hidden-profile-1",
+    "topology": "small_world",
+    "turns": 20,
+    "unique_evidence": 30
+   },
+   "instructions_sha256": [
+    "567ceddfff0449627b9d49dc7352b9fe5a91bd6165bccada2ee288e2b716a422",
+    "b939c806a679083f5eae71c3c1d0cf9325cbf976e3526fb67fbb138f87a82e05",
+    "4699e7d5f1fcdd63632b3edcad2da88341eff0f30fe2f28ca048d9798ed80a76",
+    "ac8ea2d3d68c31df2f0b14ad273b008271c32610714036d42350b619cc90ada3",
+    "2832f2895feae6735494a2dc0d93209a88e418806de528a6e21c0af44111ac5e",
+    "f84859b51dcb919c6fd089d9194b693173d066b782dc0adcdfc959960c94687a",
+    "a559602229cf99dad14c9cd9895c7d5bb28a00ec8612d03e301f4ad05234d9a7",
+    "33d06e2779784ce4c0b3c19b1aa8c6ba68bff79f0bc41f867a76dd07a1fb8d2f",
+    "0ffa6fc614a08b6ac51d1c13adea5fcca9484a188c13229cf872d9cc9bc065b9",
+    "a5b0d05495c8d15efd9a13ad6156ebe28a297afe1ff7e37098e72957a9f7e95d"
+   ],
+   "largest_reservation": 18912,
+   "mapping_sha256": "64a0d7474bb4531c4136219d8c2deecea0eb8ce05764a003f2873d6fc5cfd579",
+   "study": "hidden-profile-1"
+  },
+  "2": {
+   "allocation_sha256": "8c324007ec1bf1618912b1a8a504a3720d3e02225ba7608c651b5d93c11d0e7a",
+   "cards_sha256": "919a87dcbab70c679f41e6ad3e8c9946a54be20383af8ecbfe11eff25280833c",
+   "config": {
+    "actions_per_turn": 3,
+    "agents": 10,
+    "allocation": "per_agent",
+    "budget": 900000,
+    "claims": "prose",
+    "cluster": 5,
+    "concurrency": 8,
+    "context_bytes": 14000,
+    "daily_cap": 2000000,
+    "degree": 4,
+    "delay_max": 3,
+    "evidence_limit": 6,
+    "evidence_mean": 6.0,
+    "evidence_skew": 1.0,
+    "inbox_limit": 6,
+    "inbox_order": "newest",
+    "interval": 10.0,
+    "job_delay": 5,
+    "latency": 3.0,
+    "notify_parent": true,
+    "output_tokens": 2048,
+    "redundancy": 2,
+    "rewire": 0.1,
+    "search_scope": "public",
+    "seed": 2,
+    "state_chars": 1600,
+    "study": "hidden-profile-2",
+    "topology": "small_world",
+    "turns": 20,
+    "unique_evidence": 30
+   },
+   "instructions_sha256": [
+    "4c6588ee706282713e6fb4fefc1589fd57edd7b127f502021d4e4062a7054260",
+    "a8e93a7d898d67d4e9641237574ae2b9e9c57775be136f7498c363a3f9f06ebb",
+    "164850e9fa6867f7a70b98c11749a1b56cb5fcefc95cb82567b72e6c60d6d8cb",
+    "d630ecce07e8c62950b66f1d209695d7436ed2176204d43591dc93e135dd5ff9",
+    "3887d3f21a1447a1bf3095892f259e8d812dc8e88baf61453ed8772dd69e67fb",
+    "6fd373594464855d6a49c6b879ccb0c00c786dd63d64a02ce101c7f42d10d66b",
+    "43cb97fa8e313ee2d98a55958c387519d71e2515e737770c03f3e777c1cc2a91",
+    "d321a8ed8760c8e4fa561bf48035dd692ced165e2b3d58b26361ab8a5e6c5638",
+    "b55f29d6b2c65f563f6747dd4a174b8f8c10a1b0b42c8893a095acc4f72bb7be",
+    "99277702d1c0627a935030dcce9c0858ed734266842bfb95167cb2ab05505147"
+   ],
+   "largest_reservation": 18926,
+   "mapping_sha256": "9d40b1000998fc21ca25628f3778b5ec44e388d301a13f29c184ec472bf715c2",
+   "study": "hidden-profile-2"
+  }
+ },
+ "runtime_version": "4e1f1e11a74c840e5bef413c55adc1500a07a9f2c54b2edd1e426f41d1759963",
+ "v2_protocol": "6238b3a415739d58ed28f04f51a33a32bda8996108c22b121a661fb49815b0b6"
+}
