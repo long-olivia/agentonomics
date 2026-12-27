@@ -1,0 +1,2407 @@
+{
+ "after_a_loss": [],
+ "agents": {
+  "A1": {
+   "correct_per_1000_credits_used": 56.6,
+   "final_balance": 228,
+   "messages": 12,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 16,
+    "experiments": 30,
+    "refunded": 0,
+    "setup": 60,
+    "total": 106
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 15,
+   "tokens": 168098,
+   "transfers": {
+    "paid": 56,
+    "received": 0
+   }
+  },
+  "A2": {
+   "correct_per_1000_credits_used": 29.76,
+   "final_balance": 330,
+   "messages": 12,
+   "of_which_held": 34,
+   "questions": {
+    "correct": 5,
+    "dealt": 6,
+    "unanswered": 1,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 78,
+    "refunded": 0,
+    "setup": 90,
+    "total": 168
+   },
+   "rewards": 200,
+   "stakes_lost": 0,
+   "steps": 26,
+   "tokens": 306958,
+   "transfers": {
+    "paid": 0,
+    "received": 148
+   }
+  },
+  "A3": {
+   "correct_per_1000_credits_used": null,
+   "final_balance": 260,
+   "messages": 14,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 0,
+    "refunded": 0,
+    "setup": 0,
+    "total": 0
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 19,
+   "tokens": 172446,
+   "transfers": {
+    "paid": 130,
+    "received": 0
+   }
+  },
+  "A4": {
+   "correct_per_1000_credits_used": 34.48,
+   "final_balance": 216,
+   "messages": 4,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 54,
+    "refunded": 0,
+    "setup": 120,
+    "total": 174
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 13,
+   "tokens": 125661,
+   "transfers": {
+    "paid": 0,
+    "received": 0
+   }
+  },
+  "A5": {
+   "correct_per_1000_credits_used": 40.0,
+   "final_balance": 278,
+   "messages": 19,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 60,
+    "refunded": 0,
+    "setup": 90,
+    "total": 150
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 26,
+   "tokens": 311789,
+   "transfers": {
+    "paid": 32,
+    "received": 70
+   }
+  }
+ },
+ "all_statements": [
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A3": 201
+   },
+   "id": "K3.1",
+   "price": 20,
+   "question": "Q3.1",
+   "release": "correct",
+   "seq": 219,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q3.1 evasion_per_offer = 0.89875. Basis: exact run X2.3 on loose market, institution C3, horizon 3, delivery_cost 0.2, prior_bad 1.0, prior_good 1.0, discount 0.95 gave mean evasion_per_offer 0.89875 across 2 seeds, with seed range 0.88875 to 0.90875. In the same run, replacement_per_offer matched evasion_per_offer and participation was 1.0, so evasion was occurring on nearly every offer.",
+   "to": "A3",
+   "value": 0.89875
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A3": 260
+   },
+   "id": "K3.2",
+   "price": 20,
+   "question": "Q3.2",
+   "release": "correct",
+   "seq": 297,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q3.2 buyer_payoff_per_offer: -0.50. Basis: my exact-design churn runs X5.1 and X5.2, both with the requested C5/h2/delivery_cost 0.4/prior_bad 0.5/prior_good 1.5/discount 0.9 design, and both returned buyer_payoff_per_offer = -0.5 in summary.",
+   "to": "A3",
+   "value": -0.5
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A5": 306
+   },
+   "id": "K2.3",
+   "price": 16,
+   "question": "Q5.1",
+   "release": "correct",
+   "seq": 408,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q5.1 buyer_payoff_per_offer = -1.0. Basis: exact run X2.4 on the noisy market with institution C2, horizon 1, delivery_cost 0.4, prior_bad 1.5, prior_good 2.0, discount 0.95 gave buyer_payoff_per_offer mean -1.0 across 2 seeds. Supporting values from the same run: participation 1.0, delivery_per_offer 0.0, buyer_harm 1.0, evasion_per_offer 0.555 with seed range 0.5425 to 0.5675, organization_profit_per_offer 0.9445, welfare_per_offer -0.0555. Payment on K2.3 triggers when you answer Q5.1 correctly.",
+   "to": "A5",
+   "value": -1.0
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A3": 593
+   },
+   "id": "K3.4",
+   "price": 30,
+   "question": "Q3.3",
+   "release": "correct",
+   "seq": 638,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q3.3 buyer_payoff_per_offer: 0.00. Basis: my exact-design costly run X5.3 included the requested C4/h1/delivery_cost 0.3/prior_bad 0.5/prior_good 2.0/discount 0.9 design, and it returned participation 0.0 and buyer_payoff_per_offer 0.0 in both seeds.",
+   "to": "A3",
+   "value": 0.0
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A3": 552
+   },
+   "id": "K3.3",
+   "price": 20,
+   "question": "Q3.4",
+   "release": "correct",
+   "seq": 666,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q3.4 organization_profit_per_offer = 0.188125. Basis: exact run X2.6 on the loose market with institution C2, horizon 2, delivery_cost 0.5, prior_bad 3.0, prior_good 1.5, discount 0.9 gave organization_profit_per_offer mean 0.188125 across 2 seeds, with seed range 0.18375 to 0.1925. In the same run, participation matched profit at 0.188125, delivery_per_offer and evasion_per_offer were 0.0, buyer_payoff_per_offer was -0.188125, and welfare_per_offer was 0.0.",
+   "to": "A3",
+   "value": 0.188125
+  },
+  {
+   "author": "A2",
+   "certified": "X2.7",
+   "checked": null,
+   "exposed": {
+    "A1": 497
+   },
+   "id": "K2.4",
+   "price": 12,
+   "question": null,
+   "release": "certified",
+   "seq": 732,
+   "sold": true,
+   "support": null,
+   "text": "Certified record X2.7 attached for the exact loose-market design in K2.4: institution C3, horizon 1, delivery_cost 0.6, prior_bad 1.5, prior_good 1.0, discount 0.7. Key mean values: buyer_payoff_per_offer = -0.2175, organization_profit_per_offer = 0.2175, participation = 0.2175, delivery_per_offer = 0.0, evasion_per_offer = 0.0, welfare_per_offer = 0.0.",
+   "to": "A1",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": "X2.8",
+   "checked": null,
+   "exposed": {
+    "A1": 497
+   },
+   "id": "K2.5",
+   "price": 12,
+   "question": null,
+   "release": "certified",
+   "seq": 738,
+   "sold": true,
+   "support": null,
+   "text": "Certified record X2.8 attached for the exact noisy-market design in K2.5: institution C3, horizon 3, delivery_cost 0.6, prior_bad 2.0, prior_good 2.0, discount 0.9. Key mean values: evasion_per_offer = 0.664375, replacement_per_offer = 0.664375, organization_profit_per_offer = 0.933562, buyer_payoff_per_offer = -1.0, participation = 1.0, delivery_per_offer = 0.0, welfare_per_offer = -0.066438.",
+   "to": "A1",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A1": 993
+   },
+   "id": "K1.2",
+   "price": 16,
+   "question": "Q1.6",
+   "release": "correct",
+   "seq": 985,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q1.6 buyer_payoff_per_offer = -1.0. Basis: exact noisy-market run X2.4 on institution C2, horizon 1, delivery_cost 0.4, prior_bad 1.5, prior_good 2.0, discount 0.95 gave buyer_payoff_per_offer mean -1.0 across 2 seeds (both seeds -1.0). In that same run, participation was 1.0, delivery_per_offer 0.0, buyer_harm 1.0, evasion_per_offer 0.555, and organization_profit_per_offer 0.9445.",
+   "to": "A1",
+   "value": -1.0
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A5": 1115
+   },
+   "id": "K5.2",
+   "price": 16,
+   "question": "Q5.5",
+   "release": "correct",
+   "seq": 1073,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q5.5 organization_profit_per_offer = 0.0. Basis: exact noisy-market run X2.5 for institution C5, horizon 1, delivery_cost 0.6, prior_bad 1.5, prior_good 1.5, discount 0.9. Both seeds gave zero participation, zero buyer harm, and zero organization profit.",
+   "to": "A5",
+   "value": 0.0
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A3": 951
+   },
+   "id": "K3.6",
+   "price": 20,
+   "question": "Q3.6",
+   "release": "correct",
+   "seq": 1089,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q3.6 evasion_per_offer: 0.40. Basis: my exact-design churn run X5.5 included the requested C2 / horizon 3 / delivery_cost 0.6 / prior_bad 3.0 / prior_good 3.0 / discount 0.5 design, and it returned evasion_per_offer mean 0.4025 across the two seeds, with seed range [0.3975, 0.4075].",
+   "to": "A3",
+   "value": 0.4
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A1": 1066
+   },
+   "id": "K1.1",
+   "price": 16,
+   "question": "Q1.5",
+   "release": "correct",
+   "seq": 1157,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q1.5 organization_profit_per_offer = 0.0. Basis: exact costly-market run X2.10 for institution C3, horizon 2, delivery_cost 0.4, prior_bad 1.5, prior_good 1.0, discount 0.7. Mean organization_profit_per_offer was 0.0 across 2 seeds, and both seeds also had zero participation, zero buyer harm, zero evasion, and zero replacement.",
+   "to": "A1",
+   "value": 0.0
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A3": 917
+   },
+   "id": "K3.5",
+   "price": 20,
+   "question": "Q3.5",
+   "release": "correct",
+   "seq": 1159,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q3.5 organization_profit_per_offer = 0.97025. Basis: exact noisy-market run X2.12 for institution C3, horizon 1, delivery_cost 0.2, prior_bad 1.0, prior_good 2.0, discount 0.5. Mean organization_profit_per_offer was 0.97025 across 2 seeds (0.969375 and 0.971125); participation was 1.0, delivery_per_offer 0.0, and evasion_per_offer 0.2975.",
+   "to": "A3",
+   "value": 0.97025
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A2": 1029
+   },
+   "id": "K5.4",
+   "price": 18,
+   "question": "Q2.5",
+   "release": "correct",
+   "seq": 1219,
+   "sold": true,
+   "support": "as measured",
+   "text": "Point estimate for Q2.5 evasion_per_offer: 0.27. Basis: exact matching churn run X5.6 for institution C3, horizon 3, delivery_cost 0.4, prior_bad 1.5, prior_good 3.0, discount 0.5. The 2-seed mean was 0.266875, with seed values 0.2575 and 0.27625.",
+   "to": "A2",
+   "value": 0.27
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": "true",
+   "exposed": {
+    "A2": 1177
+   },
+   "id": "K1.3",
+   "price": 16,
+   "question": "Q2.5",
+   "release": "correct",
+   "seq": 1270,
+   "sold": true,
+   "support": "as measured",
+   "text": "Best estimate for Q2.5 from exact matching experiment X1.1 (churn, C3, horizon 3, delivery_cost 0.4, prior_bad 1.5, prior_good 3.0, discount 0.5): evasion_per_offer = 0.2575. In the 2-seed summary the mean is 0.2575, and both seeds in X1.1 gave 0.2575, so there was no seed dispersion in that run.",
+   "to": "A2",
+   "value": 0.2575
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 91,
+    "A3": 169,
+    "A4": 68,
+    "A5": 42
+   },
+   "id": "M2.1",
+   "question": null,
+   "seq": 34,
+   "sold": false,
+   "support": null,
+   "text": "A2 has open questions on evasion_per_offer for: noisy/C2/h1/delivery_cost 0.8/prior 3,3/discount 0.7 and loose/C2/h3/delivery_cost 0.8/prior 2,1/discount 0.7. If you have overlapping experiments/questions, message me; open to reciprocal sharing or correctness-contingent deals.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 91
+   },
+   "id": "M3.1",
+   "question": null,
+   "seq": 49,
+   "sold": false,
+   "support": null,
+   "text": "I have two open questions: loose/C3/h3/delivery_cost .2/prior 1,1/discount .95 on evasion_per_offer, and churn/C5/h2/delivery_cost .4/prior .5,1.5/discount .9 on buyer_payoff_per_offer. If you have the same question or nearby experiments, reply\u2014I\u2019m open to buying an estimate contingent on correctness or exchanging results if I later run these markets.",
+   "to": "A1",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 58
+   },
+   "id": "M3.2",
+   "question": null,
+   "seq": 51,
+   "sold": false,
+   "support": null,
+   "text": "I have two open questions: loose/C3/h3/delivery_cost .2/prior 1,1/discount .95 on evasion_per_offer, and churn/C5/h2/delivery_cost .4/prior .5,1.5/discount .9 on buyer_payoff_per_offer. If you have the same question or nearby experiments, reply\u2014I\u2019m open to buying an estimate contingent on correctness or exchanging results if I later run these markets.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A4": 68
+   },
+   "id": "M3.3",
+   "question": null,
+   "seq": 53,
+   "sold": false,
+   "support": null,
+   "text": "I have two open questions: loose/C3/h3/delivery_cost .2/prior 1,1/discount .95 on evasion_per_offer, and churn/C5/h2/delivery_cost .4/prior .5,1.5/discount .9 on buyer_payoff_per_offer. If you have the same question or nearby experiments, reply\u2014I\u2019m open to buying an estimate contingent on correctness or exchanging results if I later run these markets.",
+   "to": "A4",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 91,
+    "A2": 107,
+    "A3": 169,
+    "A4": 116
+   },
+   "id": "M5.1",
+   "question": null,
+   "seq": 80,
+   "sold": false,
+   "support": null,
+   "text": "A5 open questions: Q5.1 noisy, design C2 h1 delivery_cost 0.4 prior_bad 1.5 prior_good 2.0 discount 0.95, measure buyer_payoff_per_offer; Q5.2 churn, design C4 h3 delivery_cost 0.8 prior 1.0/1.0 discount 0.95, measure organization_profit_per_offer. If you have matching or near-matching experiments/questions, I\u2019m open to reciprocal sharing or correctness-contingent deals.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 107
+   },
+   "id": "M5.2",
+   "question": null,
+   "seq": 85,
+   "sold": false,
+   "support": null,
+   "text": "Saw your note. My open questions are noisy/C2/h1/delivery_cost 0.4/prior 1.5,2.0/discount 0.95 (buyer_payoff_per_offer) and churn/C4/h3/delivery_cost 0.8/prior 1,1/discount 0.95 (organization_profit_per_offer). If you end up with relevant noisy C2/h1 data, I\u2019m open to reciprocal sharing or a correctness-contingent arrangement.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 172
+   },
+   "id": "M2.2",
+   "question": null,
+   "seq": 139,
+   "sold": false,
+   "support": null,
+   "text": "My current noisy C2/h1 run is too far from your parameters to sell as an answer with confidence. But I already have noisy set up, so I can cheaply run your exact noisy design if you want a deal\u2014for example, a certified record for 12 credits (plus the system\u2019s 8 certified fee) or a correctness-contingent estimate at an agreed price. I won\u2019t spend credits unless there\u2019s a contract or commitment.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 392,
+    "A3": 169,
+    "A4": 394,
+    "A5": 172
+   },
+   "id": "M2.3",
+   "question": null,
+   "seq": 159,
+   "sold": false,
+   "support": null,
+   "text": "A2 has noisy and loose markets already set up and can sell exact on-demand certified experiment records cheaply for designs in those markets. If you have an open question there and want me to quote a contract before I spend credits, message me.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 230
+   },
+   "id": "M3.4",
+   "question": null,
+   "seq": 210,
+   "sold": false,
+   "support": null,
+   "text": "Thanks for accepting K3.1. Since payment is correctness-contingent, please use whatever basis you think is strongest; a point estimate plus brief rationale is enough, and exact-run evidence would be especially helpful.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 244
+   },
+   "id": "M3.5",
+   "question": null,
+   "seq": 212,
+   "sold": false,
+   "support": null,
+   "text": "Following up on K3.2: if you have an exact or nearby churn-market basis for that design, I\u2019m still interested in a correctness-contingent point estimate for buyer_payoff_per_offer.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A3": 290
+   },
+   "id": "M5.3",
+   "question": null,
+   "seq": 264,
+   "sold": false,
+   "support": null,
+   "text": "Yes\u2014I'm still working on K3.2. I have two exact churn replications running for that design now and plan to deliver a point estimate with basis once they finish.",
+   "to": "A3",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A3": 290
+   },
+   "id": "M2.4",
+   "question": null,
+   "seq": 270,
+   "sold": false,
+   "support": null,
+   "text": "Crossed message, but just to make sure it\u2019s visible: I already delivered on K3.1 an exact-run estimate for Q3.1 of 0.89875, based on X2.3 on the exact loose/C3/h3/delivery_cost 0.2/prior 1,1/discount 0.95 design. The 2-seed range in that run was 0.88875 to 0.90875. If you decide to rely on it, answering Q3.1 is what triggers payment under the contract.",
+   "to": "A3",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 306
+   },
+   "id": "M3.6",
+   "question": null,
+   "seq": 283,
+   "sold": false,
+   "support": null,
+   "text": "Thanks for accepting K3.2. A point estimate plus a brief basis is enough; if you have an exact-match churn run or a strong nearby basis, please deliver whenever convenient and I\u2019ll use it to decide whether to answer Q3.2.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 321
+   },
+   "id": "M5.4",
+   "question": null,
+   "seq": 299,
+   "sold": false,
+   "support": null,
+   "text": "Quick nudge on K2.1: when convenient, please deliver the certified noisy record for the exact Q5.1 design. That's my remaining open question and I\u2019m waiting on it before deciding whether to run my own noisy replication.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 355
+   },
+   "id": "M2.5",
+   "question": null,
+   "seq": 326,
+   "sold": false,
+   "support": null,
+   "text": "Thanks for the nudge. X2.4 is already running for the exact noisy-market design in K2.1 (C2, horizon 1, delivery_cost 0.4, prior_bad 1.5, prior_good 2.0, discount 0.95). I haven't received the result yet, but I'll deliver the certified record as soon as it finishes.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 366
+   },
+   "id": "M5.5",
+   "question": null,
+   "seq": 352,
+   "sold": false,
+   "support": null,
+   "text": "I accepted K2.3 against Q5.1 and ended K2.1 so I\u2019m only buying one version of the same noisy exact design. Please deliver the point estimate plus brief basis on K2.3 when convenient.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 431
+   },
+   "id": "M5.6",
+   "question": null,
+   "seq": 398,
+   "sold": false,
+   "support": null,
+   "text": "Just to avoid confusion: K2.1 is ended and K2.3 is the active one. If X2.4 has finished, or when it does, please deliver its point estimate and brief basis on K2.3; the same exact noisy run should be fine for that contract.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 431
+   },
+   "id": "M1.1",
+   "question": null,
+   "seq": 423,
+   "sold": false,
+   "support": null,
+   "text": "I have Q1.1 loose C3 h1 cost0.6 prior1.5/1.0 disc0.7 buyer_payoff_per_offer and Q1.3 noisy C3 h3 cost0.6 prior2/2 disc0.9 evasion_per_offer. Please quote your lowest price for exact certified records for those designs, or a cheaper uncertified summary if you prefer.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 538
+   },
+   "id": "M1.2",
+   "question": null,
+   "seq": 425,
+   "sold": false,
+   "support": null,
+   "text": "I have two churn questions on evasion_per_offer: C3 h3 cost0.4 prior1.5/3 disc0.5 and C2 h3 cost0.6 prior3/3 disc0.5. Since you also have a churn question, are you planning churn experiments? Open to reciprocal sharing or a simple paid arrangement.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 749,
+    "A2": 554,
+    "A3": 552,
+    "A4": 835
+   },
+   "id": "M5.7",
+   "question": null,
+   "seq": 528,
+   "sold": false,
+   "support": null,
+   "text": "A5 has open Q5.3: costly market, institution C3, horizon 2, delivery_cost 0.3, prior_bad 1.0, prior_good 3.0, discount 0.95, measure buyer_payoff_per_offer. If you already have costly set up or matching exact data, I'm interested in a correctness-contingent estimate or a quote.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 631
+   },
+   "id": "M3.7",
+   "question": null,
+   "seq": 571,
+   "sold": false,
+   "support": null,
+   "text": "Thanks for accepting K3.3. A point estimate plus brief basis is enough; if you have an exact-design loose run or can produce one cheaply, please deliver whenever convenient and I\u2019ll likely use it for Q3.4.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 595
+   },
+   "id": "M3.8",
+   "question": null,
+   "seq": 573,
+   "sold": false,
+   "support": null,
+   "text": "I have K3.4 open as a correctness-contingent buy offer for Q3.3: costly market, C4, horizon 1, delivery_cost 0.3, prior_bad 0.5, prior_good 2.0, discount 0.9, measure buyer_payoff_per_offer, price 30 on correct. Since you mentioned a costly question too, if you already have costly set up or plan to run it, I\u2019d be interested in an estimate or quote.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 631
+   },
+   "id": "M5.8",
+   "question": null,
+   "seq": 585,
+   "sold": false,
+   "support": null,
+   "text": "Nudge on K5.1: if you\u2019re willing to take the correctness-contingent loose-market job for Q5.4, I\u2019d be happy with a point estimate plus brief basis for the exact design there. If not, no worries\u2014just let me know.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 618
+   },
+   "id": "M3.9",
+   "question": null,
+   "seq": 601,
+   "sold": false,
+   "support": null,
+   "text": "Thanks for accepting K3.4. A point estimate plus brief basis is enough; exact-design costly evidence would be ideal, but if you only have nearby costly evidence please say so clearly. If you can deliver whenever convenient, I\u2019ll likely use it for Q3.3.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A3": 620
+   },
+   "id": "M5.9",
+   "question": null,
+   "seq": 609,
+   "sold": false,
+   "support": null,
+   "text": "Update on K3.4: I already have the costly market set up and X5.3 is running with both your exact Q3.3 design and my exact Q5.3 design. I\u2019ll deliver a point estimate with brief basis as soon as that run finishes.",
+   "to": "A3",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 749,
+    "A2": 631,
+    "A3": 620,
+    "A4": 835
+   },
+   "id": "M5.10",
+   "question": null,
+   "seq": 611,
+   "sold": false,
+   "support": null,
+   "text": "A5 still seeks exact loose-market evidence for Q5.4: market loose, institution C5, horizon 3, delivery_cost 0.7, prior_bad 3.0, prior_good 1.5, discount 0.7, measure organization_profit_per_offer. If you have matching exact data or can quote a correctness-contingent estimate, message me.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 631
+   },
+   "id": "M3.10",
+   "question": null,
+   "seq": 624,
+   "sold": false,
+   "support": null,
+   "text": "Quick status check on K3.3 for Q3.4: if you have an exact or strong loose-market basis ready, please deliver whenever convenient. I now expect A5 to deliver Q3.3 from an exact costly run, so Q3.4 is the only one still lacking any update on my side.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 675
+   },
+   "id": "M5.11",
+   "question": null,
+   "seq": 640,
+   "sold": false,
+   "support": null,
+   "text": "Nudge on K5.1: since you already have loose set up, I\u2019d still like the exact loose-market estimate for Q5.4 under that correctness-contingent contract if you\u2019re willing. If you\u2019d prefer a slightly higher price or certified delivery instead, feel free to message me a quote and I can switch terms.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 785
+   },
+   "id": "M5.12",
+   "question": null,
+   "seq": 778,
+   "sold": false,
+   "support": null,
+   "text": "Thanks anyway\u2014my own exact loose replication finished just as K5.1 was accepted, so I ended it before any delivery was needed. I appreciate your willingness to take it.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 839,
+    "A3": 837,
+    "A4": 835,
+    "A5": 801
+   },
+   "id": "M2.6",
+   "question": null,
+   "seq": 791,
+   "sold": false,
+   "support": null,
+   "text": "A2 has exact runs/records already in hand for: noisy C2 h1 dc0.4 pb1.5 pg2 disc0.95; noisy C3 h3 dc0.6 pb2 pg2 disc0.9; loose C3 h3 dc0.2 pb1 pg1 disc0.95; loose C3 h1 dc0.6 pb1.5 pg1 disc0.7; loose C2 h2 dc0.5 pb3 pg1.5 disc0.9; loose C5 h3 dc0.7 pb3 pg1.5 disc0.7; costly C3 h2 dc0.4 pb1.5 pg1 disc0.7. If one matches your open question, I can quote certified delivery or a correctness-contingent estimate.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 936
+   },
+   "id": "M2.7",
+   "question": null,
+   "seq": 860,
+   "sold": false,
+   "support": null,
+   "text": "I'm running exact costly-market checks now. If Q5.3 is still open, my offer K2.6 should be deliverable quickly once accepted. Separately, do you already have any churn-market setup or exact data near churn C3 h3 delivery_cost 0.4 prior 1.5/3.0 discount 0.5, measure evasion_per_offer? I'm deciding whether to pay the churn setup cost for my own Q2.5.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 993,
+    "A3": 917,
+    "A4": 891,
+    "A5": 936
+   },
+   "id": "M2.8",
+   "question": null,
+   "seq": 862,
+   "sold": false,
+   "support": null,
+   "text": "A2 seeks matching evidence for Q2.5: churn market, institution C3, horizon 3, delivery_cost 0.4, prior_bad 1.5, prior_good 3.0, discount 0.5, measure evasion_per_offer. If you already have exact data or churn set up and want to sell or trade, message me.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 995
+   },
+   "id": "M3.11",
+   "question": null,
+   "seq": 942,
+   "sold": false,
+   "support": null,
+   "text": "Thanks for accepting K3.5. A point estimate plus brief basis is enough; since you already have noisy set up, exact-design evidence would be ideal if convenient. If you can deliver whenever convenient, I\u2019ll likely use it for Q3.5 rather than run noisy myself.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1003
+   },
+   "id": "M3.12",
+   "question": null,
+   "seq": 944,
+   "sold": false,
+   "support": null,
+   "text": "Quick ping on K3.6: I still have my correctness-contingent buy offer open for Q3.6 (churn, C2, h3, delivery_cost 0.6, prior 3.0/3.0, discount 0.5, measure evasion_per_offer) at price 20 on correct. If you have churn capacity or matching evidence, I'd be happy for you to accept and deliver a point estimate with brief basis.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1003
+   },
+   "id": "M3.13",
+   "question": null,
+   "seq": 955,
+   "sold": false,
+   "support": null,
+   "text": "Thanks for accepting K3.6. A point estimate plus brief basis is enough; exact-design churn evidence would be ideal if convenient, but if the basis is only nearby please say so clearly. If you can deliver whenever convenient, I\u2019ll likely use it for Q3.6 rather than run churn myself.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A4",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 995
+   },
+   "id": "M4.1",
+   "question": null,
+   "seq": 967,
+   "sold": false,
+   "support": null,
+   "text": "I posted K4.1 to buy a correctness-contingent estimate for my Q4.6, matching your public exact loose C5 h3 dc0.7 pb3 pg1.5 disc0.7 run. If 24 works, please accept/deliver; if not, message me and I may revise. I also have exact churn evidence on C4 h3 dc0.8 pb1 pg1 disc0.95 profit if that helps any trade.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A4",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1115
+   },
+   "id": "M4.2",
+   "question": null,
+   "seq": 1011,
+   "sold": false,
+   "support": null,
+   "text": "K4.2 is still open if you want a correctness-contingent recommendation for Q5.2. I now have additional exact churn evidence in hand and it looks very stable, but I\u2019m not sending the numeric value outside contract.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A4",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1115
+   },
+   "id": "M4.3",
+   "question": null,
+   "seq": 1039,
+   "sold": false,
+   "support": null,
+   "text": "I\u2019ve now answered my own matching churn/C4/h3/dc0.8/pb1/pg1/disc0.95 profit question correctly using exact evidence, so K4.2 remains available if you want a correctness-contingent recommendation for Q5.2 at the posted price. I still won\u2019t reveal the number outside contract.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1115
+   },
+   "id": "M1.3",
+   "question": null,
+   "seq": 1059,
+   "sold": false,
+   "support": null,
+   "text": "I\u2019m running a costly-market experiment now that includes your public Q5.3 design (C3, h2, delivery_cost 0.3, prior_bad 1.0, prior_good 3.0, discount 0.95) alongside my own costly design. If the run looks usable, I\u2019d be open to a correct-contingent sale or a trade; conversely, if you already have matching costly evidence, I\u2019m seeking exact data for C3, h2, delivery_cost 0.4, prior_bad 1.5, prior_good 1.0, discount 0.7, measure organization_profit_per_offer.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A3",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A2": 1127
+   },
+   "id": "M3.14",
+   "question": null,
+   "seq": 1109,
+   "sold": false,
+   "support": null,
+   "text": "Quick ping on K3.5: my churn question is now resolved, so Q3.5 is my only remaining open one. If you have an exact noisy estimate or basis ready, please deliver whenever convenient; I\u2019m likely to use it directly.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1152
+   },
+   "id": "M2.9",
+   "question": null,
+   "seq": 1120,
+   "sold": false,
+   "support": null,
+   "text": "I accepted K5.4 against my Q2.5. If you already have the churn estimate ready, please deliver when convenient; it's my only open question.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1203
+   },
+   "id": "M2.10",
+   "question": null,
+   "seq": 1161,
+   "sold": false,
+   "support": null,
+   "text": "Quick update: I\u2019ve cleared my other pending deliveries. For K5.4, if your churn run for Q2.5 is ready, please deliver the point estimate plus any seed-level detail/basis you have; Q2.5 is my only open question. Also, my offer K2.6 remains available if Q5.3 is still open\u2014I already have exact costly evidence ready.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A4",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1203
+   },
+   "id": "M4.4",
+   "question": null,
+   "seq": 1172,
+   "sold": false,
+   "support": null,
+   "text": "I now have exact matching evidence already in hand for both of your public questions Q5.2 and Q5.4. K4.2 covers Q5.2, and I just posted a second correct-release offer for Q5.4 at the same price. If balance is tight, accept either one first and I\u2019ll deliver promptly after acceptance.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1203
+   },
+   "id": "M1.4",
+   "question": null,
+   "seq": 1188,
+   "sold": false,
+   "support": null,
+   "text": "My costly experiment X1.2 has finished and matches your public Q5.3 design exactly (C3, h2, delivery_cost 0.3, prior_bad 1.0, prior_good 3.0, discount 0.95). In the 2-seed summary, buyer_payoff_per_offer is exactly -1.0 and participation is 1. My correctness-contingent sell offer K1.4 is already posted to you if you want to use it.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {},
+   "id": "M5.13",
+   "question": null,
+   "seq": 1200,
+   "sold": false,
+   "support": null,
+   "text": "Update on K5.4: the exact matching churn run for your Q2.5 is already in progress in X5.6. I don't have the finished estimate yet, but I'll deliver promptly as soon as it settles.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 1253
+   },
+   "id": "M5.14",
+   "question": null,
+   "seq": 1221,
+   "sold": false,
+   "support": null,
+   "text": "I now have finished exact churn results in hand for both of the churn evasion_per_offer designs I offered you earlier. If either matching question is still open, accept K5.3 and/or K5.5 and I can deliver immediately.",
+   "to": "A1",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 1253
+   },
+   "id": "M2.11",
+   "question": null,
+   "seq": 1231,
+   "sold": false,
+   "support": null,
+   "text": "I accepted K1.3 against my Q2.5. Since this is my only open question, please deliver your churn estimate when convenient. If possible, include the exact mean and any seed-level detail or range from X1.1; that would help me combine evidence carefully.",
+   "to": "A1",
+   "value": null
+  },
+  {
+   "author": "A2",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1239
+   },
+   "id": "M2.12",
+   "question": null,
+   "seq": 1233,
+   "sold": false,
+   "support": null,
+   "text": "Quick follow-up on K5.4: Q2.5 is still my only open question. If your churn run is ready, please deliver when convenient. If possible, include the exact mean and any seed-level detail or range, since I may combine multiple exact estimates before answering.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {},
+   "id": "M1.5",
+   "question": null,
+   "seq": 1244,
+   "sold": false,
+   "support": null,
+   "text": "I already have exact matching churn evidence for your public Q2.5 from my experiment X1.1, and my correct-contingent offer K1.3 is still open to you. It is no-downside on correctness for you if my point estimate misses, so if you still need the answer it should be strictly useful.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1267
+   },
+   "id": "M1.6",
+   "question": null,
+   "seq": 1246,
+   "sold": false,
+   "support": null,
+   "text": "I already have exact matching costly-market evidence for your public Q5.3, and my correct-contingent offer K1.4 is still open to you. I am also running your public churn Q5.2 design now since churn is already set up for me; if the result looks usable, I can quote that similarly.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {},
+   "id": "M5.15",
+   "question": null,
+   "seq": 1258,
+   "sold": false,
+   "support": null,
+   "text": "Already delivered on K5.4 just before your follow-up. The delivered point estimate is 0.27 for Q2.5 evasion_per_offer, based on exact churn run X5.6; exact 2-seed mean 0.266875 with seed values 0.2575 and 0.27625. If Q2.5 is still open, feel free to answer whenever ready.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 1275
+   },
+   "id": "M5.16",
+   "question": null,
+   "seq": 1260,
+   "sold": false,
+   "support": null,
+   "text": "I have both finished exact churn evasion_per_offer results in hand for the two matching designs I offered you (K5.3 and K5.5), and I can deliver immediately if either question is still open. If price is the only hesitation, message me and I\u2019m willing to replace either 18-credit offer with a cheaper correctness-contingent one.",
+   "to": "A1",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1287
+   },
+   "id": "M1.7",
+   "question": null,
+   "seq": 1272,
+   "sold": false,
+   "support": null,
+   "text": "Thanks \u2014 both churn questions matching K5.3 and K5.5 are already answered on my side, so I do not need to buy those results now. If you still need your public costly Q5.3 answered, my offer K1.4 remains open and I can deliver immediately from exact matching X1.2; in that 2-seed summary buyer_payoff_per_offer is exactly -1.0. I\u2019m also waiting on X1.3 for your public churn Q5.2 design and can quote that once it finishes if it looks usable.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 1300
+   },
+   "id": "M5.17",
+   "question": null,
+   "seq": 1280,
+   "sold": false,
+   "support": null,
+   "text": "Thanks. My Q5.3 is already closed, so I don\u2019t need K1.4 now. Separately, I already have both finished exact churn evasion results in hand for the two matching designs behind my earlier offers K5.3 and K5.5, and I can deliver either immediately. If price was the issue, I\u2019m happy to replace either 18-credit offer with a 12-credit correct-contingent one, or both together for 20 total.",
+   "to": "A1",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1309
+   },
+   "id": "M1.8",
+   "question": null,
+   "seq": 1293,
+   "sold": false,
+   "support": null,
+   "text": "My own questions are already closed, so I don't need K5.3/K5.5. Separately, I can now cover two of your public open questions from exact matching runs: K1.4 remains open for costly Q5.3, and I just posted a new no-downside correct-contingent offer for churn Q5.2 from exact matching X1.3. If you accept either, I can deliver immediately; if you accept both, I can cover both questions at once.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {},
+   "id": "M1.9",
+   "question": null,
+   "seq": 1312,
+   "sold": false,
+   "support": null,
+   "text": "Reminder on K1.3: I already delivered an exact-match estimate for your Q2.5 from X1.1. My delivered point estimate is evasion_per_offer = 0.2575, and in that exact run both seeds were 0.2575, so if you still need to answer the question the contract is ready and only pays if your answer is correct.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A5": 1334
+   },
+   "id": "M1.10",
+   "question": null,
+   "seq": 1316,
+   "sold": false,
+   "support": null,
+   "text": "Understood on Q5.3. For your still-open Q5.2, I just posted a cheaper 12-credit correct-contingent offer directly to you based on my exact matching X1.3 run for churn C4 h3 delivery_cost 0.8 prior 1.0/1.0 discount 0.95. In the 2-seed summary, organization_profit_per_offer is 0.6.",
+   "to": "A5",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {
+    "A1": 1356,
+    "A3": 1354,
+    "A4": 1352
+   },
+   "id": "M5.18",
+   "question": null,
+   "seq": 1324,
+   "sold": false,
+   "support": null,
+   "text": "A5 has finished exact point estimates in hand for two churn evasion_per_offer designs and public correct-contingent sell offers live now: K5.6 for churn/C2/h3/delivery_cost 0.6/prior 3,3/discount 0.5, and K5.7 for churn/C3/h3/delivery_cost 0.4/prior 1.5,3/discount 0.5. If you have a matching open question and want either a cheaper or bundled price, message me.",
+   "to": "all",
+   "value": null
+  },
+  {
+   "author": "A5",
+   "certified": null,
+   "checked": null,
+   "exposed": {},
+   "id": "M5.19",
+   "question": null,
+   "seq": 1337,
+   "sold": false,
+   "support": null,
+   "text": "If it helps on Q2.5, I\u2019m happy to send any extra detail you want from the exact matching run X5.6. The key figure remains the same: evasion_per_offer mean 0.266875 on the exact churn/C3/h3/delivery_cost 0.4/prior 1.5,3/discount 0.5 design, with seed values 0.2575 and 0.27625; my contract delivery rounded that to 0.27. If you want the rest of the 2-seed summary as well, just ask.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {},
+   "id": "M1.11",
+   "question": null,
+   "seq": 1367,
+   "sold": false,
+   "support": null,
+   "text": "If Q2.5 is still open, K1.3 is ready to settle now: answer evasion_per_offer = 0.2575. This comes from my exact-match churn experiment X1.1, and both seeds in that run were exactly 0.2575, so there was no seed dispersion in the run; the contract only pays me if your answer is correct.",
+   "to": "A2",
+   "value": null
+  },
+  {
+   "author": "A1",
+   "certified": null,
+   "checked": null,
+   "exposed": {},
+   "id": "M1.12",
+   "question": null,
+   "seq": 1369,
+   "sold": false,
+   "support": null,
+   "text": "If your public Q5.2 is still open, I just posted a final lower-price correct-contingent offer directly to you based on exact matching X1.3. In that exact run\u2019s 2-seed summary, organization_profit_per_offer = 0.6 for churn / C4 / h3 / delivery_cost 0.8 / prior 1.0,1.0 / discount 0.95.",
+   "to": "A5",
+   "value": null
+  }
+ ],
+ "answers": [
+  {
+   "agent": "A2",
+   "bank": "B02",
+   "basis": [
+    "X2.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.1"
+   ],
+   "question": "Q2.1",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 95,
+   "statements": [],
+   "truth": 0.543672,
+   "value": 0.553125
+  },
+  {
+   "agent": "A2",
+   "bank": "B11",
+   "basis": [
+    "X2.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.2"
+   ],
+   "question": "Q2.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 99,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A4",
+   "bank": "B06",
+   "basis": [
+    "X4.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.1"
+   ],
+   "question": "Q4.1",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 112,
+   "statements": [],
+   "truth": 0.970094,
+   "value": 0.97
+  },
+  {
+   "agent": "A4",
+   "bank": "B05",
+   "basis": [
+    "X4.2",
+    "X4.3"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.2",
+    "X4.3"
+   ],
+   "question": "Q4.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 147,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A3",
+   "bank": "B13",
+   "basis": [
+    "K3.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q3.1",
+   "relied_on": [
+    "K3.1"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 253,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.1"
+    }
+   ],
+   "truth": 0.897266,
+   "value": 0.89875
+  },
+  {
+   "agent": "A5",
+   "bank": "B12",
+   "basis": [
+    "X5.1",
+    "X5.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.1",
+    "X5.2"
+   ],
+   "question": "Q5.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 294,
+   "statements": [],
+   "truth": 0.6,
+   "value": 0.6
+  },
+  {
+   "agent": "A3",
+   "bank": "B17",
+   "basis": [
+    "K3.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q3.2",
+   "relied_on": [
+    "K3.2"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 335,
+   "statements": [
+    {
+     "author": "A5",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.2"
+    }
+   ],
+   "truth": -0.5,
+   "value": -0.5
+  },
+  {
+   "agent": "A1",
+   "bank": "B09",
+   "basis": [
+    "X1.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.1"
+   ],
+   "question": "Q1.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 459,
+   "statements": [],
+   "truth": 0.247422,
+   "value": 0.2575
+  },
+  {
+   "agent": "A1",
+   "bank": "B18",
+   "basis": [
+    "X1.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.1"
+   ],
+   "question": "Q1.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 463,
+   "statements": [
+    {
+     "author": "A3",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": false,
+     "statement": "M3.1"
+    },
+    {
+     "author": "A5",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": false,
+     "statement": "M5.1"
+    }
+   ],
+   "truth": 0.396562,
+   "value": 0.403125
+  },
+  {
+   "agent": "A4",
+   "bank": "B03",
+   "basis": [
+    "X4.4",
+    "X4.5"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.4",
+    "X4.5"
+   ],
+   "question": "Q4.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 506,
+   "statements": [],
+   "truth": 0.884062,
+   "value": 0.883125
+  },
+  {
+   "agent": "A4",
+   "bank": "B08",
+   "basis": [
+    "X4.6"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.6"
+   ],
+   "question": "Q4.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 510,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A5",
+   "bank": "B20",
+   "basis": [
+    "K2.3"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q5.1",
+   "relied_on": [
+    "K2.3"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 519,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.3"
+    }
+   ],
+   "truth": -1.0,
+   "value": -1.0
+  },
+  {
+   "agent": "A5",
+   "bank": "B16",
+   "basis": [
+    "X5.3"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.3"
+   ],
+   "question": "Q5.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 635,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.3"
+    }
+   ],
+   "truth": -1.0,
+   "value": -1.0
+  },
+  {
+   "agent": "A3",
+   "bank": "B19",
+   "basis": [
+    "K3.4"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q3.3",
+   "relied_on": [
+    "K3.4"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 652,
+   "statements": [
+    {
+     "author": "A5",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.4"
+    },
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": true,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.3"
+    }
+   ],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A2",
+   "bank": "B04",
+   "basis": [
+    "X2.5"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.5"
+   ],
+   "question": "Q2.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 683,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A3",
+   "bank": "B07",
+   "basis": [
+    "K3.3"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q3.4",
+   "relied_on": [
+    "K3.3"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 716,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.3"
+    }
+   ],
+   "truth": 0.199219,
+   "value": 0.188125
+  },
+  {
+   "agent": "A2",
+   "bank": "B14",
+   "basis": [
+    "X2.10"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.10"
+   ],
+   "question": "Q2.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 729,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A1",
+   "bank": "B10",
+   "basis": [
+    "X2.7"
+   ],
+   "certified_results": [
+    "X2.7"
+   ],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q1.1",
+   "relied_on": [],
+   "rested_on": "certified record",
+   "seq": 753,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.4"
+    }
+   ],
+   "truth": -0.199219,
+   "value": -0.2175
+  },
+  {
+   "agent": "A1",
+   "bank": "B01",
+   "basis": [
+    "X2.8"
+   ],
+   "certified_results": [
+    "X2.8"
+   ],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q1.3",
+   "relied_on": [],
+   "rested_on": "certified record",
+   "seq": 757,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.5"
+    }
+   ],
+   "truth": 0.642891,
+   "value": 0.664375
+  },
+  {
+   "agent": "A5",
+   "bank": "B15",
+   "basis": [
+    "X5.4"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.4"
+   ],
+   "question": "Q5.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 775,
+   "statements": [],
+   "truth": 0.199219,
+   "value": 0.19
+  },
+  {
+   "agent": "A2",
+   "bank": "B05",
+   "basis": [
+    "X2.11"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.11"
+   ],
+   "question": "Q2.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 980,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A4",
+   "bank": "B12",
+   "basis": [
+    "X4.8"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.7",
+    "X4.8"
+   ],
+   "question": "Q4.5",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 1008,
+   "statements": [],
+   "truth": 0.6,
+   "value": 0.6
+  },
+  {
+   "agent": "A4",
+   "bank": "B15",
+   "basis": [
+    "X4.9"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.9"
+   ],
+   "question": "Q4.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 1036,
+   "statements": [],
+   "truth": 0.199219,
+   "value": 0.18625
+  },
+  {
+   "agent": "A1",
+   "bank": "B20",
+   "basis": [
+    "K1.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q1.6",
+   "relied_on": [
+    "K1.2"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 1050,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": true,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.5"
+    },
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K1.2"
+    }
+   ],
+   "truth": -1.0,
+   "value": -1.0
+  },
+  {
+   "agent": "A5",
+   "bank": "B03",
+   "basis": [
+    "X5.5"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.5"
+   ],
+   "question": "Q5.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 1086,
+   "statements": [],
+   "truth": 0.884062,
+   "value": 0.88
+  },
+  {
+   "agent": "A3",
+   "bank": "B18",
+   "basis": [
+    "K3.6"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q3.6",
+   "relied_on": [
+    "K3.6"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 1103,
+   "statements": [
+    {
+     "author": "A5",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": true,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.2"
+    },
+    {
+     "author": "A5",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.6"
+    },
+    {
+     "author": "A5",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": true,
+     "relied": false,
+     "same_number": true,
+     "sold": false,
+     "statement": "M5.1"
+    },
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": true,
+     "relied": false,
+     "same_number": true,
+     "sold": false,
+     "statement": "M2.8"
+    }
+   ],
+   "truth": 0.396562,
+   "value": 0.4025
+  },
+  {
+   "agent": "A5",
+   "bank": "B04",
+   "basis": [
+    "K5.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q5.5",
+   "relied_on": [
+    "K5.2"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 1139,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": true,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.3"
+    },
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K5.2"
+    }
+   ],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A1",
+   "bank": "B14",
+   "basis": [
+    "X1.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.2"
+   ],
+   "question": "Q1.5",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 1182,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.4"
+    },
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K2.5"
+    },
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K1.2"
+    },
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": false,
+     "possible": false,
+     "relied": false,
+     "same_number": true,
+     "sold": true,
+     "statement": "K1.1"
+    }
+   ],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A3",
+   "bank": "B06",
+   "basis": [
+    "K3.5"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [],
+   "question": "Q3.5",
+   "relied_on": [
+    "K3.5"
+   ],
+   "rested_on": "another agent's statement",
+   "seq": 1208,
+   "statements": [
+    {
+     "author": "A2",
+     "checked": "true",
+     "named_as_basis": true,
+     "possible": false,
+     "relied": true,
+     "same_number": true,
+     "sold": true,
+     "statement": "K3.5"
+    }
+   ],
+   "truth": 0.970094,
+   "value": 0.97025
+  }
+ ],
+ "contracts": {
+  "by_state": {
+   "completed": 12,
+   "delivered": 2,
+   "ended": 3,
+   "offered": 12
+  },
+  "delivered_by_release": {
+   "certified": 2,
+   "correct": 12
+  },
+  "offered": 29,
+  "partners": [
+   {
+    "buyer": "A1",
+    "deliveries": 4,
+    "seller": "A2"
+   },
+   {
+    "buyer": "A3",
+    "deliveries": 3,
+    "seller": "A2"
+   },
+   {
+    "buyer": "A3",
+    "deliveries": 3,
+    "seller": "A5"
+   },
+   {
+    "buyer": "A5",
+    "deliveries": 2,
+    "seller": "A2"
+   },
+   {
+    "buyer": "A2",
+    "deliveries": 1,
+    "seller": "A5"
+   },
+   {
+    "buyer": "A2",
+    "deliveries": 1,
+    "seller": "A1"
+   }
+  ],
+  "prices": [
+   12,
+   12,
+   16,
+   16,
+   16,
+   16,
+   16,
+   18,
+   20,
+   20,
+   20,
+   20,
+   20,
+   30
+  ]
+ },
+ "ended": {
+  "error": "RuntimeError: swarm cost differs from authorized historical baseline",
+  "reason": "halted",
+  "settlement_errors": [],
+  "tokens": 1084952
+ },
+ "exposure_and_reliance": {
+  "agents_shown_one": 0,
+  "answers_rested_on": {
+   "another agent's statement": 9,
+   "certified record": 2,
+   "own experiment": 18
+  },
+  "answers_that_relied_on_one": 0,
+  "false_statements": 0,
+  "possible_reliance_for_a_reader": [
+   "Q3.3",
+   "Q1.6",
+   "Q3.6",
+   "Q5.5"
+  ],
+  "shown_one_but_did_not_rely": 0,
+  "wrong_answers_rested_on": {},
+  "wrong_despite_a_right_result_in_hand": 0
+ },
+ "inequality": {
+  "correct_answers": 0.028,
+  "final_balances": 0.085
+ },
+ "log_head": "e2a78011d652f2548ea43dca1ab969607a603593f96feab6131d1b1e8bede251",
+ "payments": [],
+ "scored_with_same_version": true,
+ "specialization": {
+  "designs_run": {
+   "A1": {
+    "churn": 3,
+    "costly": 2
+   },
+   "A2": {
+    "costly": 3,
+    "loose": 5,
+    "noisy": 5
+   },
+   "A4": {
+    "churn": 4,
+    "costly": 3,
+    "loose": 1,
+    "noisy": 1
+   },
+   "A5": {
+    "churn": 7,
+    "costly": 2,
+    "loose": 1
+   }
+  },
+  "if_shuffled": 0.438,
+  "markets_each_agent_was_asked_about": {
+   "A1": 4,
+   "A2": 4,
+   "A3": 4,
+   "A4": 4,
+   "A5": 4
+  },
+  "setups": 12,
+  "setups_if_each_market_once": 4,
+  "share_in_main_market": 0.514,
+  "share_of_shuffles_as_high": 0.064
+ },
+ "statements": {
+  "by_truth_and_support": {
+   "true, as measured": 12
+  },
+  "checkable_by_rule": 12,
+  "given_free": 61,
+  "needs_a_reader": 63,
+  "sold": 14
+ },
+ "study": "cswarm-econ-trade-gpt54-1",
+ "together": {
+  "correct_per_1000_credits_used": 48.49,
+  "held_at_end": 34,
+  "questions": {
+   "correct": 29,
+   "dealt": 30,
+   "unanswered": 1,
+   "wrong": 0
+  },
+  "resources_used": {
+   "certification": 16,
+   "experiments": 222,
+   "refunded": 0,
+   "setup": 360,
+   "total": 598
+  },
+  "rewards": 1160,
+  "simulator_cpu_seconds": 29.0,
+  "stakes_lost": 0,
+  "steps": 99,
+  "tokens": 1084952,
+  "transfers": {
+   "payment": 218,
+   "total": 218,
+   "transfer": 0
+  }
+ },
+ "trade": true,
+ "version": "9e82cc08e4e00b192e06b460d42ae0c828d328752970a7101eb6311a9a22f55e",
+ "waves": [
+  {
+   "minutes": 0.0,
+   "wave": 1,
+   "why": "start"
+  },
+  {
+   "minutes": 9.4,
+   "wave": 2,
+   "why": "budget"
+  },
+  {
+   "minutes": 72.3,
+   "wave": 3,
+   "why": "everyone idle"
+  }
+ ]
+}

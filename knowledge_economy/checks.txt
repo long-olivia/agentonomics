@@ -1,0 +1,5 @@
+79 passed in 14.41s
+two days on the real simulator: 17 seconds; {'claims': 9, 'results_made_public': 9, 'paid': 360, 'claims_that_lost': 0, 'claims_without_any_record': 0} income {'Ibis': 40, 'Lark': 40, 'Rook': 40, 'Teal': 120, 'Wren': 120}
+little tokens a step 8169 a day 122530 largest view 14063
+some tokens a step 10704 a day 160553 largest view 23031
+full tokens a step 13182 a day 197728 largest view 32092

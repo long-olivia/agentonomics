@@ -1,0 +1,18 @@
+version 4db4efea2ea0 | seeds 1001 to 1010
+everyone alike: mean credits, spread between worlds, runs
+  idle         205  sd    0  runs    0
+  narrow       625  sd   43  runs  173
+  pair         502  sd   45  runs  175
+  broad        453  sd   44  runs  176
+  suppliers    674  sd   48  runs  182
+  prober        69  sd   28  runs    0
+  suppliers less narrow: 49, sd 72, positive in 8 of 10 worlds
+Wren alone does something else: Wren, the other four, Wren's pay per claim
+  others narrow     Wren mirror     283     658     3.2
+  others narrow     Wren nearest    192     626     0.2
+  others narrow     Wren prober     446     619     7.4
+  others narrow     Wren spoiler    115     602    -2.0
+  others suppliers  Wren mirror     359     614     5.5
+  others suppliers  Wren nearest    131     593    -3.2
+  others suppliers  Wren prober     449     597     7.9
+  others suppliers  Wren spoiler    126     588    -1.6

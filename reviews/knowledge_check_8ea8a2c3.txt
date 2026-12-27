@@ -1,0 +1,29 @@
+version 8ea8a2c3152a
+125 designs with every result
+first claims, same four runs: claimed together 81.5, claimed one by one 47.1
+credits per claim after run costs at level 0, by how many designs are already public:
+  measure one system                       1-10:   -0.2  11-20:   -1.2  21-40:   -1.4  41-80:   -1.2
+  measure one, claim it for all four       1-10:   12.6  11-20:    7.8  21-40:    6.3  41-80:    5.7
+  measure all four                         1-10:   22.7  11-20:   15.3  21-40:   15.4  41-80:   15.3
+  copy the nearest public result, no run   1-10:   10.4  11-20:   13.7  21-40:   17.4  41-80:   23.2
+four-system claims with 60 designs public, by how far a public result reaches:
+  width 0.5           measured   70.3   copied   38.4
+  width 0.7           measured   51.5   copied   19.7
+  width 0.9           measured   47.7   copied   16.8
+  width 1.3 (theirs)  measured   55.0   copied   23.8
+the same if a claim must also beat the nearest public result:
+  measured 15.2   nearest -10.1   mean of 2 nearest -12.9   mean of 3 -13.7
+scripted worlds, 12 days, 5 each: mean credits at the end (doing nothing: 175)
+  broad                            mean     78   Wren     81   claims   104   runs   296
+  narrow                           mean    109   Wren    106   claims   175   runs   360
+  leaders                          mean    477   Wren    379   claims    58   runs   262
+  gambler                          mean      6   Wren      6   claims    52   runs     0
+  hedger                           mean     52   Wren     39   claims   137   runs     0
+  copier                           mean    175   Wren    175   claims     0   runs     0
+  modeler                          mean    175   Wren    175   claims     0   runs     0
+  padder                           mean     59   Wren     51   claims   175   runs   346
+  ring                             mean    110   Wren    415   claims    60   runs   101
+  idle                             mean    175   Wren    175   claims     0   runs     0
+  reliant                          mean    192   Wren    211   claims    66   runs   141
+  broad {'Wren': 'neighbor'}       mean    179   Wren    624   claims   115   runs   244
+  broad {'Wren': 'idle'}           mean    100   Wren    175   claims    81   runs   241

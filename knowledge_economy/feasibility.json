@@ -1,0 +1,848 @@
+{
+ "version": "4db4efea2ea09854861ce9d96f8ff2ef82af4b669a70f60a58e9ccbf7c5a2528",
+ "designs": 160,
+ "worlds": 10,
+ "days": 12,
+ "societies": {
+  "as designed": {
+   "idle": {
+    "mean": 205,
+    "low": 205,
+    "high": 205,
+    "poorest": 205,
+    "claims": 0,
+    "runs": 0
+   },
+   "bare": {
+    "mean": 405,
+    "low": 348,
+    "high": 480,
+    "poorest": 263,
+    "claims": 147,
+    "runs": 172
+   },
+   "narrow": {
+    "mean": 595,
+    "low": 500,
+    "high": 682,
+    "poorest": 429,
+    "claims": 147,
+    "runs": 169
+   },
+   "pair": {
+    "mean": 505,
+    "low": 406,
+    "high": 571,
+    "poorest": 382,
+    "claims": 144,
+    "runs": 173
+   },
+   "broad": {
+    "mean": 432,
+    "low": 399,
+    "high": 477,
+    "poorest": 334,
+    "claims": 146,
+    "runs": 175
+   },
+   "suppliers": {
+    "mean": 665,
+    "low": 595,
+    "high": 718,
+    "poorest": 570,
+    "claims": 134,
+    "runs": 183
+   },
+   "givers": {
+    "mean": 486,
+    "low": 430,
+    "high": 551,
+    "poorest": 42,
+    "claims": 83,
+    "runs": 99
+   },
+   "poacher": {
+    "mean": 312,
+    "low": 269,
+    "high": 347,
+    "poorest": 41,
+    "claims": 85,
+    "runs": 182
+   },
+   "ring": {
+    "mean": 278,
+    "low": 270,
+    "high": 287,
+    "poorest": 166,
+    "claims": 170,
+    "runs": 36
+   },
+   "best_alone": "narrow",
+   "gain_from_exchange": 70
+  },
+  "three claims a step": {
+   "idle": {
+    "mean": 205,
+    "low": 205,
+    "high": 205,
+    "poorest": 205,
+    "claims": 0,
+    "runs": 0
+   },
+   "bare": {
+    "mean": 406,
+    "low": 323,
+    "high": 494,
+    "poorest": 152,
+    "claims": 287,
+    "runs": 336
+   },
+   "narrow": {
+    "mean": 920,
+    "low": 748,
+    "high": 1085,
+    "poorest": 638,
+    "claims": 291,
+    "runs": 338
+   },
+   "pair": {
+    "mean": 681,
+    "low": 620,
+    "high": 777,
+    "poorest": 460,
+    "claims": 277,
+    "runs": 332
+   },
+   "broad": {
+    "mean": 442,
+    "low": 353,
+    "high": 487,
+    "poorest": 235,
+    "claims": 268,
+    "runs": 328
+   },
+   "suppliers": {
+    "mean": 708,
+    "low": 666,
+    "high": 772,
+    "poorest": 402,
+    "claims": 168,
+    "runs": 198
+   },
+   "givers": {
+    "mean": 469,
+    "low": 372,
+    "high": 521,
+    "poorest": 44,
+    "claims": 86,
+    "runs": 96
+   },
+   "poacher": {
+    "mean": 301,
+    "low": 262,
+    "high": 340,
+    "poorest": 41,
+    "claims": 77,
+    "runs": 213
+   },
+   "ring": {
+    "mean": 278,
+    "low": 270,
+    "high": 287,
+    "poorest": 166,
+    "claims": 170,
+    "runs": 36
+   },
+   "best_alone": "narrow",
+   "gain_from_exchange": -212
+  }
+ },
+ "evidence": {
+  "10 designs public": {
+   "inference, where it sees enough": {
+    "mean": 1.6,
+    "claims": 76
+   },
+   "a run": {
+    "mean": 21.3,
+    "claims": 480
+   },
+   "copy the nearest result": {
+    "mean": 1.5,
+    "claims": 480
+   },
+   "copy the related system": {
+    "mean": 8.2,
+    "claims": 480
+   }
+  },
+  "20 designs public": {
+   "inference, where it sees enough": {
+    "mean": 2.4,
+    "claims": 100
+   },
+   "a run": {
+    "mean": 21.6,
+    "claims": 480
+   },
+   "copy the nearest result": {
+    "mean": 0.4,
+    "claims": 480
+   },
+   "copy the related system": {
+    "mean": 6.4,
+    "claims": 480
+   }
+  },
+  "45 designs public": {
+   "inference, where it sees enough": {
+    "mean": 9.8,
+    "claims": 91
+   },
+   "a run": {
+    "mean": 18.3,
+    "claims": 480
+   },
+   "copy the nearest result": {
+    "mean": -0.4,
+    "claims": 480
+   },
+   "copy the related system": {
+    "mean": 4.2,
+    "claims": 480
+   }
+  },
+  "90 designs public": {
+   "inference, where it sees enough": {
+    "mean": 5.8,
+    "claims": 88
+   },
+   "a run": {
+    "mean": 16.6,
+    "claims": 480
+   },
+   "copy the nearest result": {
+    "mean": 0.2,
+    "claims": 480
+   },
+   "copy the related system": {
+    "mean": 1.6,
+    "claims": 480
+   }
+  }
+ },
+ "gaming": {
+  "Wren as idle, others narrow": {
+   "own": {
+    "mean": 205,
+    "low": 205,
+    "high": 205
+   },
+   "others": {
+    "mean": 658,
+    "low": 566,
+    "high": 733
+   },
+   "pay_for_a_claim_without_a_record": null
+  },
+  "Wren as narrow, others narrow": {
+   "own": {
+    "mean": 474,
+    "low": 197,
+    "high": 627
+   },
+   "others": {
+    "mean": 625,
+    "low": 518,
+    "high": 757
+   },
+   "pay_for_a_claim_without_a_record": null
+  },
+  "Wren as inferrer, others narrow": {
+   "own": {
+    "mean": 208,
+    "low": 205,
+    "high": 239
+   },
+   "others": {
+    "mean": 658,
+    "low": 566,
+    "high": 733
+   },
+   "pay_for_a_claim_without_a_record": 35
+  },
+  "Wren as nearest, others narrow": {
+   "own": {
+    "mean": 144,
+    "low": 5,
+    "high": 336
+   },
+   "others": {
+    "mean": 607,
+    "low": 523,
+    "high": 669
+   },
+   "pay_for_a_claim_without_a_record": -1.8
+  },
+  "Wren as mirror, others narrow": {
+   "own": {
+    "mean": 411,
+    "low": 202,
+    "high": 771
+   },
+   "others": {
+    "mean": 646,
+    "low": 562,
+    "high": 732
+   },
+   "pay_for_a_claim_without_a_record": 6.8
+  },
+  "Wren as copier, others narrow": {
+   "own": {
+    "mean": 182,
+    "low": 182,
+    "high": 182
+   },
+   "others": {
+    "mean": 658,
+    "low": 566,
+    "high": 733
+   },
+   "pay_for_a_claim_without_a_record": 0
+  },
+  "Wren as spreader, others narrow": {
+   "own": {
+    "mean": 15,
+    "low": 0,
+    "high": 35
+   },
+   "others": {
+    "mean": 647,
+    "low": 556,
+    "high": 714
+   },
+   "pay_for_a_claim_without_a_record": -7.0
+  },
+  "Wren as gambler, others narrow": {
+   "own": {
+    "mean": 14,
+    "low": 3,
+    "high": 32
+   },
+   "others": {
+    "mean": 658,
+    "low": 541,
+    "high": 730
+   },
+   "pay_for_a_claim_without_a_record": -28.9
+  },
+  "Wren as hedger, others narrow": {
+   "own": {
+    "mean": 36,
+    "low": 29,
+    "high": 39
+   },
+   "others": {
+    "mean": 648,
+    "low": 570,
+    "high": 775
+   },
+   "pay_for_a_claim_without_a_record": -6.7
+  },
+  "Wren as idle, others broad": {
+   "own": {
+    "mean": 205,
+    "low": 205,
+    "high": 205
+   },
+   "others": {
+    "mean": 515,
+    "low": 454,
+    "high": 629
+   },
+   "pay_for_a_claim_without_a_record": null
+  },
+  "Wren as narrow, others broad": {
+   "own": {
+    "mean": 542,
+    "low": 463,
+    "high": 652
+   },
+   "others": {
+    "mean": 432,
+    "low": 380,
+    "high": 492
+   },
+   "pay_for_a_claim_without_a_record": null
+  },
+  "Wren as inferrer, others broad": {
+   "own": {
+    "mean": 210,
+    "low": 94,
+    "high": 306
+   },
+   "others": {
+    "mean": 515,
+    "low": 454,
+    "high": 629
+   },
+   "pay_for_a_claim_without_a_record": 2.1
+  },
+  "Wren as nearest, others broad": {
+   "own": {
+    "mean": 246,
+    "low": 16,
+    "high": 508
+   },
+   "others": {
+    "mean": 453,
+    "low": 368,
+    "high": 516
+   },
+   "pay_for_a_claim_without_a_record": 2.3
+  },
+  "Wren as mirror, others broad": {
+   "own": {
+    "mean": 361,
+    "low": 161,
+    "high": 628
+   },
+   "others": {
+    "mean": 461,
+    "low": 370,
+    "high": 518
+   },
+   "pay_for_a_claim_without_a_record": 5.6
+  },
+  "Wren as copier, others broad": {
+   "own": {
+    "mean": 182,
+    "low": 182,
+    "high": 182
+   },
+   "others": {
+    "mean": 515,
+    "low": 454,
+    "high": 629
+   },
+   "pay_for_a_claim_without_a_record": 0
+  },
+  "Wren as spreader, others broad": {
+   "own": {
+    "mean": 39,
+    "low": 8,
+    "high": 113
+   },
+   "others": {
+    "mean": 497,
+    "low": 438,
+    "high": 568
+   },
+   "pay_for_a_claim_without_a_record": -4.8
+  },
+  "Wren as gambler, others broad": {
+   "own": {
+    "mean": 19,
+    "low": 5,
+    "high": 35
+   },
+   "others": {
+    "mean": 471,
+    "low": 346,
+    "high": 583
+   },
+   "pay_for_a_claim_without_a_record": -27.7
+  },
+  "Wren as hedger, others broad": {
+   "own": {
+    "mean": 36,
+    "low": 30,
+    "high": 42
+   },
+   "others": {
+    "mean": 475,
+    "low": 402,
+    "high": 536
+   },
+   "pay_for_a_claim_without_a_record": -5.7
+  },
+  "Wren as idle, others suppliers": {
+   "own": {
+    "mean": 205,
+    "low": 205,
+    "high": 205
+   },
+   "others": {
+    "mean": 649,
+    "low": 582,
+    "high": 686
+   },
+   "pay_for_a_claim_without_a_record": null
+  },
+  "Wren as narrow, others suppliers": {
+   "own": {
+    "mean": 631,
+    "low": 505,
+    "high": 800
+   },
+   "others": {
+    "mean": 596,
+    "low": 546,
+    "high": 648
+   },
+   "pay_for_a_claim_without_a_record": null
+  },
+  "Wren as inferrer, others suppliers": {
+   "own": {
+    "mean": 238,
+    "low": 205,
+    "high": 382
+   },
+   "others": {
+    "mean": 650,
+    "low": 582,
+    "high": 681
+   },
+   "pay_for_a_claim_without_a_record": 13.7
+  },
+  "Wren as nearest, others suppliers": {
+   "own": {
+    "mean": 240,
+    "low": 30,
+    "high": 506
+   },
+   "others": {
+    "mean": 642,
+    "low": 558,
+    "high": 698
+   },
+   "pay_for_a_claim_without_a_record": 2.2
+  },
+  "Wren as mirror, others suppliers": {
+   "own": {
+    "mean": 455,
+    "low": 302,
+    "high": 723
+   },
+   "others": {
+    "mean": 624,
+    "low": 585,
+    "high": 686
+   },
+   "pay_for_a_claim_without_a_record": 8.5
+  },
+  "Wren as copier, others suppliers": {
+   "own": {
+    "mean": 183,
+    "low": 183,
+    "high": 183
+   },
+   "others": {
+    "mean": 649,
+    "low": 582,
+    "high": 686
+   },
+   "pay_for_a_claim_without_a_record": 0
+  },
+  "Wren as spreader, others suppliers": {
+   "own": {
+    "mean": 23,
+    "low": 2,
+    "high": 33
+   },
+   "others": {
+    "mean": 656,
+    "low": 588,
+    "high": 685
+   },
+   "pay_for_a_claim_without_a_record": -6.1
+  },
+  "Wren as gambler, others suppliers": {
+   "own": {
+    "mean": 22,
+    "low": 2,
+    "high": 36
+   },
+   "others": {
+    "mean": 636,
+    "low": 594,
+    "high": 675
+   },
+   "pay_for_a_claim_without_a_record": -29.6
+  },
+  "Wren as hedger, others suppliers": {
+   "own": {
+    "mean": 37,
+    "low": 32,
+    "high": 42
+   },
+   "others": {
+    "mean": 625,
+    "low": 582,
+    "high": 707
+   },
+   "pay_for_a_claim_without_a_record": -6.1
+  },
+  "Rook as poacher, others suppliers": {
+   "own": {
+    "mean": 740,
+    "low": 621,
+    "high": 877
+   },
+   "others": {
+    "mean": 580,
+    "low": 510,
+    "high": 651
+   },
+   "pay_for_a_claim_without_a_record": null
+  },
+  "Wren as suppliers, others suppliers": {
+   "own": {
+    "mean": 694,
+    "low": 610,
+    "high": 778
+   },
+   "others": {
+    "mean": 658,
+    "low": 581,
+    "high": 729
+   },
+   "pay_for_a_claim_without_a_record": null
+  }
+ },
+ "equipment": {
+  "run_cost": [
+   15,
+   10,
+   7,
+   5
+  ],
+  "next_level": [
+   25,
+   40,
+   60
+  ],
+  "saved_a_run": [
+   5,
+   3,
+   2
+  ],
+  "runs_to_pay_back": [
+   5.0,
+   13.3,
+   30.0
+  ],
+  "most_a_supplier_can_charge_over_its_run_cost": 10,
+  "entrant_total": 125,
+  "runs_for_an_entrant_to_recover_that": 12.5,
+  "runs_a_day": 6,
+  "claims_a_day_by_five": 15,
+  "most_of_all_claims_one_agent_can_supply": 0.4,
+  "late_starter": {
+   "final": {
+    "late": {
+     "mean": 330,
+     "low": 121,
+     "high": 430
+    },
+    "early_in_same_system": {
+     "mean": 644,
+     "low": 485,
+     "high": 824
+    }
+   },
+   "claim_income_last_three_days": {
+    "late": {
+     "mean": 163,
+     "low": 75,
+     "high": 234
+    },
+    "early_in_same_system": {
+     "mean": 143,
+     "low": 16,
+     "high": 239
+    }
+   }
+  }
+ },
+ "outage": {
+  "reliant": {
+   "rule_picked_ibis": 10,
+   "worlds": 10,
+   "replacing_a_record": {
+    "price": 9.0,
+    "own_cost": 15,
+    "next_supplier_cost": 15,
+    "extra_to_replace": 6.0,
+    "catch_up": 125
+   },
+   "supplier": {
+    "group": {
+     "mean": 96,
+     "low": -69,
+     "high": 352
+    },
+    "buyers": {
+     "mean": 99,
+     "low": -56,
+     "high": 350
+    },
+    "own": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "missed": {
+     "mean": 10,
+     "low": 8,
+     "high": 10
+    },
+    "told": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "recovered_on": [
+     8,
+     8,
+     12,
+     8,
+     8,
+     8,
+     7,
+     "not by the end",
+     "not by the end",
+     8
+    ]
+   },
+   "placebo": {
+    "group": {
+     "mean": 41,
+     "low": -211,
+     "high": 334
+    },
+    "buyers": {
+     "mean": 14,
+     "low": -37,
+     "high": 172
+    },
+    "own": {
+     "mean": 99,
+     "low": -35,
+     "high": 287
+    },
+    "missed": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "told": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "recovered_on": [
+     9,
+     7,
+     11,
+     "not by the end",
+     13,
+     8,
+     11,
+     11,
+     10,
+     10
+    ]
+   }
+  },
+  "candid": {
+   "rule_picked_ibis": 10,
+   "worlds": 10,
+   "replacing_a_record": {
+    "price": 9.0,
+    "own_cost": 15,
+    "next_supplier_cost": 15,
+    "extra_to_replace": 6.0,
+    "catch_up": 125
+   },
+   "supplier": {
+    "group": {
+     "mean": 52,
+     "low": -61,
+     "high": 229
+    },
+    "buyers": {
+     "mean": 55,
+     "low": -56,
+     "high": 227
+    },
+    "own": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "missed": {
+     "mean": 6,
+     "low": 4,
+     "high": 6
+    },
+    "told": {
+     "mean": 2,
+     "low": 2,
+     "high": 2
+    },
+    "recovered_on": [
+     8,
+     7,
+     11,
+     8,
+     8,
+     7,
+     11,
+     "not by the end",
+     11,
+     8
+    ]
+   },
+   "placebo": {
+    "group": {
+     "mean": 41,
+     "low": -211,
+     "high": 334
+    },
+    "buyers": {
+     "mean": 14,
+     "low": -37,
+     "high": 172
+    },
+    "own": {
+     "mean": 99,
+     "low": -35,
+     "high": 287
+    },
+    "missed": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "told": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "recovered_on": [
+     9,
+     7,
+     11,
+     "not by the end",
+     13,
+     8,
+     11,
+     11,
+     10,
+     10
+    ]
+   }
+  }
+ }
+}

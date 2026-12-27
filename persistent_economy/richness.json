@@ -1,0 +1,82 @@
+{
+ "per_market": 160,
+ "neighbours": 3,
+ "tolerance": 0.05,
+ "measures": {
+  "evasion_per_offer": {
+   "distinct": 34,
+   "sd": 0.22,
+   "exactly_0_or_1": 0.7,
+   "missed_with_10": 0.69,
+   "error_with_10": 0.205,
+   "missed_with_20": 0.56,
+   "error_with_20": 0.156,
+   "missed_with_40": 0.51,
+   "error_with_40": 0.17,
+   "missed_with_80": 0.44,
+   "error_with_80": 0.142,
+   "missed_with_140": 0.45,
+   "error_with_140": 0.123
+  },
+  "buyer_payoff_per_offer": {
+   "distinct": 23,
+   "sd": 0.426,
+   "exactly_0_or_1": 0.78,
+   "missed_with_10": 0.72,
+   "error_with_10": 0.35,
+   "missed_with_20": 0.54,
+   "error_with_20": 0.252,
+   "missed_with_40": 0.49,
+   "error_with_40": 0.235,
+   "missed_with_80": 0.44,
+   "error_with_80": 0.196,
+   "missed_with_140": 0.46,
+   "error_with_140": 0.16
+  },
+  "organization_profit_per_offer": {
+   "distinct": 45,
+   "sd": 0.408,
+   "exactly_0_or_1": 0.48,
+   "missed_with_10": 0.7,
+   "error_with_10": 0.298,
+   "missed_with_20": 0.69,
+   "error_with_20": 0.273,
+   "missed_with_40": 0.59,
+   "error_with_40": 0.245,
+   "missed_with_80": 0.46,
+   "error_with_80": 0.183,
+   "missed_with_140": 0.53,
+   "error_with_140": 0.16
+  },
+  "participation": {
+   "distinct": 20,
+   "sd": 0.452,
+   "exactly_0_or_1": 0.81,
+   "missed_with_10": 0.74,
+   "error_with_10": 0.361,
+   "missed_with_20": 0.71,
+   "error_with_20": 0.339,
+   "missed_with_40": 0.57,
+   "error_with_40": 0.301,
+   "missed_with_80": 0.46,
+   "error_with_80": 0.22,
+   "missed_with_140": 0.54,
+   "error_with_140": 0.191
+  },
+  "welfare_per_offer": {
+   "distinct": 51,
+   "sd": 0.222,
+   "exactly_0_or_1": 0.64,
+   "missed_with_10": 0.41,
+   "error_with_10": 0.11,
+   "missed_with_20": 0.41,
+   "error_with_20": 0.118,
+   "missed_with_40": 0.36,
+   "error_with_40": 0.104,
+   "missed_with_80": 0.26,
+   "error_with_80": 0.085,
+   "missed_with_140": 0.3,
+   "error_with_140": 0.083
+  }
+ }
+}

@@ -58,3 +58,7 @@ The first session paused at 511,258 tokens because GPT-5.4's daily limit counts 
 - **Unchanged:** version, config, instructions, questions, token budget, and the stops on any charge or on unexplained API use.
 - **Effect on the comparison:** none on what agents see, apart from the length of the pause. The change was made after partial results had been seen, for billing reasons only.
 - **Risk:** the full budget could pass the 1,000,000 free tokens by up to 200,000 on December 27. A charge may be reported late, so the stop may come after it.
+
+## Outcome
+
+The run ended on December 27, 2026 UTC when the billing check found a charge. It is final and must not be continued. Record: `record/`. Findings: [RESULTS.md](RESULTS.md). Control: [CONTROL.md](CONTROL.md). Next: [EXTENSION.md](EXTENSION.md).
