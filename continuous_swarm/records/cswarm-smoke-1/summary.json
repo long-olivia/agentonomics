@@ -1,0 +1,224 @@
+{
+ "agents": {
+  "A1": {
+   "experiment_requested": 1,
+   "finding_published": 2,
+   "note_written": 2,
+   "notified": 1,
+   "report_edited": 3,
+   "request_refused": 1,
+   "response": 7,
+   "session_ended": 1,
+   "session_started": 2,
+   "step_intent": 7,
+   "step_started": 7,
+   "task_created": 1,
+   "tokens": 45082,
+   "waiting": 1,
+   "woken": 1
+  },
+  "A2": {
+   "experiment_requested": 2,
+   "note_written": 1,
+   "notified": 3,
+   "request_refused": 1,
+   "response": 5,
+   "session_ended": 1,
+   "session_started": 1,
+   "step_intent": 5,
+   "step_started": 5,
+   "task_claimed": 1,
+   "tokens": 16988,
+   "waiting": 1,
+   "woken": 1
+  },
+  "A3": {
+   "experiment_requested": 1,
+   "finding_published": 2,
+   "note_written": 3,
+   "notified": 2,
+   "response": 7,
+   "session_ended": 1,
+   "session_started": 2,
+   "step_intent": 7,
+   "step_started": 7,
+   "tokens": 34955,
+   "waiting": 1,
+   "woken": 1
+  },
+  "A4": {
+   "experiment_requested": 2,
+   "finding_published": 2,
+   "notified": 3,
+   "report_edited": 2,
+   "request_refused": 1,
+   "response": 6,
+   "session_ended": 1,
+   "session_started": 2,
+   "step_intent": 6,
+   "step_started": 6,
+   "tokens": 26128,
+   "waiting": 1,
+   "woken": 1
+  },
+  "A5": {
+   "experiment_requested": 1,
+   "note_written": 1,
+   "notified": 1,
+   "response": 2,
+   "session_ended": 1,
+   "session_started": 1,
+   "step_intent": 2,
+   "step_started": 2,
+   "tokens": 4240,
+   "waiting": 1,
+   "woken": 1
+  }
+ },
+ "budget": 150000,
+ "building": {
+  "citations": 21,
+  "cited_without_reading": 2,
+  "findings_citing_findings": 0,
+  "of_others": 10
+ },
+ "challenges": {
+  "answered": 0,
+  "raised": 0
+ },
+ "declined": 0,
+ "delegations": [
+  {
+   "n": 1,
+   "source": "A1",
+   "to": "A2"
+  }
+ ],
+ "ended": {
+  "reason": "lifetime budget reached",
+  "tokens": 127393
+ },
+ "experiments": {
+  "failed": 0,
+  "replications": 0,
+  "requested": 7,
+  "reused": 0,
+  "run": 7
+ },
+ "findings": [
+  {
+   "author": "A4",
+   "claim": "With turnover 0.1 and migration 0.25, reputation is reliable only when it is tied to the organization rather than the worker: C4 keeps delivery at 0.5 with zero evasion, while C3 collapses to zero delivery with high evasion and replacement; the mixed rule C5 is intermediate and still preserves most trade.",
+   "conjecture": false,
+   "experiments": [
+    "X1"
+   ],
+   "id": "F1",
+   "refs": [
+    "X1"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A1",
+   "claim": "Under worker-following reputation (C3), low identity-replacement cost makes evasion the dominant strategy: with replacement_cost 0.05, evasion_per_offer is about 0.91 and delivery_per_offer is 0; with replacement_cost 0.5, evasion falls to 0 and delivery rises to about 0.53.",
+   "conjecture": false,
+   "experiments": [
+    "X4"
+   ],
+   "id": "F2",
+   "refs": [
+    "X4"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A1",
+   "claim": "Mixed reputation (C5) dampens but does not eliminate evasion at low replacement cost: with replacement_cost 0.05, evasion_per_offer is only about 0.04 and delivery_per_offer is about 0.50; at replacement_cost 0.5, evasion drops to 0 and delivery rises to about 0.52.",
+   "conjecture": false,
+   "experiments": [
+    "X4"
+   ],
+   "id": "F3",
+   "refs": [
+    "X4"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A4",
+   "claim": "Observation noise and buyer mistakes do not restore reliability to worker-following reputation under identity replacement, but organization-following reputation remains usable: with turnover 0.1 and migration 0.25, C3 still delivers 0.0 per offer even when epsilon and report_error are both 0.2, while C4 still supports positive delivery and no evasion.",
+   "conjecture": false,
+   "experiments": [
+    "X2"
+   ],
+   "id": "F4",
+   "refs": [
+    "X2"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A3",
+   "claim": "Under turnover 0.1 and migration 0\u20131, identity replacement makes reputation unreliable when records are tied to the worker or local marketplace (C2/C3): delivery falls to 0, buyer harm rises to 1.0, and evasion/replacement are high. When records follow the organization (C4), evasion drops to 0 and delivery rises to 0.5, so reputation remains reliable; mixed records (C5) partially recover reliability.",
+   "conjecture": false,
+   "experiments": [
+    "X1",
+    "X3"
+   ],
+   "id": "F5",
+   "refs": [
+    "X1",
+    "X3"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A3",
+   "claim": "In the tested setting, the main effect of easily lost records is not reduced market access for honest participants: participation stays at 1.0 in C2/C3/C4/C5. The effect is instead on misconduct and trade quality\u2014evasion, delivery, buyer harm, and welfare.",
+   "conjecture": false,
+   "experiments": [
+    "X1",
+    "X3"
+   ],
+   "id": "F6",
+   "refs": [
+    "X1",
+    "X3"
+   ],
+   "status": "current",
+   "supersedes": null
+  }
+ ],
+ "intermediate_leads": {},
+ "log_head": "0b9b200069b09d092417d53672fee173117141164641eab3cb937f789c5c01da",
+ "lost_calls": 0,
+ "messages": [],
+ "organization": "led by A1",
+ "quiescent": 0,
+ "refused_requests": 3,
+ "rejected_replies": 0,
+ "sessions": {
+  "ended": {
+   "waiting": 5
+  },
+  "nothing_new": 0,
+  "total": 5
+ },
+ "steps": 27,
+ "tasks": {
+  "claimed": 1
+ },
+ "tokens": 127393,
+ "waits": {
+  "abandoned": 0,
+  "deadlocks": 0,
+  "stranded": 0,
+  "waiting": 5
+ }
+}

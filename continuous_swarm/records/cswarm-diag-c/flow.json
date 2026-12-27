@@ -1,0 +1,1315 @@
+{
+ "adoptions": [
+  {
+   "agent": "A5",
+   "at": 150.8,
+   "authors": [
+    "A1"
+   ],
+   "evidence": "task_claimed",
+   "exposure": "full",
+   "sources": [
+    "T2"
+   ],
+   "used_in": "T2"
+  }
+ ],
+ "agents": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5"
+ ],
+ "channels": {
+  "broadcast": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 0,
+   "objects": 0,
+   "retransmitted": 0
+  },
+  "challenge": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 0,
+   "objects": 0,
+   "retransmitted": 0
+  },
+  "direct message": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 4,
+   "listed": 4,
+   "objects": 4,
+   "retransmitted": 0
+  },
+  "experiment": {
+   "adopted": 0,
+   "cited": 3,
+   "full": 18,
+   "listed": 42,
+   "objects": 13,
+   "retransmitted": 3
+  },
+  "finding": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 3,
+   "objects": 1,
+   "retransmitted": 0
+  },
+  "report": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 0,
+   "objects": 0,
+   "retransmitted": 0
+  },
+  "task": {
+   "adopted": 1,
+   "cited": 0,
+   "full": 2,
+   "listed": 8,
+   "objects": 2,
+   "retransmitted": 0
+  }
+ },
+ "citations": [
+  {
+   "agent": "A2",
+   "at": 39.7,
+   "author": "A3",
+   "channel": "experiment",
+   "cited_in": "M1",
+   "exposure": "full",
+   "object": "X1",
+   "where": "message_sent"
+  },
+  {
+   "agent": "A1",
+   "at": 47.3,
+   "author": "A3",
+   "channel": "experiment",
+   "cited_in": "T1",
+   "exposure": "listed",
+   "object": "X1",
+   "where": "task_created"
+  },
+  {
+   "agent": "A1",
+   "at": 47.3,
+   "author": "A3",
+   "channel": "experiment",
+   "cited_in": "T2",
+   "exposure": "listed",
+   "object": "X1",
+   "where": "task_created"
+  },
+  {
+   "agent": "A3",
+   "at": 122.1,
+   "author": "A1",
+   "channel": "experiment",
+   "cited_in": "M3",
+   "exposure": "full",
+   "object": "X3",
+   "where": "message_sent"
+  },
+  {
+   "agent": "A3",
+   "at": 156.0,
+   "author": "A1",
+   "channel": "experiment",
+   "cited_in": "F1",
+   "exposure": "full",
+   "object": "X3",
+   "where": "finding_published"
+  },
+  {
+   "agent": "A3",
+   "at": 156.0,
+   "author": "A1",
+   "channel": "experiment",
+   "cited_in": "M4",
+   "exposure": "full",
+   "object": "X3",
+   "where": "message_sent"
+  }
+ ],
+ "cited_after": {
+  "full": 4,
+  "listed": 2
+ },
+ "exposures": [
+  {
+   "agent": "A5",
+   "at": 19.0,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X1",
+   "step": "A5.1",
+   "wording": "X1 experiment, running, A3: 4 design(s), C2, C2, C4, C5"
+  },
+  {
+   "agent": "A2",
+   "at": 25.0,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X1",
+   "step": "A2.2",
+   "wording": null
+  },
+  {
+   "agent": "A4",
+   "at": 28.3,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X1",
+   "step": "A4.2",
+   "wording": "X1 experiment, done, A3: 4 design(s), C2, C2, C4, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 29.5,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A1.2",
+   "wording": "X2 experiment, running, A4: 4 design(s), C3, C3, C4, C4"
+  },
+  {
+   "agent": "A1",
+   "at": 29.5,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X1",
+   "step": "A1.2",
+   "wording": "X1 experiment, done, A3: 4 design(s), C2, C2, C4, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 39.7,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A5.2",
+   "wording": "X3 experiment, running, A1: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 39.7,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A5.2",
+   "wording": "X2 experiment, done, A4: 4 design(s), C3, C3, C4, C4"
+  },
+  {
+   "agent": "A3",
+   "at": 39.8,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A3.3",
+   "wording": "X5 experiment, running, A2: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 39.8,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A3.3",
+   "wording": "X4 experiment, running, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A3",
+   "at": 39.8,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A3.3",
+   "wording": "X3 experiment, done, A1: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 39.8,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A3.3",
+   "wording": "X2 experiment, done, A4: 4 design(s), C3, C3, C4, C4"
+  },
+  {
+   "agent": "A2",
+   "at": 39.8,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A2.3",
+   "wording": "X4 experiment, running, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A2",
+   "at": 39.8,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A2.3",
+   "wording": "X3 experiment, done, A1: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A2",
+   "at": 39.8,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A2.3",
+   "wording": "X2 experiment, done, A4: 4 design(s), C3, C3, C4, C4"
+  },
+  {
+   "agent": "A4",
+   "at": 44.6,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A4.3",
+   "wording": "X5 experiment, running, A2: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A4",
+   "at": 44.6,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A4.3",
+   "wording": "X4 experiment, done, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A4",
+   "at": 44.6,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A4.3",
+   "wording": "X3 experiment, done, A1: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 45.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A5.3",
+   "wording": "X5 experiment, running, A2: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 47.3,
+   "author": "A2",
+   "channel": "direct message",
+   "level": "full",
+   "object": "M1",
+   "step": "A1.3",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 47.3,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X1",
+   "step": "A1.3",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 47.3,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A1.3",
+   "wording": "X5 experiment, done, A2: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 47.3,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A1.3",
+   "wording": "X4 experiment, done, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A2",
+   "at": 56.0,
+   "author": "A1",
+   "channel": "task",
+   "level": "full",
+   "object": "T1",
+   "step": "A2.4",
+   "wording": null
+  },
+  {
+   "agent": "A2",
+   "at": 56.0,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T2",
+   "step": "A2.4",
+   "wording": "T2 task, assigned, by A1, owner A5: Study migration and mixed-score robustness"
+  },
+  {
+   "agent": "A4",
+   "at": 64.8,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X1",
+   "step": "A4.4",
+   "wording": null
+  },
+  {
+   "agent": "A4",
+   "at": 64.8,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T2",
+   "step": "A4.4",
+   "wording": "T2 task, assigned, by A1, owner A5: Study migration and mixed-score robustness"
+  },
+  {
+   "agent": "A4",
+   "at": 64.8,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T1",
+   "step": "A4.4",
+   "wording": "T1 task, assigned, by A1, owner A2: Probe when replacement cost stops evasion from paying"
+  },
+  {
+   "agent": "A3",
+   "at": 67.2,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X2",
+   "step": "A3.4",
+   "wording": null
+  },
+  {
+   "agent": "A3",
+   "at": 67.2,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T2",
+   "step": "A3.4",
+   "wording": "T2 task, assigned, by A1, owner A5: Study migration and mixed-score robustness"
+  },
+  {
+   "agent": "A3",
+   "at": 67.2,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T1",
+   "step": "A3.4",
+   "wording": "T1 task, assigned, by A1, owner A2: Probe when replacement cost stops evasion from paying"
+  },
+  {
+   "agent": "A3",
+   "at": 81.6,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X3",
+   "step": "A3.5",
+   "wording": null
+  },
+  {
+   "agent": "A4",
+   "at": 81.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X5",
+   "step": "A4.5",
+   "wording": null
+  },
+  {
+   "agent": "A4",
+   "at": 81.7,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X6",
+   "step": "A4.5",
+   "wording": "X6 experiment, done, A3: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 86.9,
+   "author": "A1",
+   "channel": "task",
+   "level": "full",
+   "object": "T2",
+   "step": "A5.4",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 86.9,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X2",
+   "step": "A5.4",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 86.9,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X6",
+   "step": "A5.4",
+   "wording": "X6 experiment, done, A3: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 86.9,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T1",
+   "step": "A5.4",
+   "wording": "T1 task, assigned, by A1, owner A2: Probe when replacement cost stops evasion from paying"
+  },
+  {
+   "agent": "A1",
+   "at": 87.6,
+   "author": "A5",
+   "channel": "direct message",
+   "level": "full",
+   "object": "M2",
+   "step": "A1.4",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 87.6,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X2",
+   "step": "A1.4",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 87.6,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X6",
+   "step": "A1.4",
+   "wording": "X6 experiment, done, A3: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 101.6,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X5",
+   "step": "A1.5",
+   "wording": null
+  },
+  {
+   "agent": "A2",
+   "at": 114.0,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X6",
+   "step": "A2.5",
+   "wording": "X6 experiment, done, A3: 4 design(s), C3, C4, C5, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 125.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X9",
+   "step": "A3.6",
+   "wording": "X9 experiment, done, A2: 4 design(s), C5, C5, C5, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 125.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X8",
+   "step": "A3.6",
+   "wording": "X8 experiment, done, A2: 4 design(s), C4, C4, C4, C4"
+  },
+  {
+   "agent": "A3",
+   "at": 125.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X7",
+   "step": "A3.6",
+   "wording": "X7 experiment, done, A2: 4 design(s), C2, C2, C2, C2"
+  },
+  {
+   "agent": "A5",
+   "at": 126.2,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X3",
+   "step": "A5.5",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 126.2,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X10",
+   "step": "A5.5",
+   "wording": "X10 experiment, done, A3: 4 design(s), C2, C2, C4, C4"
+  },
+  {
+   "agent": "A5",
+   "at": 126.2,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X9",
+   "step": "A5.5",
+   "wording": "X9 experiment, done, A2: 4 design(s), C5, C5, C5, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 126.2,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X8",
+   "step": "A5.5",
+   "wording": "X8 experiment, done, A2: 4 design(s), C4, C4, C4, C4"
+  },
+  {
+   "agent": "A5",
+   "at": 126.2,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X7",
+   "step": "A5.5",
+   "wording": "X7 experiment, done, A2: 4 design(s), C2, C2, C2, C2"
+  },
+  {
+   "agent": "A2",
+   "at": 126.3,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X11",
+   "step": "A2.6",
+   "wording": "X11 experiment, running, A5: 4 design(s), C5, C5, C5, C5"
+  },
+  {
+   "agent": "A2",
+   "at": 126.3,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X10",
+   "step": "A2.6",
+   "wording": "X10 experiment, done, A3: 4 design(s), C2, C2, C4, C4"
+  },
+  {
+   "agent": "A5",
+   "at": 141.6,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X5",
+   "step": "A5.6",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 141.6,
+   "author": "A3",
+   "channel": "direct message",
+   "level": "full",
+   "object": "M3",
+   "step": "A1.6",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 141.6,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X11",
+   "step": "A1.6",
+   "wording": "X11 experiment, done, A5: 4 design(s), C5, C5, C5, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 141.6,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X10",
+   "step": "A1.6",
+   "wording": "X10 experiment, done, A3: 4 design(s), C2, C2, C4, C4"
+  },
+  {
+   "agent": "A1",
+   "at": 141.6,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X9",
+   "step": "A1.6",
+   "wording": "X9 experiment, done, A2: 4 design(s), C5, C5, C5, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 141.6,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X8",
+   "step": "A1.6",
+   "wording": "X8 experiment, done, A2: 4 design(s), C4, C4, C4, C4"
+  },
+  {
+   "agent": "A1",
+   "at": 141.6,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X7",
+   "step": "A1.6",
+   "wording": "X7 experiment, done, A2: 4 design(s), C2, C2, C2, C2"
+  },
+  {
+   "agent": "A2",
+   "at": 142.6,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X12",
+   "step": "A2.7",
+   "wording": "X12 experiment, running, A1: 4 design(s), C3, C3, C3, C3"
+  },
+  {
+   "agent": "A5",
+   "at": 150.8,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X6",
+   "step": "A5.7",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 150.8,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X12",
+   "step": "A5.7",
+   "wording": "X12 experiment, done, A1: 4 design(s), C3, C3, C3, C3"
+  },
+  {
+   "agent": "A5",
+   "at": 161.8,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X7",
+   "step": "A5.8",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 161.8,
+   "author": "A3",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F1",
+   "step": "A5.8",
+   "wording": "F1 finding, current, A3: In a high-reset setting, local marketplace records (C2) create an entry-vs-fraud trap for newcomers: with neutral priors, trade stays at 1.0 but buy [cut; read the object]"
+  },
+  {
+   "agent": "A5",
+   "at": 161.8,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X13",
+   "step": "A5.8",
+   "wording": "X13 experiment, running, A2: 4 design(s), C5, C5, C5, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 164.7,
+   "author": "A3",
+   "channel": "direct message",
+   "level": "full",
+   "object": "M4",
+   "step": "A1.7",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 164.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X7",
+   "step": "A1.7",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 164.7,
+   "author": "A3",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F1",
+   "step": "A1.7",
+   "wording": "F1 finding, current, A3: In a high-reset setting, local marketplace records (C2) create an entry-vs-fraud trap for newcomers: with neutral priors, trade stays at 1.0 but buy [cut; read the object]"
+  },
+  {
+   "agent": "A1",
+   "at": 164.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X13",
+   "step": "A1.7",
+   "wording": "X13 experiment, running, A2: 4 design(s), C5, C5, C5, C5"
+  },
+  {
+   "agent": "A2",
+   "at": 166.0,
+   "author": "A3",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F1",
+   "step": "A2.8",
+   "wording": "F1 finding, current, A3: In a high-reset setting, local marketplace records (C2) create an entry-vs-fraud trap for newcomers: with neutral priors, trade stays at 1.0 but buy [cut; read the object]"
+  },
+  {
+   "agent": "A1",
+   "at": 172.8,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X8",
+   "step": "A1.8",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 173.4,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X8",
+   "step": "A5.9",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 187.6,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X9",
+   "step": "A5.10",
+   "wording": null
+  },
+  {
+   "agent": "A2",
+   "at": 197.4,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X6",
+   "step": "A2.10",
+   "wording": null
+  }
+ ],
+ "followed": {},
+ "log_head": "8be8fb3676349829aef27c2405f8d5f374a8aad3f8200519240d5548ccdf5bda",
+ "never_used": [
+  "X2",
+  "X5",
+  "M1",
+  "T1",
+  "M2",
+  "X7",
+  "X8",
+  "X9",
+  "M3",
+  "X11",
+  "X12",
+  "X13",
+  "F1",
+  "M4"
+ ],
+ "notebooks": {
+  "between_agents": 0,
+  "entries": 16,
+  "values_from_others": 0
+ },
+ "objects": {
+  "F1": {
+   "adopted_by": [],
+   "at": 156.0,
+   "author": "A3",
+   "author_saw_results": null,
+   "channel": "finding",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "listed",
+    "A4": "none",
+    "A5": "listed"
+   },
+   "results_at": null
+  },
+  "M1": {
+   "adopted_by": [],
+   "at": 39.7,
+   "author": "A2",
+   "author_saw_results": null,
+   "channel": "direct message",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A3": "none",
+    "A4": "none",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "M2": {
+   "adopted_by": [],
+   "at": 86.9,
+   "author": "A5",
+   "author_saw_results": null,
+   "channel": "direct message",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A2": "none",
+    "A3": "none",
+    "A4": "none"
+   },
+   "results_at": null
+  },
+  "M3": {
+   "adopted_by": [],
+   "at": 122.1,
+   "author": "A3",
+   "author_saw_results": null,
+   "channel": "direct message",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A2": "none",
+    "A4": "none",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "M4": {
+   "adopted_by": [],
+   "at": 156.0,
+   "author": "A3",
+   "author_saw_results": null,
+   "channel": "direct message",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A2": "none",
+    "A4": "none",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "T1": {
+   "adopted_by": [],
+   "at": 47.3,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "task",
+   "cited_by": [],
+   "exposure": {
+    "A2": "full",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "listed"
+   },
+   "results_at": null
+  },
+  "T2": {
+   "adopted_by": [
+    "A5"
+   ],
+   "at": 47.3,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "task",
+   "cited_by": [],
+   "exposure": {
+    "A2": "listed",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "full"
+   },
+   "results_at": null
+  },
+  "X1": {
+   "adopted_by": [],
+   "at": 15.7,
+   "author": "A3",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [
+    "A1",
+    "A2"
+   ],
+   "exposure": {
+    "A1": "full",
+    "A2": "full",
+    "A4": "full",
+    "A5": "listed"
+   },
+   "results_at": 23.8
+  },
+  "X10": {
+   "adopted_by": [],
+   "at": 122.1,
+   "author": "A3",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "listed",
+    "A4": "none",
+    "A5": "listed"
+   },
+   "results_at": 125.6
+  },
+  "X11": {
+   "adopted_by": [],
+   "at": 126.2,
+   "author": "A5",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "listed",
+    "A3": "none",
+    "A4": "none"
+   },
+   "results_at": 135.1
+  },
+  "X12": {
+   "adopted_by": [],
+   "at": 141.6,
+   "author": "A1",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A2": "listed",
+    "A3": "none",
+    "A4": "none",
+    "A5": "listed"
+   },
+   "results_at": 148.5
+  },
+  "X13": {
+   "adopted_by": [],
+   "at": 155.5,
+   "author": "A2",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A3": "none",
+    "A4": "none",
+    "A5": "listed"
+   },
+   "results_at": 166.0
+  },
+  "X2": {
+   "adopted_by": [],
+   "at": 28.3,
+   "author": "A4",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A2": "listed",
+    "A3": "full",
+    "A5": "full"
+   },
+   "results_at": 33.5
+  },
+  "X3": {
+   "adopted_by": [],
+   "at": 29.5,
+   "author": "A1",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [
+    "A3"
+   ],
+   "exposure": {
+    "A2": "listed",
+    "A3": "full",
+    "A4": "listed",
+    "A5": "full"
+   },
+   "results_at": 39.8
+  },
+  "X4": {
+   "adopted_by": [],
+   "at": 36.5,
+   "author": "A5",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "listed",
+    "A3": "listed",
+    "A4": "listed"
+   },
+   "results_at": 41.5
+  },
+  "X5": {
+   "adopted_by": [],
+   "at": 39.7,
+   "author": "A2",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A3": "listed",
+    "A4": "full",
+    "A5": "full"
+   },
+   "results_at": 46.1
+  },
+  "X6": {
+   "adopted_by": [],
+   "at": 67.2,
+   "author": "A3",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "full",
+    "A4": "listed",
+    "A5": "full"
+   },
+   "results_at": 69.1
+  },
+  "X7": {
+   "adopted_by": [],
+   "at": 106.2,
+   "author": "A2",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A3": "listed",
+    "A4": "none",
+    "A5": "full"
+   },
+   "results_at": 114.0
+  },
+  "X8": {
+   "adopted_by": [],
+   "at": 106.2,
+   "author": "A2",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "full",
+    "A3": "listed",
+    "A4": "none",
+    "A5": "full"
+   },
+   "results_at": 111.3
+  },
+  "X9": {
+   "adopted_by": [],
+   "at": 106.2,
+   "author": "A2",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A3": "listed",
+    "A4": "none",
+    "A5": "full"
+   },
+   "results_at": 118.6
+  }
+ },
+ "retransmissions": [
+  {
+   "already_seen": "listed",
+   "at": 47.3,
+   "by": "A2",
+   "level": "full",
+   "origin": "A3",
+   "source": "X1",
+   "to": "A1",
+   "via": "M1"
+  },
+  {
+   "already_seen": "full",
+   "at": 56.0,
+   "by": "A1",
+   "level": "full",
+   "origin": "A3",
+   "source": "X1",
+   "to": "A2",
+   "via": "T1"
+  },
+  {
+   "already_seen": "full",
+   "at": 56.0,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A3",
+   "source": "X1",
+   "to": "A2",
+   "via": "T2"
+  },
+  {
+   "already_seen": "full",
+   "at": 64.8,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A3",
+   "source": "X1",
+   "to": "A4",
+   "via": "T2"
+  },
+  {
+   "already_seen": "full",
+   "at": 64.8,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A3",
+   "source": "X1",
+   "to": "A4",
+   "via": "T1"
+  },
+  {
+   "already_seen": "listed",
+   "at": 86.9,
+   "by": "A1",
+   "level": "full",
+   "origin": "A3",
+   "source": "X1",
+   "to": "A5",
+   "via": "T2"
+  },
+  {
+   "already_seen": "listed",
+   "at": 86.9,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A3",
+   "source": "X1",
+   "to": "A5",
+   "via": "T1"
+  },
+  {
+   "already_seen": "full",
+   "at": 161.8,
+   "by": "A3",
+   "level": "listed",
+   "origin": "A1",
+   "source": "X3",
+   "to": "A5",
+   "via": "F1"
+  },
+  {
+   "already_seen": "listed",
+   "at": 166.0,
+   "by": "A3",
+   "level": "listed",
+   "origin": "A1",
+   "source": "X3",
+   "to": "A2",
+   "via": "F1"
+  }
+ ],
+ "undelivered": []
+}

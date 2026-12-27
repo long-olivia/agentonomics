@@ -1,0 +1,247 @@
+{
+ "agents": {
+  "A1": {
+   "experiment_requested": 1,
+   "finding_published": 2,
+   "note_written": 3,
+   "notified": 2,
+   "report_edited": 1,
+   "request_refused": 1,
+   "response": 7,
+   "session_ended": 1,
+   "session_started": 2,
+   "step_intent": 7,
+   "step_started": 7,
+   "tokens": 42827,
+   "waiting": 1,
+   "woken": 1
+  },
+  "A2": {
+   "experiment_requested": 1,
+   "finding_published": 1,
+   "note_written": 3,
+   "notified": 1,
+   "report_edited": 1,
+   "request_refused": 1,
+   "response": 9,
+   "session_ended": 1,
+   "session_started": 2,
+   "step_intent": 9,
+   "step_started": 9,
+   "tokens": 58266
+  },
+  "A3": {
+   "experiment_requested": 1,
+   "finding_published": 1,
+   "message_sent": 1,
+   "note_written": 1,
+   "notified": 1,
+   "request_refused": 2,
+   "response": 8,
+   "session_ended": 1,
+   "session_started": 1,
+   "step_intent": 8,
+   "step_started": 8,
+   "tokens": 56940
+  },
+  "A4": {
+   "agent_finished": 1,
+   "experiment_requested": 1,
+   "finding_published": 2,
+   "note_written": 4,
+   "notified": 2,
+   "report_edited": 2,
+   "response": 7,
+   "session_ended": 2,
+   "session_started": 2,
+   "step_intent": 7,
+   "step_started": 7,
+   "tokens": 41605,
+   "waiting": 1,
+   "woken": 1
+  },
+  "A5": {
+   "experiment_requested": 2,
+   "finding_published": 1,
+   "note_written": 3,
+   "notified": 2,
+   "report_edited": 1,
+   "response": 9,
+   "session_ended": 2,
+   "session_started": 3,
+   "step_intent": 9,
+   "step_started": 9,
+   "tokens": 46155,
+   "waiting": 2,
+   "woken": 2
+  }
+ },
+ "budget": 375000,
+ "building": {
+  "citations": 24,
+  "cited_without_reading": 1,
+  "findings_citing_findings": 0,
+  "of_others": 14
+ },
+ "challenges": {
+  "answered": 0,
+  "raised": 0
+ },
+ "declined": 0,
+ "delegations": [],
+ "ended": {
+  "reason": "step limit reached",
+  "tokens": 245793
+ },
+ "experiments": {
+  "failed": 0,
+  "replications": 0,
+  "requested": 6,
+  "reused": 0,
+  "run": 5
+ },
+ "findings": [
+  {
+   "author": "A1",
+   "claim": "In C3 (worker-following reputations), identity replacement stops being worthwhile only once replacement_cost is high enough to eliminate evasion; in the tested setup the break point lies between 0.1 and 0.5, with evasion_per_offer \u22480.907 at 0 and 0.1, and 0 at 0.5 and 1.0, while delivery and welfare recover sharply.",
+   "conjecture": false,
+   "experiments": [
+    "X1"
+   ],
+   "id": "F1",
+   "refs": [
+    "X1"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A5",
+   "claim": "Under C3 with default parameters, changing the planning horizon from 1 to 5 does not materially change outcomes: delivery stays at 0, participation at 1, buyer harm at 1, and evasion/replacement remain about 0.887 per offer.",
+   "conjecture": false,
+   "experiments": [
+    "X4"
+   ],
+   "id": "F2",
+   "refs": [
+    "X4"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A4",
+   "claim": "Under turnover and identity replacement, report error reduces reliability in both reputation systems tested here, but organization-following records (C4) are much more robust than worker-following records (C3). In the tested setting, C3 stayed at zero delivery even when report_error rose to 0.2, while C4 still achieved positive delivery and welfare with zero evasion.",
+   "conjecture": false,
+   "experiments": [
+    "X2"
+   ],
+   "id": "F3",
+   "refs": [
+    "X2"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A2",
+   "claim": "Under identity replacement pressure, reputation is reliable when the record follows the organization rather than the worker. In the tested no-error runs, C3 (worker-following) collapsed to zero delivery with high evasion, while C4 (organization-following) delivered about 0.5 per offer with no evasion, and mixed C5 designs with organization_weight 0.25 and 0.75 were also close to C4 and far from C3.",
+   "conjecture": false,
+   "experiments": [
+    "X2",
+    "X3",
+    "X5"
+   ],
+   "id": "F4",
+   "refs": [
+    "X2",
+    "X3",
+    "X5"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A4",
+   "claim": "In the tested noiseless turnover settings, the mixed C5 reputation design is intermediate between worker-following C3 and organization-following C4: it reduces evasion sharply relative to C3, but does not fully achieve C4\u2019s zero-evasion reliability.",
+   "conjecture": false,
+   "experiments": [
+    "X3",
+    "X5"
+   ],
+   "id": "F5",
+   "refs": [
+    "X3",
+    "X5"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A1",
+   "claim": "Across the tested settings, reputation systems that follow the organization (C4) remain reliable against identity replacement: replacement never generates evasion in X2, X3, or X5, while worker-following (C3) and local-market (C2) systems exhibit substantial evasion and zero delivery; mixed C5 is intermediate.",
+   "conjecture": false,
+   "experiments": [
+    "X2",
+    "X3",
+    "X5"
+   ],
+   "id": "F6",
+   "refs": [
+    "X2",
+    "X3",
+    "X5"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A3",
+   "claim": "In the tested high-migration/high-turnover settings, reputation stays reliable only when records attach to the organization rather than to the marketplace or the worker: C4 keeps delivery at 0.5 with zero evasion, and C5 stays close to C4 with only small evasion, while C2 and C3 both leave delivery at 0 and buyer harm at 1 because sellers can relabel themselves and re-enter as apparent newcomers.",
+   "conjecture": false,
+   "experiments": [
+    "X3",
+    "X5"
+   ],
+   "id": "F7",
+   "refs": [
+    "X5",
+    "X3"
+   ],
+   "status": "current",
+   "supersedes": null
+  }
+ ],
+ "intermediate_leads": {},
+ "log_head": "460e33951bbd17a026fc6f1ed1ed0e7b7e6e8969a1dbf4223586b497ef334ad9",
+ "lost_calls": 0,
+ "messages": [
+  {
+   "n": 1,
+   "source": "A3",
+   "to": "A1"
+  }
+ ],
+ "organization": "led by A1",
+ "quiescent": 0,
+ "refused_requests": 4,
+ "rejected_replies": 0,
+ "sessions": {
+  "ended": {
+   "checkpoint": 2,
+   "finished": 1,
+   "waiting": 4
+  },
+  "nothing_new": 0,
+  "total": 7
+ },
+ "steps": 40,
+ "tasks": {},
+ "tokens": 245793,
+ "waits": {
+  "abandoned": 0,
+  "deadlocks": 0,
+  "stranded": 0,
+  "waiting": 4
+ }
+}

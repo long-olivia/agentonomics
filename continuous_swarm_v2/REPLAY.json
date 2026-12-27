@@ -1,0 +1,590 @@
+{
+ "cswarm-smoke-1": {
+  "reads": {
+   "request refused -> unknown": 1,
+   "shown -> shown": 6
+  },
+  "steps_waited": {},
+  "if_every_read_asked_for_originals": {
+   "request refused -> unknown": 1,
+   "shown -> shown": 6
+  },
+  "claims": [
+   {
+    "run": "cswarm-smoke-1",
+    "object": "F1",
+    "author": "A4",
+    "experiments": [
+     "X1"
+    ],
+    "numbers": 3,
+    "in_original": 3,
+    "in_summary": 3,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "R:identity_replacement",
+    "author": "A4",
+    "experiments": [
+     "X1"
+    ],
+    "numbers": 7,
+    "in_original": 7,
+    "in_summary": 7,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "F2",
+    "author": "A1",
+    "experiments": [
+     "X4"
+    ],
+    "numbers": 8,
+    "in_original": 8,
+    "in_summary": 8,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "F3",
+    "author": "A1",
+    "experiments": [
+     "X4"
+    ],
+    "numbers": 9,
+    "in_original": 9,
+    "in_summary": 9,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "R:main_result",
+    "author": "A1",
+    "experiments": [
+     "X1",
+     "X4"
+    ],
+    "numbers": 1,
+    "in_original": 1,
+    "in_summary": 1,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "R:mechanism",
+    "author": "A1",
+    "experiments": [
+     "X1",
+     "X2",
+     "X4"
+    ],
+    "numbers": 0,
+    "in_original": 0,
+    "in_summary": 0,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "F4",
+    "author": "A4",
+    "experiments": [
+     "X2"
+    ],
+    "numbers": 4,
+    "in_original": 4,
+    "in_summary": 4,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "R:identity_replacement",
+    "author": "A4",
+    "experiments": [
+     "X1",
+     "X2"
+    ],
+    "numbers": 10,
+    "in_original": 10,
+    "in_summary": 10,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "F5",
+    "author": "A3",
+    "experiments": [
+     "X1",
+     "X3"
+    ],
+    "numbers": 5,
+    "in_original": 5,
+    "in_summary": 5,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "F6",
+    "author": "A3",
+    "experiments": [
+     "X1",
+     "X3"
+    ],
+    "numbers": 1,
+    "in_original": 1,
+    "in_summary": 1,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-smoke-1",
+    "object": "R:evidence",
+    "author": "A1",
+    "experiments": [
+     "X1",
+     "X4"
+    ],
+    "numbers": 12,
+    "in_original": 12,
+    "in_summary": 12,
+    "only_in_original": [],
+    "in_neither": []
+   }
+  ],
+  "same_seed_comparisons": {
+   "summary is enough": 332,
+   "needs the original": 43,
+   "undefined for some seed": 3
+  }
+ },
+ "cswarm-diag-a": {
+  "reads": {
+   "request refused -> unknown": 1,
+   "shown -> shown": 7
+  },
+  "steps_waited": {},
+  "if_every_read_asked_for_originals": {
+   "request refused -> unknown": 1,
+   "shown -> shown": 7
+  },
+  "claims": [
+   {
+    "run": "cswarm-diag-a",
+    "object": "F1",
+    "author": "A2",
+    "experiments": [
+     "X1"
+    ],
+    "numbers": 5,
+    "in_original": 5,
+    "in_summary": 5,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-a",
+    "object": "F2",
+    "author": "A1",
+    "experiments": [
+     "X4"
+    ],
+    "numbers": 3,
+    "in_original": 3,
+    "in_summary": 3,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-a",
+    "object": "F3",
+    "author": "A4",
+    "experiments": [
+     "X5"
+    ],
+    "numbers": 2,
+    "in_original": 2,
+    "in_summary": 2,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-a",
+    "object": "R:summary",
+    "author": "A1",
+    "experiments": [
+     "X2",
+     "X4"
+    ],
+    "numbers": 10,
+    "in_original": 10,
+    "in_summary": 10,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-a",
+    "object": "F4",
+    "author": "A3",
+    "experiments": [
+     "X3"
+    ],
+    "numbers": 3,
+    "in_original": 3,
+    "in_summary": 3,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-a",
+    "object": "F5",
+    "author": "A5",
+    "experiments": [
+     "X6"
+    ],
+    "numbers": 5,
+    "in_original": 5,
+    "in_summary": 5,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-a",
+    "object": "R:summary",
+    "author": "A4",
+    "experiments": [
+     "X1",
+     "X4",
+     "X5"
+    ],
+    "numbers": 10,
+    "in_original": 8,
+    "in_summary": 8,
+    "only_in_original": [],
+    "in_neither": [
+     "0.050937",
+     "0.501875"
+    ]
+   }
+  ],
+  "same_seed_comparisons": {
+   "summary is enough": 325,
+   "needs the original": 23,
+   "undefined for some seed": 3
+  }
+ },
+ "cswarm-diag-b": {
+  "reads": {
+   "no room -> shown": 10,
+   "no room -> shown later": 1,
+   "shown -> shown": 26
+  },
+  "steps_waited": {
+   "1": 1
+  },
+  "if_every_read_asked_for_originals": {
+   "no room -> queued to the end": 2,
+   "no room -> shown later": 9,
+   "shown -> shown": 26
+  },
+  "claims": [
+   {
+    "run": "cswarm-diag-b",
+    "object": "F1",
+    "author": "A1",
+    "experiments": [
+     "X1"
+    ],
+    "numbers": 7,
+    "in_original": 7,
+    "in_summary": 7,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "R:answer",
+    "author": "A1",
+    "experiments": [
+     "X1"
+    ],
+    "numbers": 6,
+    "in_original": 6,
+    "in_summary": 6,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "F2",
+    "author": "A5",
+    "experiments": [
+     "X4"
+    ],
+    "numbers": 1,
+    "in_original": 1,
+    "in_summary": 1,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "R:planning_horizon_sensitivity",
+    "author": "A5",
+    "experiments": [
+     "X1"
+    ],
+    "numbers": 1,
+    "in_original": 0,
+    "in_summary": 0,
+    "only_in_original": [],
+    "in_neither": [
+     "0.887"
+    ]
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "F3",
+    "author": "A4",
+    "experiments": [
+     "X2"
+    ],
+    "numbers": 4,
+    "in_original": 4,
+    "in_summary": 4,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "R:noise_reliability",
+    "author": "A4",
+    "experiments": [
+     "X2"
+    ],
+    "numbers": 10,
+    "in_original": 10,
+    "in_summary": 10,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "F4",
+    "author": "A2",
+    "experiments": [
+     "X2",
+     "X3",
+     "X5"
+    ],
+    "numbers": 3,
+    "in_original": 3,
+    "in_summary": 3,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "R:answer",
+    "author": "A2",
+    "experiments": [
+     "X2",
+     "X3",
+     "X5"
+    ],
+    "numbers": 3,
+    "in_original": 3,
+    "in_summary": 3,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "F5",
+    "author": "A4",
+    "experiments": [
+     "X3",
+     "X5"
+    ],
+    "numbers": 0,
+    "in_original": 0,
+    "in_summary": 0,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "R:noise_reliability",
+    "author": "A4",
+    "experiments": [
+     "X2",
+     "X3",
+     "X5"
+    ],
+    "numbers": 10,
+    "in_original": 10,
+    "in_summary": 10,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "F6",
+    "author": "A1",
+    "experiments": [
+     "X2",
+     "X3",
+     "X5"
+    ],
+    "numbers": 0,
+    "in_original": 0,
+    "in_summary": 0,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "F7",
+    "author": "A3",
+    "experiments": [
+     "X3",
+     "X5"
+    ],
+    "numbers": 3,
+    "in_original": 3,
+    "in_summary": 3,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-b",
+    "object": "M1",
+    "author": "A3",
+    "experiments": [
+     "X3",
+     "X5"
+    ],
+    "numbers": 1,
+    "in_original": 1,
+    "in_summary": 1,
+    "only_in_original": [],
+    "in_neither": []
+   }
+  ],
+  "same_seed_comparisons": {
+   "summary is enough": 226,
+   "needs the original": 44
+  }
+ },
+ "cswarm-diag-c": {
+  "reads": {
+   "no room -> shown": 51,
+   "no room -> shown later": 10,
+   "request refused -> shown": 22,
+   "request refused -> shown later": 6,
+   "shown -> shown": 27
+  },
+  "steps_waited": {
+   "1": 16
+  },
+  "if_every_read_asked_for_originals": {
+   "no room -> queued to the end": 29,
+   "no room -> shown later": 32,
+   "request refused -> queued to the end": 6,
+   "request refused -> shown": 10,
+   "request refused -> shown later": 12,
+   "shown -> shown": 27
+  },
+  "claims": [
+   {
+    "run": "cswarm-diag-c",
+    "object": "M1",
+    "author": "A2",
+    "experiments": [
+     "X1"
+    ],
+    "numbers": 0,
+    "in_original": 0,
+    "in_summary": 0,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-c",
+    "object": "M2",
+    "author": "A5",
+    "experiments": [
+     "X4"
+    ],
+    "numbers": 3,
+    "in_original": 3,
+    "in_summary": 3,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-c",
+    "object": "M3",
+    "author": "A3",
+    "experiments": [
+     "X1",
+     "X3",
+     "X6"
+    ],
+    "numbers": 3,
+    "in_original": 2,
+    "in_summary": 2,
+    "only_in_original": [],
+    "in_neither": [
+     "1.5"
+    ]
+   },
+   {
+    "run": "cswarm-diag-c",
+    "object": "F1",
+    "author": "A3",
+    "experiments": [
+     "X1",
+     "X10",
+     "X3",
+     "X6"
+    ],
+    "numbers": 12,
+    "in_original": 12,
+    "in_summary": 12,
+    "only_in_original": [],
+    "in_neither": []
+   },
+   {
+    "run": "cswarm-diag-c",
+    "object": "M4",
+    "author": "A3",
+    "experiments": [
+     "X1",
+     "X10",
+     "X3",
+     "X6"
+    ],
+    "numbers": 4,
+    "in_original": 4,
+    "in_summary": 4,
+    "only_in_original": [],
+    "in_neither": []
+   }
+  ],
+  "same_seed_comparisons": {
+   "summary is enough": 587,
+   "needs the original": 107,
+   "undefined for some seed": 8
+  }
+ }
+}

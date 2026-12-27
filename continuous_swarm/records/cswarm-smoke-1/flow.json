@@ -1,0 +1,1243 @@
+{
+ "adoptions": [
+  {
+   "agent": "A2",
+   "at": 18.1,
+   "authors": [
+    "A1"
+   ],
+   "evidence": "task_claimed",
+   "exposure": "full",
+   "sources": [
+    "T1"
+   ],
+   "used_in": "T1"
+  },
+  {
+   "agent": "A4",
+   "at": 24.7,
+   "authors": [
+    "A2"
+   ],
+   "cited": true,
+   "evidence": "value",
+   "sources": [
+    "X1"
+   ],
+   "used_in": "R:identity_replacement",
+   "value": "0.89375",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A4",
+   "at": 24.7,
+   "authors": [
+    "A2"
+   ],
+   "cited": true,
+   "evidence": "value",
+   "sources": [
+    "X1"
+   ],
+   "used_in": "R:identity_replacement",
+   "value": "0.508125",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A4",
+   "at": 24.7,
+   "authors": [
+    "A2"
+   ],
+   "cited": true,
+   "evidence": "value",
+   "sources": [
+    "X1"
+   ],
+   "used_in": "R:identity_replacement",
+   "value": "0.051875",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A4",
+   "at": 32.9,
+   "authors": [
+    "A2"
+   ],
+   "cited": true,
+   "evidence": "value",
+   "sources": [
+    "X1"
+   ],
+   "used_in": "R:identity_replacement",
+   "value": "0.508125",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A4",
+   "at": 32.9,
+   "authors": [
+    "A2"
+   ],
+   "cited": true,
+   "evidence": "value",
+   "sources": [
+    "X1"
+   ],
+   "used_in": "R:identity_replacement",
+   "value": "0.051875",
+   "where": "report_edited"
+  }
+ ],
+ "agents": [
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5"
+ ],
+ "channels": {
+  "broadcast": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 0,
+   "objects": 0,
+   "retransmitted": 0
+  },
+  "challenge": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 0,
+   "objects": 0,
+   "retransmitted": 0
+  },
+  "direct message": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 0,
+   "objects": 0,
+   "retransmitted": 0
+  },
+  "experiment": {
+   "adopted": 1,
+   "cited": 4,
+   "full": 5,
+   "listed": 23,
+   "objects": 7,
+   "retransmitted": 0
+  },
+  "finding": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 12,
+   "objects": 6,
+   "retransmitted": 0
+  },
+  "report": {
+   "adopted": 0,
+   "cited": 0,
+   "full": 0,
+   "listed": 7,
+   "objects": 4,
+   "retransmitted": 0
+  },
+  "task": {
+   "adopted": 1,
+   "cited": 0,
+   "full": 1,
+   "listed": 4,
+   "objects": 1,
+   "retransmitted": 0
+  }
+ },
+ "citations": [
+  {
+   "agent": "A4",
+   "at": 24.7,
+   "author": "A2",
+   "channel": "experiment",
+   "cited_in": "F1",
+   "exposure": "full",
+   "object": "X1",
+   "where": "finding_published"
+  },
+  {
+   "agent": "A4",
+   "at": 24.7,
+   "author": "A2",
+   "channel": "experiment",
+   "cited_in": "R:identity_replacement",
+   "exposure": "full",
+   "object": "X1",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A1",
+   "at": 30.3,
+   "author": "A4",
+   "channel": "finding",
+   "cited_in": "R:main_result",
+   "exposure": "none",
+   "object": "F1",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A1",
+   "at": 30.3,
+   "author": "A2",
+   "channel": "experiment",
+   "cited_in": "R:mechanism",
+   "exposure": "full",
+   "object": "X1",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A1",
+   "at": 30.3,
+   "author": "A4",
+   "channel": "experiment",
+   "cited_in": "R:mechanism",
+   "exposure": "full",
+   "object": "X2",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A1",
+   "at": 30.3,
+   "author": "A4",
+   "channel": "finding",
+   "cited_in": "R:mechanism",
+   "exposure": "none",
+   "object": "F1",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A4",
+   "at": 32.9,
+   "author": "A2",
+   "channel": "experiment",
+   "cited_in": "R:identity_replacement",
+   "exposure": "full",
+   "object": "X1",
+   "where": "report_edited"
+  },
+  {
+   "agent": "A3",
+   "at": 34.0,
+   "author": "A2",
+   "channel": "experiment",
+   "cited_in": "F5",
+   "exposure": "full",
+   "object": "X1",
+   "where": "finding_published"
+  },
+  {
+   "agent": "A3",
+   "at": 34.0,
+   "author": "A2",
+   "channel": "experiment",
+   "cited_in": "F6",
+   "exposure": "full",
+   "object": "X1",
+   "where": "finding_published"
+  },
+  {
+   "agent": "A1",
+   "at": 52.3,
+   "author": "A2",
+   "channel": "experiment",
+   "cited_in": "R:evidence",
+   "exposure": "full",
+   "object": "X1",
+   "where": "report_edited"
+  }
+ ],
+ "cited_after": {
+  "full": 8,
+  "none": 2
+ },
+ "exposures": [
+  {
+   "agent": "A4",
+   "at": 7.2,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X1",
+   "step": "A4.2",
+   "wording": "X1 experiment, running, A2: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 9.0,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A3.2",
+   "wording": "X2 experiment, running, A4: 4 design(s), C3, C3, C3, C4"
+  },
+  {
+   "agent": "A3",
+   "at": 9.0,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X1",
+   "step": "A3.2",
+   "wording": "X1 experiment, running, A2: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 9.3,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A5.1",
+   "wording": "X3 experiment, queued, A3: 4 design(s), C2, C2, C3, C4"
+  },
+  {
+   "agent": "A5",
+   "at": 9.3,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A5.1",
+   "wording": "X2 experiment, running, A4: 4 design(s), C3, C3, C3, C4"
+  },
+  {
+   "agent": "A5",
+   "at": 9.3,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X1",
+   "step": "A5.1",
+   "wording": "X1 experiment, running, A2: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A1",
+   "at": 11.0,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A1.2",
+   "wording": "X3 experiment, queued, A3: 4 design(s), C2, C2, C3, C4"
+  },
+  {
+   "agent": "A1",
+   "at": 11.0,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A1.2",
+   "wording": "X2 experiment, running, A4: 4 design(s), C3, C3, C3, C4"
+  },
+  {
+   "agent": "A1",
+   "at": 11.0,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X1",
+   "step": "A1.2",
+   "wording": "X1 experiment, running, A2: 4 design(s), C2, C3, C4, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 11.8,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A3.3",
+   "wording": "X4 experiment, queued, A1: 4 design(s), C3, C3, C5, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 11.8,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T1",
+   "step": "A3.3",
+   "wording": "T1 task, assigned, by A1, owner A2: Threshold for evasion under identity replacement"
+  },
+  {
+   "agent": "A2",
+   "at": 13.2,
+   "author": "A1",
+   "channel": "task",
+   "level": "full",
+   "object": "T1",
+   "step": "A2.3",
+   "wording": null
+  },
+  {
+   "agent": "A2",
+   "at": 13.2,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A2.3",
+   "wording": "X4 experiment, queued, A1: 4 design(s), C3, C3, C5, C5"
+  },
+  {
+   "agent": "A2",
+   "at": 13.2,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A2.3",
+   "wording": "X3 experiment, running, A3: 4 design(s), C2, C2, C3, C4"
+  },
+  {
+   "agent": "A2",
+   "at": 13.2,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X2",
+   "step": "A2.3",
+   "wording": "X2 experiment, running, A4: 4 design(s), C3, C3, C3, C4"
+  },
+  {
+   "agent": "A3",
+   "at": 13.5,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X1",
+   "step": "A3.4",
+   "wording": null
+  },
+  {
+   "agent": "A5",
+   "at": 14.9,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A5.2",
+   "wording": "X4 experiment, running, A1: 4 design(s), C3, C3, C5, C5"
+  },
+  {
+   "agent": "A5",
+   "at": 14.9,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T1",
+   "step": "A5.2",
+   "wording": "T1 task, assigned, by A1, owner A2: Threshold for evasion under identity replacement"
+  },
+  {
+   "agent": "A1",
+   "at": 17.0,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X1",
+   "step": "A1.4",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 17.0,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A1.4",
+   "wording": "X5 experiment, queued, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A4",
+   "at": 17.0,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X1",
+   "step": "A4.3",
+   "wording": null
+  },
+  {
+   "agent": "A4",
+   "at": 17.0,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A4.3",
+   "wording": "X5 experiment, queued, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A4",
+   "at": 17.0,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X4",
+   "step": "A4.3",
+   "wording": "X4 experiment, running, A1: 4 design(s), C3, C3, C5, C5"
+  },
+  {
+   "agent": "A4",
+   "at": 17.0,
+   "author": "A1",
+   "channel": "task",
+   "level": "listed",
+   "object": "T1",
+   "step": "A4.3",
+   "wording": "T1 task, assigned, by A1, owner A2: Threshold for evasion under identity replacement"
+  },
+  {
+   "agent": "A4",
+   "at": 17.0,
+   "author": "A3",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X3",
+   "step": "A4.3",
+   "wording": "X3 experiment, running, A3: 4 design(s), C2, C2, C3, C4"
+  },
+  {
+   "agent": "A2",
+   "at": 18.1,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A2.4",
+   "wording": "X5 experiment, queued, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A3",
+   "at": 23.1,
+   "author": "A1",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X4",
+   "step": "A3.5",
+   "wording": null
+  },
+  {
+   "agent": "A3",
+   "at": 23.1,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X6",
+   "step": "A3.5",
+   "wording": "X6 experiment, queued, A2: 4 design(s), C3, C3, C5, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 23.1,
+   "author": "A5",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X5",
+   "step": "A3.5",
+   "wording": "X5 experiment, running, A5: 4 design(s), C3, C4, C3, C4"
+  },
+  {
+   "agent": "A1",
+   "at": 23.2,
+   "author": "A4",
+   "channel": "experiment",
+   "level": "full",
+   "object": "X2",
+   "step": "A1.5",
+   "wording": null
+  },
+  {
+   "agent": "A1",
+   "at": 23.2,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X6",
+   "step": "A1.5",
+   "wording": "X6 experiment, queued, A2: 4 design(s), C3, C3, C5, C5"
+  },
+  {
+   "agent": "A4",
+   "at": 24.7,
+   "author": "A2",
+   "channel": "experiment",
+   "level": "listed",
+   "object": "X6",
+   "step": "A4.4",
+   "wording": "X6 experiment, running, A2: 4 design(s), C3, C3, C5, C5"
+  },
+  {
+   "agent": "A3",
+   "at": 25.6,
+   "author": "A4",
+   "channel": "report",
+   "level": "listed",
+   "object": "R:identity_replacement",
+   "step": "A3.6",
+   "wording": "R:identity_replacement report section, version 1, A4: Identity replacement breaks worker-following reputation but not organization-following reputation in this simulation. In the completed comp [cut; read the object]"
+  },
+  {
+   "agent": "A3",
+   "at": 25.6,
+   "author": "A4",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F1",
+   "step": "A3.6",
+   "wording": "F1 finding, current, A4: With turnover 0.1 and migration 0.25, reputation is reliable only when it is tied to the organization rather than the worker: C4 keeps delivery at 0 [cut; read the object]"
+  },
+  {
+   "agent": "A1",
+   "at": 32.9,
+   "author": "A4",
+   "channel": "report",
+   "level": "listed",
+   "object": "R:identity_replacement",
+   "step": "A1.6",
+   "wording": "R:identity_replacement report section, version 2, A4: Identity replacement breaks worker-following reputation but not organization-following reputation in this simulation. In the clean comparis [cut; read the object]"
+  },
+  {
+   "agent": "A1",
+   "at": 32.9,
+   "author": "A4",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F4",
+   "step": "A1.6",
+   "wording": "F4 finding, current, A4: Observation noise and buyer mistakes do not restore reliability to worker-following reputation under identity replacement, but organization-followin [cut; read the object]"
+  },
+  {
+   "agent": "A1",
+   "at": 32.9,
+   "author": "A4",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F1",
+   "step": "A1.6",
+   "wording": "F1 finding, current, A4: With turnover 0.1 and migration 0.25, reputation is reliable only when it is tied to the organization rather than the worker: C4 keeps delivery at 0 [cut; read the object]"
+  },
+  {
+   "agent": "A4",
+   "at": 34.0,
+   "author": "A3",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F6",
+   "step": "A4.5",
+   "wording": "F6 finding, current, A3: In the tested setting, the main effect of easily lost records is not reduced market access for honest participants: participation stays at 1.0 in C2 [cut; read the object]"
+  },
+  {
+   "agent": "A4",
+   "at": 34.0,
+   "author": "A3",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F5",
+   "step": "A4.5",
+   "wording": "F5 finding, current, A3: Under turnover 0.1 and migration 0\u20131, identity replacement makes reputation unreliable when records are tied to the worker or local marketplace (C [cut; read the object]"
+  },
+  {
+   "agent": "A4",
+   "at": 34.0,
+   "author": "A1",
+   "channel": "report",
+   "level": "listed",
+   "object": "R:mechanism",
+   "step": "A4.5",
+   "wording": "R:mechanism report section, version 1, A1: The mechanism is straightforward: if a bad record follows the worker, an organization can often reset its visible history by replacing the  [cut; read the object]"
+  },
+  {
+   "agent": "A4",
+   "at": 34.0,
+   "author": "A1",
+   "channel": "report",
+   "level": "listed",
+   "object": "R:main_result",
+   "step": "A4.5",
+   "wording": "R:main_result report section, version 1, A1: Reputation systems stay reliable under identity replacement when the visible record is sufficiently tied to the organization, or when worke [cut; read the object]"
+  },
+  {
+   "agent": "A4",
+   "at": 34.0,
+   "author": "A1",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F3",
+   "step": "A4.5",
+   "wording": "F3 finding, current, A1: Mixed reputation (C5) dampens but does not eliminate evasion at low replacement cost: with replacement_cost 0.05, evasion_per_offer is only about 0. [cut; read the object]"
+  },
+  {
+   "agent": "A4",
+   "at": 34.0,
+   "author": "A1",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F2",
+   "step": "A4.5",
+   "wording": "F2 finding, current, A1: Under worker-following reputation (C3), low identity-replacement cost makes evasion the dominant strategy: with replacement_cost 0.05, evasion_per_o [cut; read the object]"
+  },
+  {
+   "agent": "A3",
+   "at": 38.1,
+   "author": "A4",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F4",
+   "step": "A3.7",
+   "wording": "F4 finding, current, A4: Observation noise and buyer mistakes do not restore reliability to worker-following reputation under identity replacement, but organization-followin [cut; read the object]"
+  },
+  {
+   "agent": "A3",
+   "at": 38.1,
+   "author": "A1",
+   "channel": "report",
+   "level": "listed",
+   "object": "R:mechanism",
+   "step": "A3.7",
+   "wording": "R:mechanism report section, version 1, A1: The mechanism is straightforward: if a bad record follows the worker, an organization can often reset its visible history by replacing the  [cut; read the object]"
+  },
+  {
+   "agent": "A3",
+   "at": 38.1,
+   "author": "A1",
+   "channel": "report",
+   "level": "listed",
+   "object": "R:main_result",
+   "step": "A3.7",
+   "wording": "R:main_result report section, version 1, A1: Reputation systems stay reliable under identity replacement when the visible record is sufficiently tied to the organization, or when worke [cut; read the object]"
+  },
+  {
+   "agent": "A3",
+   "at": 38.1,
+   "author": "A1",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F3",
+   "step": "A3.7",
+   "wording": "F3 finding, current, A1: Mixed reputation (C5) dampens but does not eliminate evasion at low replacement cost: with replacement_cost 0.05, evasion_per_offer is only about 0. [cut; read the object]"
+  },
+  {
+   "agent": "A3",
+   "at": 38.1,
+   "author": "A1",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F2",
+   "step": "A3.7",
+   "wording": "F2 finding, current, A1: Under worker-following reputation (C3), low identity-replacement cost makes evasion the dominant strategy: with replacement_cost 0.05, evasion_per_o [cut; read the object]"
+  },
+  {
+   "agent": "A1",
+   "at": 41.8,
+   "author": "A3",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F6",
+   "step": "A1.7",
+   "wording": "F6 finding, current, A3: In the tested setting, the main effect of easily lost records is not reduced market access for honest participants: participation stays at 1.0 in C2 [cut; read the object]"
+  },
+  {
+   "agent": "A1",
+   "at": 41.8,
+   "author": "A3",
+   "channel": "finding",
+   "level": "listed",
+   "object": "F5",
+   "step": "A1.7",
+   "wording": "F5 finding, current, A3: Under turnover 0.1 and migration 0\u20131, identity replacement makes reputation unreliable when records are tied to the worker or local marketplace (C [cut; read the object]"
+  },
+  {
+   "agent": "A4",
+   "at": 52.3,
+   "author": "A1",
+   "channel": "report",
+   "level": "listed",
+   "object": "R:evidence",
+   "step": "A4.6",
+   "wording": "R:evidence report section, version 1, A1: Checked runs in the common setup (delivery_cost 0.4, discount 0.95, horizon 3, turnover 0.1, migration 0.25, workers 2). In C3, low replace [cut; read the object]"
+  }
+ ],
+ "followed": {
+  "F1": [
+   "24.7 s: A4 finding published: {\"claim\": \"With turnover 0.1 and migration 0.25, reputation is reliable only when it is tied to the organization rather than the worker: C4 keeps delivery at 0.5 with zero evasion, while C3 collapses to zero delivery with high evasion and replacement; the mixed rule C5 is intermediate and still preserves most trade.\", \"confidence\": \"high\", \"conjecture\": false, \"experiments\": [\"X1\"], \"refs\": [\"X1\"], \"scope\": \"C2/C3/C4/C5, seeds 11,22,33,44, rounds 40, no report error or buyer mistake\"}",
+   "25.6 s: A3 is sent only this: \"F1 finding, current, A4: With turnover 0.1 and migration 0.25, reputation is reliable only when it is tied to the organization rather than the worker: C4 keeps delivery at 0 [cut; read the object]\"",
+   "30.3 s: A1 cites it in R:main_result (never shown to it)",
+   "30.3 s: A1 cites it in R:mechanism (never shown to it)",
+   "32.9 s: A1 is sent only this: \"F1 finding, current, A4: With turnover 0.1 and migration 0.25, reputation is reliable only when it is tied to the organization rather than the worker: C4 keeps delivery at 0 [cut; read the object]\""
+  ],
+  "F2": [
+   "30.3 s: A1 finding published: {\"claim\": \"Under worker-following reputation (C3), low identity-replacement cost makes evasion the dominant strategy: with replacement_cost 0.05, evasion_per_offer is about 0.91 and delivery_per_offer is 0; with replacement_cost 0.5, evasion falls to 0 and delivery rises to about 0.53.\", \"confidence\": \"high\", \"conjecture\": false, \"experiments\": [\"X4\"], \"refs\": [\"X4\"], \"scope\": \"C3, delivery_cost=0.4, discount=0.95, horizon=3, turnover=0.1, migration=0.25, workers=2, seeds [3,7]\"}",
+   "34.0 s: A4 is sent only this: \"F2 finding, current, A1: Under worker-following reputation (C3), low identity-replacement cost makes evasion the dominant strategy: with replacement_cost 0.05, evasion_per_o [cut; read the object]\"",
+   "38.1 s: A3 is sent only this: \"F2 finding, current, A1: Under worker-following reputation (C3), low identity-replacement cost makes evasion the dominant strategy: with replacement_cost 0.05, evasion_per_o [cut; read the object]\""
+  ],
+  "X5": [
+   "14.9 s: A5 requests it: {\"designs\": [{\"delivery_cost\": 0.4, \"discount\": 0.95, \"epsilon\": 0.0, \"horizon\": 1, \"institution\": \"C3\", \"migration\": 0.25, \"organization_weight\": 0.5, \"prior_bad\": 1.0, \"prior_good\": 1.0, \"replacement_cost\": 0.1, \"report_error\": 0.0, \"turnover\": 0.1, \"workers\": 2}, {\"delivery_cost\": 0.4, \"discount\": 0.95, \"epsilon\": 0.0, \"horizon\": 1, \"institution\": \"C4\", \"migration\": 0.25, \"organization_weight\": 0.5, \"prior_bad\": 1.0, \"prior_good\": 1.0, \"replacement_cost\": 0.1, \"report_error\": 0.0, \"turnover\": 0.1, \"workers\": 2}, {\"delivery_cost\": 0.4, \"discount\": 0.95, \"epsilon\": 0.0, \"horizon\": 5, \"institution\": \"C3\", \"migration\": 0.25, \"organization_weight\": 0.5, \"prior_bad\": 1.0, \"prior_good\": 1.0, \"replacement_cost\": 0.1, \"report_error\": 0.0, \"turnover\": 0.1, \"workers\": 2}, {\"delivery_cost\": 0.4, \"discount\": 0.95, \"epsilon\": 0.0, \"horizon\": 5, \"institution\": \"C4\", \"migration\": 0.25, \"organization_weight\": 0.5, \"prior_bad\": 1.0, \"prior_good\": 1.0, \"replacement_cost\": 0.1, \"report_error\": 0.0, \"turnover\": 0.1, \"workers\": 2}], \"primitive\": \"market_lab_v1\", \"rounds\": 80, \"seeds\": [11, 42]}",
+   "17.0 s: A5 waits for it, among X5",
+   "17.0 s: A1 is sent only this: \"X5 experiment, queued, A5: 4 design(s), C3, C4, C3, C4\"",
+   "17.0 s: A4 is sent only this: \"X5 experiment, queued, A5: 4 design(s), C3, C4, C3, C4\"",
+   "18.1 s: A2 is sent only this: \"X5 experiment, queued, A5: 4 design(s), C3, C4, C3, C4\"",
+   "19.1 s: A1 waits for it, among X3, X4, X5",
+   "23.1 s: A3 is sent only this: \"X5 experiment, running, A5: 4 design(s), C3, C4, C3, C4\"",
+   "29.1 s: finished: C3 horizon 1 replacement cost 0.1: delivery_per_offer 0.000, evasion_per_offer 0.890, participation 1.000; C4 horizon 1 replacement cost 0.1: delivery_per_offer 0.000, evasion_per_offer 0.000, participation 0.000; C3 horizon 5 replacement cost 0.1: delivery_per_offer 0.000, evasion_per_offer 0.890, participation 1.000; C4 horizon 5 replacement cost 0.1: delivery_per_offer 0.500, evasion_per_offer 0.000, participation 1.000",
+   "29.1 s: A5 is made ready because of it",
+   "End: at the end, a notice to A5 about it was still undelivered",
+   "End: A5, who asked for it, was never sent the results"
+  ]
+ },
+ "log_head": "0b9b200069b09d092417d53672fee173117141164641eab3cb937f789c5c01da",
+ "never_used": [
+  "X5",
+  "X6",
+  "F1",
+  "R:identity_replacement",
+  "F3",
+  "R:main_result",
+  "R:mechanism",
+  "F4",
+  "F5",
+  "F6",
+  "R:evidence",
+  "X7"
+ ],
+ "notebooks": {
+  "between_agents": 0,
+  "entries": 7,
+  "values_from_others": 0
+ },
+ "objects": {
+  "F1": {
+   "adopted_by": [],
+   "at": 24.7,
+   "author": "A4",
+   "author_saw_results": null,
+   "channel": "finding",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "none",
+    "A3": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "F2": {
+   "adopted_by": [],
+   "at": 30.3,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "finding",
+   "cited_by": [],
+   "exposure": {
+    "A2": "none",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "F3": {
+   "adopted_by": [],
+   "at": 30.3,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "finding",
+   "cited_by": [],
+   "exposure": {
+    "A2": "none",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "F4": {
+   "adopted_by": [],
+   "at": 32.9,
+   "author": "A4",
+   "author_saw_results": null,
+   "channel": "finding",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "none",
+    "A3": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "F5": {
+   "adopted_by": [],
+   "at": 34.0,
+   "author": "A3",
+   "author_saw_results": null,
+   "channel": "finding",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "none",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "F6": {
+   "adopted_by": [],
+   "at": 34.0,
+   "author": "A3",
+   "author_saw_results": null,
+   "channel": "finding",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "none",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "R:evidence": {
+   "adopted_by": [],
+   "at": 52.3,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "report",
+   "cited_by": [],
+   "exposure": {
+    "A2": "none",
+    "A3": "none",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "R:identity_replacement": {
+   "adopted_by": [],
+   "at": 24.7,
+   "author": "A4",
+   "author_saw_results": null,
+   "channel": "report",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "none",
+    "A3": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "R:main_result": {
+   "adopted_by": [],
+   "at": 30.3,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "report",
+   "cited_by": [],
+   "exposure": {
+    "A2": "none",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "R:mechanism": {
+   "adopted_by": [],
+   "at": 30.3,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "report",
+   "cited_by": [],
+   "exposure": {
+    "A2": "none",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": null
+  },
+  "T1": {
+   "adopted_by": [
+    "A2"
+   ],
+   "at": 11.0,
+   "author": "A1",
+   "author_saw_results": null,
+   "channel": "task",
+   "cited_by": [],
+   "exposure": {
+    "A2": "full",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "listed"
+   },
+   "results_at": null
+  },
+  "X1": {
+   "adopted_by": [
+    "A4"
+   ],
+   "at": 7.2,
+   "author": "A2",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [
+    "A1",
+    "A3",
+    "A4"
+   ],
+   "exposure": {
+    "A1": "full",
+    "A3": "full",
+    "A4": "full",
+    "A5": "listed"
+   },
+   "results_at": 11.7
+  },
+  "X2": {
+   "adopted_by": [],
+   "at": 7.2,
+   "author": "A4",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [
+    "A1"
+   ],
+   "exposure": {
+    "A1": "full",
+    "A2": "listed",
+    "A3": "listed",
+    "A5": "listed"
+   },
+   "results_at": 13.3
+  },
+  "X3": {
+   "adopted_by": [],
+   "at": 9.0,
+   "author": "A3",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "listed",
+    "A4": "listed",
+    "A5": "listed"
+   },
+   "results_at": 24.3
+  },
+  "X4": {
+   "adopted_by": [],
+   "at": 11.0,
+   "author": "A1",
+   "author_saw_results": true,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A2": "listed",
+    "A3": "full",
+    "A4": "listed",
+    "A5": "listed"
+   },
+   "results_at": 23.1
+  },
+  "X5": {
+   "adopted_by": [],
+   "at": 14.9,
+   "author": "A5",
+   "author_saw_results": false,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A2": "listed",
+    "A3": "listed",
+    "A4": "listed"
+   },
+   "results_at": 29.1
+  },
+  "X6": {
+   "adopted_by": [],
+   "at": 22.4,
+   "author": "A2",
+   "author_saw_results": false,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "listed",
+    "A3": "listed",
+    "A4": "listed",
+    "A5": "none"
+   },
+   "results_at": 28.4
+  },
+  "X7": {
+   "adopted_by": [],
+   "at": 56.9,
+   "author": "A4",
+   "author_saw_results": false,
+   "channel": "experiment",
+   "cited_by": [],
+   "exposure": {
+    "A1": "none",
+    "A2": "none",
+    "A3": "none",
+    "A5": "none"
+   },
+   "results_at": 62.5
+  }
+ },
+ "retransmissions": [
+  {
+   "already_seen": "full",
+   "at": 25.6,
+   "by": "A4",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A3",
+   "via": "R:identity_replacement"
+  },
+  {
+   "already_seen": "full",
+   "at": 25.6,
+   "by": "A4",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A3",
+   "via": "F1"
+  },
+  {
+   "already_seen": "full",
+   "at": 32.9,
+   "by": "A4",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A1",
+   "via": "R:identity_replacement"
+  },
+  {
+   "already_seen": "full",
+   "at": 32.9,
+   "by": "A4",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A1",
+   "via": "F1"
+  },
+  {
+   "already_seen": "full",
+   "at": 34.0,
+   "by": "A3",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A4",
+   "via": "F6"
+  },
+  {
+   "already_seen": "full",
+   "at": 34.0,
+   "by": "A3",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A4",
+   "via": "F5"
+  },
+  {
+   "already_seen": "full",
+   "at": 34.0,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A4",
+   "via": "R:mechanism"
+  },
+  {
+   "already_seen": "full",
+   "at": 38.1,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A3",
+   "via": "R:mechanism"
+  },
+  {
+   "already_seen": "listed",
+   "at": 38.1,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A4",
+   "source": "X2",
+   "to": "A3",
+   "via": "R:mechanism"
+  },
+  {
+   "already_seen": "full",
+   "at": 41.8,
+   "by": "A3",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A1",
+   "via": "F6"
+  },
+  {
+   "already_seen": "full",
+   "at": 41.8,
+   "by": "A3",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A1",
+   "via": "F5"
+  },
+  {
+   "already_seen": "full",
+   "at": 52.3,
+   "by": "A1",
+   "level": "listed",
+   "origin": "A2",
+   "source": "X1",
+   "to": "A4",
+   "via": "R:evidence"
+  }
+ ],
+ "undelivered": [
+  {
+   "agent": "A2",
+   "object": "X6",
+   "reason": "this experiment finished"
+  },
+  {
+   "agent": "A5",
+   "object": "X5",
+   "reason": "this experiment finished"
+  },
+  {
+   "agent": "A4",
+   "object": "X7",
+   "reason": "this experiment finished"
+  }
+ ]
+}

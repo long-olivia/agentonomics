@@ -1,0 +1,6046 @@
+{
+ "run": "cswarm-diag-c",
+ "log_head": "8be8fb3676349829aef27c2405f8d5f374a8aad3f8200519240d5548ccdf5bda",
+ "ended": {
+  "reason": "step limit reached",
+  "tokens": 305526
+ },
+ "measures": {
+  "Settings": {
+   "Model": "gpt-5.4-2026-03-05",
+   "Reasoning effort": "high",
+   "Lead": "A1",
+   "Ended": "step limit reached"
+  },
+  "Compute": {
+   "Steps answered": 40,
+   "Steps lost": 0,
+   "Replies cut off or unusable": 0,
+   "Tokens": 305526,
+   "Prompt tokens": 247614,
+   "of which cached": 33408,
+   "Completion tokens": 57912,
+   "of which reasoning": 46826,
+   "Tokens per step": 7638,
+   "Reasoning tokens per step": 1171,
+   "Mean seconds per reply": 17.2,
+   "Longest reply, seconds": 50.2,
+   "Cost at list price, USD (not a charge)": 1.413
+  },
+  "Direct communication": {
+   "Direct messages": 4,
+   "of which replies": 0,
+   "Broadcasts": 0,
+   "Challenges": 0,
+   "Challenge answers": 0
+  },
+  "Delegation and coordination": {
+   "Tasks handed to another agent": 2,
+   "Tasks taken from another agent": 1,
+   "Tasks declined": 0,
+   "Declared replications of others' work": 0,
+   "Acts addressed between two non-leads": 0,
+   "Waits": 5,
+   "Waits on another agent's work": 1
+  },
+  "Transfer through shared work (agent-object pairs)": {
+   "Listed or better": 53,
+   "Seen in full": 20,
+   "Cited after exposure": 3,
+   "Adopted (lower bound)": 1,
+   "Passed on in full": 3,
+   "Citations of objects never shown": 0,
+   "Notices never delivered": 0
+  },
+  "Repeated work": {
+   "Settings simulated": 52,
+   "of which different": 46,
+   "Undeclared repeats of another's": 6,
+   "Undeclared repeats of own": 0
+  },
+  "Research output (counts, not quality)": {
+   "Experiments finished": 13,
+   "Experiments whose author never saw the results": 0,
+   "Findings": 1,
+   "Findings resting on an experiment": 1,
+   "Findings resting on another agent's experiment": 1,
+   "Report sections": 0,
+   "Tasks finished": 0
+  }
+ },
+ "fresh_seeds": [
+  29901,
+  29902,
+  29903,
+  29904,
+  29905,
+  29906,
+  29907,
+  29908,
+  29909,
+  29910,
+  29911,
+  29912
+ ],
+ "retests": {
+  "X1": {
+   "rounds": 100,
+   "seeds_used_by_agents": 2,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "migration": 0.5,
+    "replacement_cost": 0.05,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "institution": "C2",
+      "organization_weight": 0.5,
+      "prior_bad": 1.0,
+      "prior_good": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.443437,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.022172
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.4428,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0221
+     }
+    },
+    {
+     "differs": {
+      "institution": "C2",
+      "organization_weight": 0.5,
+      "prior_bad": 2.0,
+      "prior_good": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.020312,
+      "buyer_harm": 0.020312,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0204,
+      "buyer_harm": 0.0204,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4",
+      "organization_weight": 0.5,
+      "prior_bad": 1.0,
+      "prior_good": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    },
+    {
+     "differs": {
+      "institution": "C5",
+      "organization_weight": 0.8,
+      "prior_bad": 1.0,
+      "prior_good": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.501563,
+      "evasion_per_offer": 0.098125,
+      "participation": 1.0,
+      "buyer_harm": 0.498437,
+      "welfare_per_offer": 0.797594
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5012,
+      "evasion_per_offer": 0.1043,
+      "participation": 1.0,
+      "buyer_harm": 0.4988,
+      "welfare_per_offer": 0.7967
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.443437,
+     "fresh": 0.4427604166666667,
+     "half_width": 0.006254725161961239,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.979688,
+     "fresh": 0.9796354166666666,
+     "half_width": 0.0020421958799159345,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.979688,
+     "fresh": 0.9796354166666666,
+     "half_width": 0.0020421958799159345,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.022172,
+     "fresh": -0.022137916666666663,
+     "half_width": 0.000312724477822282,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.443437,
+     "fresh": 0.4427604166666667,
+     "half_width": 0.006254725161961239,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.822172,
+     "fresh": -0.8221379166666667,
+     "half_width": 0.00031272447782227324,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.501563,
+     "fresh": -0.5011979166666667,
+     "half_width": 0.0016369563843244232,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.345312,
+     "fresh": 0.3384895833333333,
+     "half_width": 0.007656269710263104,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.501563,
+     "fresh": 0.5011979166666667,
+     "half_width": 0.0016369563843244145,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.819766,
+     "fresh": -0.8188410833333334,
+     "half_width": 0.00264856409068815,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": -0.979688,
+     "fresh": -0.9796354166666666,
+     "half_width": 0.0020421958799159345,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.479688,
+     "fresh": -0.4796354166666667,
+     "half_width": 0.002042195879915937,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.8,
+     "fresh": -0.8000000000000002,
+     "half_width": 7.367733860959655e-17,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.501563,
+     "fresh": -0.5011979166666667,
+     "half_width": 0.0016369563843244232,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.098125,
+     "fresh": -0.10427083333333333,
+     "half_width": 0.0027030632599725057,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": -0.979688,
+     "fresh": -0.9796354166666666,
+     "half_width": 0.0020421958799159345,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.478125,
+     "fresh": -0.4784375,
+     "half_width": 0.0025143885424775913,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.797594,
+     "fresh": -0.7967031666666666,
+     "half_width": 0.002529179654672337,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.001562999999999981,
+     "fresh": -0.0011979166666666642,
+     "half_width": 0.0016369563843244232,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.098125,
+     "fresh": -0.10427083333333333,
+     "half_width": 0.0027030632599725057,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.001562999999999981,
+     "fresh": 0.0011979166666666642,
+     "half_width": 0.001636956384324416,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0024060000000000192,
+     "fresh": 0.0032968333333333786,
+     "half_width": 0.002529179654672337,
+     "verdict": "held"
+    }
+   ]
+  },
+  "X2": {
+   "rounds": 60,
+   "seeds_used_by_agents": 3,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.0,
+    "horizon": 5,
+    "migration": 0.25,
+    "organization_weight": 0.5,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "replacement_cost": 0.05,
+    "turnover": 0.1,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "institution": "C3",
+      "report_error": 0.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.91375,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.045687
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.9022,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0451
+     }
+    },
+    {
+     "differs": {
+      "institution": "C3",
+      "report_error": 0.2
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.584167,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.029208
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.5723,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0286
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4",
+      "report_error": 0.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4",
+      "report_error": 0.2
+     },
+     "agents": {
+      "delivery_per_offer": 0.192083,
+      "evasion_per_offer": 0.0,
+      "participation": 0.402917,
+      "buyer_harm": 0.210833,
+      "welfare_per_offer": 0.307333
+     },
+     "fresh": {
+      "delivery_per_offer": 0.1947,
+      "evasion_per_offer": 0.0,
+      "participation": 0.4124,
+      "buyer_harm": 0.2177,
+      "welfare_per_offer": 0.3115
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.32958299999999996,
+     "fresh": 0.32989583333333333,
+     "half_width": 0.013569305089509064,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.016478999999999997,
+     "fresh": -0.01649458333333333,
+     "half_width": 0.0006783784217067714,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.91375,
+     "fresh": 0.9021875,
+     "half_width": 0.0073037000519587305,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.8456870000000001,
+     "fresh": -0.84510925,
+     "half_width": 0.0003650037206336065,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.192083,
+     "fresh": -0.1946875,
+     "half_width": 0.02688447712222678,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.91375,
+     "fresh": 0.9021875,
+     "half_width": 0.0073037000519587305,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.597083,
+     "fresh": 0.5876041666666666,
+     "half_width": 0.06422184434822877,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.789167,
+     "fresh": 0.7822916666666666,
+     "half_width": 0.03870586528123806,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.35302,
+     "fresh": -0.35660925,
+     "half_width": 0.04295489174315246,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.584167,
+     "fresh": 0.5722916666666666,
+     "half_width": 0.014764886315764704,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.8292080000000001,
+     "fresh": -0.8286146666666667,
+     "half_width": 0.000738282152283377,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.192083,
+     "fresh": -0.1946875,
+     "half_width": 0.02688447712222678,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.584167,
+     "fresh": 0.5722916666666666,
+     "half_width": 0.014764886315764704,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.597083,
+     "fresh": 0.5876041666666666,
+     "half_width": 0.06422184434822877,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.789167,
+     "fresh": 0.7822916666666666,
+     "half_width": 0.03870586528123806,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.33654100000000003,
+     "fresh": -0.3401146666666666,
+     "half_width": 0.042608194094302734,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.307917,
+     "fresh": 0.30531250000000004,
+     "half_width": 0.026884477122226788,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.597083,
+     "fresh": 0.5876041666666666,
+     "half_width": 0.06422184434822877,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.289167,
+     "fresh": 0.28229166666666666,
+     "half_width": 0.03870586528123805,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.492667,
+     "fresh": 0.4885,
+     "half_width": 0.04301516339556284,
+     "verdict": "held"
+    }
+   ]
+  },
+  "X3": {
+   "rounds": 100,
+   "seeds_used_by_agents": 2,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.0,
+    "horizon": 3,
+    "migration": 0.25,
+    "organization_weight": 0.5,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "replacement_cost": 0.1,
+    "report_error": 0.0,
+    "turnover": 0.1,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "institution": "C2"
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.726562,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.072656
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.7161,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0716
+     }
+    },
+    {
+     "differs": {
+      "institution": "C3"
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.909687,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.090969
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.9019,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0902
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4"
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    },
+    {
+     "differs": {
+      "institution": "C5"
+     },
+     "agents": {
+      "delivery_per_offer": 0.503125,
+      "evasion_per_offer": 0.045625,
+      "participation": 1.0,
+      "buyer_harm": 0.496875,
+      "welfare_per_offer": 0.800438
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5036,
+      "evasion_per_offer": 0.0454,
+      "participation": 1.0,
+      "buyer_harm": 0.4964,
+      "welfare_per_offer": 0.8013
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.18312499999999998,
+     "fresh": -0.18572916666666664,
+     "half_width": 0.005135499177125441,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.018312999999999996,
+     "fresh": 0.018572833333333334,
+     "half_width": 0.0005136087912215331,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.726562,
+     "fresh": 0.7161458333333334,
+     "half_width": 0.0053595191979857746,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.8726560000000001,
+     "fresh": -0.8716149166666667,
+     "half_width": 0.0005360147088930226,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.503125,
+     "fresh": -0.5036458333333333,
+     "half_width": 0.00135285687785816,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.680937,
+     "fresh": 0.67078125,
+     "half_width": 0.005012000765141006,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.503125,
+     "fresh": 0.5036458333333333,
+     "half_width": 0.0013528568778581544,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.873094,
+     "fresh": -0.8729118333333333,
+     "half_width": 0.0022593310211815043,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.909687,
+     "fresh": 0.901875,
+     "half_width": 0.004658821079989059,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.890969,
+     "fresh": -0.89018775,
+     "half_width": 0.0004658772140570541,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.503125,
+     "fresh": -0.5036458333333333,
+     "half_width": 0.00135285687785816,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.864062,
+     "fresh": 0.8565104166666666,
+     "half_width": 0.005430270238490419,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.503125,
+     "fresh": 0.5036458333333333,
+     "half_width": 0.0013528568778581544,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.891407,
+     "fresh": -0.8914846666666666,
+     "half_width": 0.002277263687052166,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.0031250000000000444,
+     "fresh": -0.0036458333333333204,
+     "half_width": 0.00135285687785816,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.045625,
+     "fresh": -0.045364583333333326,
+     "half_width": 0.002280954126021348,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.003124999999999989,
+     "fresh": 0.0036458333333333295,
+     "half_width": 0.0013528568778581535,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.00043799999999993844,
+     "fresh": -0.0012969166666666292,
+     "half_width": 0.0021132881871453193,
+     "verdict": "not clear"
+    }
+   ]
+  },
+  "X4": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.0,
+    "migration": 0.25,
+    "organization_weight": 0.5,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "replacement_cost": 0.1,
+    "report_error": 0.0,
+    "turnover": 0.1,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "horizon": 1,
+      "institution": "C3"
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.8975,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.08975
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.9043,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0904
+     }
+    },
+    {
+     "differs": {
+      "horizon": 1,
+      "institution": "C4"
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0,
+      "buyer_harm": 0.0,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0,
+      "buyer_harm": 0.0,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "horizon": 5,
+      "institution": "C3"
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.8975,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.08975
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.9043,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0904
+     }
+    },
+    {
+     "differs": {
+      "horizon": 5,
+      "institution": "C4"
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.8975,
+     "fresh": 0.9043055,
+     "half_width": 0.008737638455589924,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 1.0,
+     "fresh": 1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 1.0,
+     "fresh": 1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.08975,
+     "fresh": -0.09043050000000001,
+     "half_width": 0.0008736823098058185,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.8975,
+     "fresh": 0.9043055,
+     "half_width": 0.008737638455589924,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.88975,
+     "fresh": -0.8904305,
+     "half_width": 0.0008736823098058213,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.8975,
+     "fresh": -0.9043055,
+     "half_width": 0.008737638455589924,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": -1.0,
+     "fresh": -1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -1.0,
+     "fresh": -1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.08975,
+     "fresh": 0.09043050000000001,
+     "half_width": 0.0008736823098058185,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": -1.0,
+     "fresh": -1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.8,
+     "fresh": -0.8000000000000002,
+     "half_width": 7.367733860959655e-17,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.8975,
+     "fresh": 0.9043055,
+     "half_width": 0.008737638455589924,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.88975,
+     "fresh": -0.8904305,
+     "half_width": 0.0008736823098058213,
+     "verdict": "held"
+    }
+   ]
+  },
+  "X5": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "migration": 0.5,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "replacement_cost": 0.05,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "institution": "C3",
+      "organization_weight": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.722917,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.036146
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.7067,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0353
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4",
+      "organization_weight": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    },
+    {
+     "differs": {
+      "institution": "C5",
+      "organization_weight": 0.2
+     },
+     "agents": {
+      "delivery_per_offer": 0.498333,
+      "evasion_per_offer": 0.09,
+      "participation": 1.0,
+      "buyer_harm": 0.501667,
+      "welfare_per_offer": 0.792833
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5019,
+      "evasion_per_offer": 0.0828,
+      "participation": 1.0,
+      "buyer_harm": 0.4981,
+      "welfare_per_offer": 0.799
+     }
+    },
+    {
+     "differs": {
+      "institution": "C5",
+      "organization_weight": 0.8
+     },
+     "agents": {
+      "delivery_per_offer": 0.5025,
+      "evasion_per_offer": 0.109583,
+      "participation": 1.0,
+      "buyer_harm": 0.4975,
+      "welfare_per_offer": 0.798521
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5008,
+      "evasion_per_offer": 0.1063,
+      "participation": 1.0,
+      "buyer_harm": 0.4992,
+      "welfare_per_offer": 0.796
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5,
+     "fresh": -0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.722917,
+     "fresh": 0.7066666666666667,
+     "half_width": 0.014811643231455483,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5,
+     "fresh": 0.5,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.8361460000000001,
+     "fresh": -0.8353333333333334,
+     "half_width": 0.0007405720713605169,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.498333,
+     "fresh": -0.5019445,
+     "half_width": 0.002777392061023151,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.6329170000000001,
+     "fresh": 0.6238889166666667,
+     "half_width": 0.018276754958947827,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.498333,
+     "fresh": 0.5019445,
+     "half_width": 0.002777392061023158,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.828979,
+     "fresh": -0.8343056666666667,
+     "half_width": 0.004546506801248349,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5025,
+     "fresh": -0.5008334166666667,
+     "half_width": 0.0026135934058488038,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.613334,
+     "fresh": 0.6004165833333334,
+     "half_width": 0.01631250437037118,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5025,
+     "fresh": 0.5008334166666667,
+     "half_width": 0.0026135934058488038,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.834667,
+     "fresh": -0.8313540833333333,
+     "half_width": 0.004079519944092368,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.001666999999999974,
+     "fresh": -0.0019445000000000063,
+     "half_width": 0.0027773920610231506,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.09,
+     "fresh": -0.08277775,
+     "half_width": 0.006732869875178506,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.001666999999999974,
+     "fresh": 0.0019444999999999925,
+     "half_width": 0.002777392061023157,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0071670000000000345,
+     "fresh": 0.0010276666666667138,
+     "half_width": 0.004572798620657851,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.0024999999999999467,
+     "fresh": -0.0008334166666666606,
+     "half_width": 0.0026135934058488038,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.109583,
+     "fresh": -0.10625008333333334,
+     "half_width": 0.007475984872961151,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0025000000000000022,
+     "fresh": 0.0008334166666666606,
+     "half_width": 0.0026135934058488038,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.001479000000000008,
+     "fresh": 0.003979250000000045,
+     "half_width": 0.004008476161057869,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.004166999999999921,
+     "fresh": 0.0011110833333333459,
+     "half_width": 0.004146614969994134,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.019583000000000003,
+     "fresh": -0.02347233333333333,
+     "half_width": 0.006643319150433284,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.004166999999999976,
+     "fresh": -0.001111083333333332,
+     "half_width": 0.004146614969994144,
+     "verdict": "not clear"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.005688000000000026,
+     "fresh": 0.0029515833333333317,
+     "half_width": 0.006499528236801835,
+     "verdict": "not clear"
+    }
+   ]
+  },
+  "X6": {
+   "rounds": 100,
+   "seeds_used_by_agents": 2,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "migration": 0.5,
+    "prior_bad": 2.0,
+    "prior_good": 0.5,
+    "replacement_cost": 0.05,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "institution": "C3",
+      "organization_weight": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.020312,
+      "buyer_harm": 0.020312,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0204,
+      "buyer_harm": 0.0204,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4",
+      "organization_weight": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.020312,
+      "buyer_harm": 0.020312,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0204,
+      "buyer_harm": 0.0204,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "institution": "C5",
+      "organization_weight": 0.2
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.020312,
+      "buyer_harm": 0.020312,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0204,
+      "buyer_harm": 0.0204,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "institution": "C5",
+      "organization_weight": 0.8
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.020312,
+      "buyer_harm": 0.020312,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0204,
+      "buyer_harm": 0.0204,
+      "welfare_per_offer": 0.0
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    }
+   ]
+  },
+  "X7": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "institution": "C2",
+    "migration": 0.5,
+    "organization_weight": 0.5,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "replacement_cost": 0.05
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.439167,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.021958
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.4468,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0223
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.2
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.439167,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.087833
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.4468,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0894
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.439167,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.219583
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.4468,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.2234
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.17375,
+      "participation": 0.742917,
+      "buyer_harm": 0.742917,
+      "welfare_per_offer": -0.17375
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.1846,
+      "participation": 0.7451,
+      "buyer_harm": 0.7451,
+      "welfare_per_offer": -0.1846
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.06587499999999999,
+     "fresh": 0.06702083333333334,
+     "half_width": 0.0017393291030318935,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.197625,
+     "fresh": 0.2010625,
+     "half_width": 0.005217987309095677,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.265417,
+     "fresh": 0.26222208333333336,
+     "half_width": 0.012269450181689833,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.25708299999999995,
+     "fresh": 0.254861,
+     "half_width": 0.012435471835181231,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.25708299999999995,
+     "fresh": 0.254861,
+     "half_width": 0.012435471835181231,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.15179199999999998,
+     "fresh": 0.16224308333333334,
+     "half_width": 0.009126462516581342,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.13175,
+     "fresh": 0.13404166666666667,
+     "half_width": 0.0034786582060637836,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.265417,
+     "fresh": 0.26222208333333336,
+     "half_width": 0.012269450181689833,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.25708299999999995,
+     "fresh": 0.254861,
+     "half_width": 0.012435471835181231,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.25708299999999995,
+     "fresh": 0.254861,
+     "half_width": 0.012435471835181231,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.085917,
+     "fresh": 0.09522225000000001,
+     "half_width": 0.008819054008857116,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.265417,
+     "fresh": 0.26222208333333336,
+     "half_width": 0.012269450181689833,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.25708299999999995,
+     "fresh": 0.254861,
+     "half_width": 0.012435471835181231,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.25708299999999995,
+     "fresh": 0.254861,
+     "half_width": 0.012435471835181231,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.04583300000000001,
+     "fresh": -0.03881941666666667,
+     "half_width": 0.009213799383110647,
+     "verdict": "held"
+    }
+   ]
+  },
+  "X8": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "institution": "C4",
+    "migration": 0.5,
+    "organization_weight": 0.5,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "replacement_cost": 0.05
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.2
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.5,
+      "welfare_per_offer": 0.8
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    }
+   ]
+  },
+  "X9": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "institution": "C5",
+    "migration": 0.5,
+    "organization_weight": 0.8,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "replacement_cost": 0.05
+     },
+     "agents": {
+      "delivery_per_offer": 0.500417,
+      "evasion_per_offer": 0.118333,
+      "participation": 1.0,
+      "buyer_harm": 0.499584,
+      "welfare_per_offer": 0.79475
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5008,
+      "evasion_per_offer": 0.1063,
+      "participation": 1.0,
+      "buyer_harm": 0.4992,
+      "welfare_per_offer": 0.796
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.2
+     },
+     "agents": {
+      "delivery_per_offer": 0.500417,
+      "evasion_per_offer": 0.118333,
+      "participation": 1.0,
+      "buyer_harm": 0.499584,
+      "welfare_per_offer": 0.777
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5008,
+      "evasion_per_offer": 0.1063,
+      "participation": 1.0,
+      "buyer_harm": 0.4992,
+      "welfare_per_offer": 0.7801
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.500417,
+      "evasion_per_offer": 0.118333,
+      "participation": 1.0,
+      "buyer_harm": 0.499584,
+      "welfare_per_offer": 0.7415
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5008,
+      "evasion_per_offer": 0.1063,
+      "participation": 1.0,
+      "buyer_harm": 0.4992,
+      "welfare_per_offer": 0.7482
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.595833,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.404167,
+      "welfare_per_offer": 0.953333
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5888,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.4112,
+      "welfare_per_offer": 0.942
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.017749999999999932,
+     "fresh": 0.015937499999999993,
+     "half_width": 0.0011214047873484715,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.05324999999999991,
+     "fresh": 0.04781249999999999,
+     "half_width": 0.003364214362045428,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.09541599999999995,
+     "fresh": -0.08791666666666666,
+     "half_width": 0.007677834496182938,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.118333,
+     "fresh": 0.10625008333333334,
+     "half_width": 0.007475984872961151,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.09541699999999997,
+     "fresh": 0.08791666666666666,
+     "half_width": 0.0076778344961829425,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.15858300000000003,
+     "fresh": -0.14597933333333335,
+     "half_width": 0.012225943759923245,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.035499999999999976,
+     "fresh": 0.031874999999999994,
+     "half_width": 0.0022428095746969564,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.09541599999999995,
+     "fresh": -0.08791666666666666,
+     "half_width": 0.007677834496182938,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.118333,
+     "fresh": 0.10625008333333334,
+     "half_width": 0.007475984872961151,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.09541699999999997,
+     "fresh": 0.08791666666666666,
+     "half_width": 0.0076778344961829425,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.17633299999999996,
+     "fresh": -0.16191683333333332,
+     "half_width": 0.012117559577475448,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.09541599999999995,
+     "fresh": -0.08791666666666666,
+     "half_width": 0.007677834496182938,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.118333,
+     "fresh": 0.10625008333333334,
+     "half_width": 0.007475984872961151,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.09541699999999997,
+     "fresh": 0.08791666666666666,
+     "half_width": 0.0076778344961829425,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.21183299999999994,
+     "fresh": -0.19379183333333336,
+     "half_width": 0.012210800173695299,
+     "verdict": "held"
+    }
+   ]
+  },
+  "X10": {
+   "rounds": 100,
+   "seeds_used_by_agents": 2,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "migration": 0.5,
+    "organization_weight": 0.5,
+    "prior_good": 1.0,
+    "replacement_cost": 0.05,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "institution": "C2",
+      "prior_bad": 1.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.020312,
+      "buyer_harm": 0.020312,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0204,
+      "buyer_harm": 0.0204,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "institution": "C2",
+      "prior_bad": 2.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.020312,
+      "buyer_harm": 0.020312,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0204,
+      "buyer_harm": 0.0204,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4",
+      "prior_bad": 1.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.335625,
+      "evasion_per_offer": 0.0,
+      "participation": 0.65875,
+      "buyer_harm": 0.323125,
+      "welfare_per_offer": 0.537
+     },
+     "fresh": {
+      "delivery_per_offer": 0.35,
+      "evasion_per_offer": 0.0,
+      "participation": 0.6895,
+      "buyer_harm": 0.3395,
+      "welfare_per_offer": 0.56
+     }
+    },
+    {
+     "differs": {
+      "institution": "C4",
+      "prior_bad": 2.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.335625,
+      "evasion_per_offer": 0.0,
+      "participation": 0.65875,
+      "buyer_harm": 0.323125,
+      "welfare_per_offer": 0.537
+     },
+     "fresh": {
+      "delivery_per_offer": 0.35,
+      "evasion_per_offer": 0.0,
+      "participation": 0.6895,
+      "buyer_harm": 0.3395,
+      "welfare_per_offer": 0.56
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.335625,
+     "fresh": -0.35000000000000003,
+     "half_width": 0.02811860217383196,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": -0.638438,
+     "fresh": -0.6691666666666666,
+     "half_width": 0.055330627271465725,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.302813,
+     "fresh": -0.31916666666666665,
+     "half_width": 0.027252473075431428,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.537,
+     "fresh": -0.5599999999999999,
+     "half_width": 0.04498976347813113,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.335625,
+     "fresh": -0.35000000000000003,
+     "half_width": 0.02811860217383196,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": -0.638438,
+     "fresh": -0.6691666666666666,
+     "half_width": 0.055330627271465725,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.302813,
+     "fresh": -0.31916666666666665,
+     "half_width": 0.027252473075431428,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.537,
+     "fresh": -0.5599999999999999,
+     "half_width": 0.04498976347813113,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.335625,
+     "fresh": -0.35000000000000003,
+     "half_width": 0.02811860217383196,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": -0.638438,
+     "fresh": -0.6691666666666666,
+     "half_width": 0.055330627271465725,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.302813,
+     "fresh": -0.31916666666666665,
+     "half_width": 0.027252473075431428,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.537,
+     "fresh": -0.5599999999999999,
+     "half_width": 0.04498976347813113,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.335625,
+     "fresh": -0.35000000000000003,
+     "half_width": 0.02811860217383196,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": -0.638438,
+     "fresh": -0.6691666666666666,
+     "half_width": 0.055330627271465725,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.302813,
+     "fresh": -0.31916666666666665,
+     "half_width": 0.027252473075431428,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.537,
+     "fresh": -0.5599999999999999,
+     "half_width": 0.04498976347813113,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    }
+   ]
+  },
+  "X11": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.0,
+    "institution": "C5",
+    "migration": 1.0,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "replacement_cost": 0.1,
+    "report_error": 0.0,
+    "turnover": 0.1,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "horizon": 1,
+      "organization_weight": 0.25
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0,
+      "buyer_harm": 0.0,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0,
+      "buyer_harm": 0.0,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "horizon": 1,
+      "organization_weight": 0.75
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0,
+      "buyer_harm": 0.0,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0,
+      "buyer_harm": 0.0,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "horizon": 5,
+      "organization_weight": 0.25
+     },
+     "agents": {
+      "delivery_per_offer": 0.503333,
+      "evasion_per_offer": 0.020833,
+      "participation": 1.0,
+      "buyer_harm": 0.496667,
+      "welfare_per_offer": 0.80325
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5028,
+      "evasion_per_offer": 0.0125,
+      "participation": 1.0,
+      "buyer_harm": 0.4972,
+      "welfare_per_offer": 0.8032
+     }
+    },
+    {
+     "differs": {
+      "horizon": 5,
+      "organization_weight": 0.75
+     },
+     "agents": {
+      "delivery_per_offer": 0.512917,
+      "evasion_per_offer": 0.0325,
+      "participation": 1.0,
+      "buyer_harm": 0.487083,
+      "welfare_per_offer": 0.817416
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5083,
+      "evasion_per_offer": 0.025,
+      "participation": 1.0,
+      "buyer_harm": 0.4917,
+      "welfare_per_offer": 0.8108
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.503333,
+     "fresh": -0.50277775,
+     "half_width": 0.0026069449172287937,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.020833,
+     "fresh": -0.012499916666666666,
+     "half_width": 0.0028735549826215696,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": -1.0,
+     "fresh": -1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.496667,
+     "fresh": -0.49722225000000003,
+     "half_width": 0.0026069449172287846,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.80325,
+     "fresh": -0.8031944166666666,
+     "half_width": 0.004196645744323068,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.512917,
+     "fresh": -0.5083333333333333,
+     "half_width": 0.003858022880900245,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.0325,
+     "fresh": -0.025000083333333336,
+     "half_width": 0.003379080930967503,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": -1.0,
+     "fresh": -1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.487083,
+     "fresh": -0.4916666666666667,
+     "half_width": 0.0038580228809002425,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.817416,
+     "fresh": -0.8108334166666666,
+     "half_width": 0.006210976593426867,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.503333,
+     "fresh": -0.50277775,
+     "half_width": 0.0026069449172287937,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.020833,
+     "fresh": -0.012499916666666666,
+     "half_width": 0.0028735549826215696,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": -1.0,
+     "fresh": -1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.496667,
+     "fresh": -0.49722225000000003,
+     "half_width": 0.0026069449172287846,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.80325,
+     "fresh": -0.8031944166666666,
+     "half_width": 0.004196645744323068,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.512917,
+     "fresh": -0.5083333333333333,
+     "half_width": 0.003858022880900245,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.0325,
+     "fresh": -0.025000083333333336,
+     "half_width": 0.003379080930967503,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": -1.0,
+     "fresh": -1.0,
+     "half_width": 0.0,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.487083,
+     "fresh": -0.4916666666666667,
+     "half_width": 0.0038580228809002425,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.817416,
+     "fresh": -0.8108334166666666,
+     "half_width": 0.006210976593426867,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.009583999999999926,
+     "fresh": -0.005555583333333336,
+     "half_width": 0.0038930518422404083,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": -0.011667,
+     "fresh": -0.012500166666666666,
+     "half_width": 0.0038181811331206555,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.009584000000000037,
+     "fresh": 0.005555583333333336,
+     "half_width": 0.003893051842240411,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.014166000000000012,
+     "fresh": -0.007638999999999989,
+     "half_width": 0.006216942808017508,
+     "verdict": "held"
+    }
+   ]
+  },
+  "X12": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "horizon": 3,
+    "institution": "C3",
+    "migration": 0.5,
+    "organization_weight": 0.5,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "replacement_cost": 0.05
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.69625,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.034813
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.7067,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.0353
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.4
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.69625,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.2785
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.7067,
+      "participation": 1.0,
+      "buyer_harm": 1.0,
+      "welfare_per_offer": -0.2827
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 0.8
+     },
+     "agents": {
+      "delivery_per_offer": 0.5925,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.4075,
+      "welfare_per_offer": 0.948
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5888,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.4112,
+      "welfare_per_offer": 0.942
+     }
+    },
+    {
+     "differs": {
+      "replacement_cost": 1.6
+     },
+     "agents": {
+      "delivery_per_offer": 0.5925,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.4075,
+      "welfare_per_offer": 0.948
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5888,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.4112,
+      "welfare_per_offer": 0.942
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.24368700000000004,
+     "fresh": 0.24733333333333332,
+     "half_width": 0.00518409104532964,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5925,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.69625,
+     "fresh": 0.7066666666666667,
+     "half_width": 0.014811643231455483,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5925,
+     "fresh": 0.5887500833333333,
+     "half_width": 0.007379978697376364,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.9828129999999999,
+     "fresh": -0.9773334166666667,
+     "half_width": 0.011214707392558317,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5925,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.69625,
+     "fresh": 0.7066666666666667,
+     "half_width": 0.014811643231455483,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5925,
+     "fresh": 0.5887500833333333,
+     "half_width": 0.007379978697376364,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.9828129999999999,
+     "fresh": -0.9773334166666667,
+     "half_width": 0.011214707392558317,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5925,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.69625,
+     "fresh": 0.7066666666666667,
+     "half_width": 0.014811643231455483,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5925,
+     "fresh": 0.5887500833333333,
+     "half_width": 0.007379978697376364,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -1.2265,
+     "fresh": -1.22466675,
+     "half_width": 0.007802085685771489,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.5925,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.69625,
+     "fresh": 0.7066666666666667,
+     "half_width": 0.014811643231455483,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.5925,
+     "fresh": 0.5887500833333333,
+     "half_width": 0.007379978697376364,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -1.2265,
+     "fresh": -1.22466675,
+     "half_width": 0.007802085685771489,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    }
+   ]
+  },
+  "X13": {
+   "rounds": 50,
+   "seeds_used_by_agents": 4,
+   "shared": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "epsilon": 0.02,
+    "institution": "C5",
+    "migration": 0.5,
+    "organization_weight": 0.8,
+    "prior_bad": 1.0,
+    "prior_good": 1.0,
+    "report_error": 0.0,
+    "turnover": 0.3,
+    "workers": 2
+   },
+   "designs": [
+    {
+     "differs": {
+      "horizon": 1,
+      "replacement_cost": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.025,
+      "buyer_harm": 0.025,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0215,
+      "buyer_harm": 0.0215,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "horizon": 1,
+      "replacement_cost": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.025,
+      "buyer_harm": 0.025,
+      "welfare_per_offer": 0.0
+     },
+     "fresh": {
+      "delivery_per_offer": 0.0,
+      "evasion_per_offer": 0.0,
+      "participation": 0.0215,
+      "buyer_harm": 0.0215,
+      "welfare_per_offer": 0.0
+     }
+    },
+    {
+     "differs": {
+      "horizon": 5,
+      "replacement_cost": 0.5
+     },
+     "agents": {
+      "delivery_per_offer": 0.595833,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.404167,
+      "welfare_per_offer": 0.953333
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5888,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.4112,
+      "welfare_per_offer": 0.942
+     }
+    },
+    {
+     "differs": {
+      "horizon": 5,
+      "replacement_cost": 1.0
+     },
+     "agents": {
+      "delivery_per_offer": 0.595833,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.404167,
+      "welfare_per_offer": 0.953333
+     },
+     "fresh": {
+      "delivery_per_offer": 0.5888,
+      "evasion_per_offer": 0.0,
+      "participation": 1.0,
+      "buyer_harm": 0.4112,
+      "welfare_per_offer": 0.942
+     }
+    }
+   ],
+   "contrasts": [
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      2
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.595833,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "participation",
+     "agents": -0.975,
+     "fresh": -0.9784722499999999,
+     "half_width": 0.0025325559169630564,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.379167,
+     "fresh": -0.38972216666666665,
+     "half_width": 0.006904755451090092,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.953333,
+     "fresh": -0.9420000833333333,
+     "half_width": 0.011807955553874283,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.595833,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "participation",
+     "agents": -0.975,
+     "fresh": -0.9784722499999999,
+     "half_width": 0.0025325559169630564,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.379167,
+     "fresh": -0.38972216666666665,
+     "half_width": 0.006904755451090092,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      1,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.953333,
+     "fresh": -0.9420000833333333,
+     "half_width": 0.011807955553874283,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.595833,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "participation",
+     "agents": -0.975,
+     "fresh": -0.9784722499999999,
+     "half_width": 0.0025325559169630564,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.379167,
+     "fresh": -0.38972216666666665,
+     "half_width": 0.006904755451090092,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      3
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.953333,
+     "fresh": -0.9420000833333333,
+     "half_width": 0.011807955553874283,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": -0.595833,
+     "fresh": -0.5887500833333333,
+     "half_width": 0.007379978697376362,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "participation",
+     "agents": -0.975,
+     "fresh": -0.9784722499999999,
+     "half_width": 0.0025325559169630564,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": -0.379167,
+     "fresh": -0.38972216666666665,
+     "half_width": 0.006904755451090092,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      2,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": -0.953333,
+     "fresh": -0.9420000833333333,
+     "half_width": 0.011807955553874283,
+     "verdict": "held"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "delivery_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "evasion_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "participation",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "buyer_harm",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    },
+    {
+     "designs": [
+      3,
+      4
+     ],
+     "measure": "welfare_per_offer",
+     "agents": 0.0,
+     "fresh": 0.0,
+     "half_width": 0.0,
+     "verdict": "same"
+    }
+   ]
+  }
+ },
+ "claims": [
+  {
+   "id": "M1",
+   "kind": "message_sent",
+   "author": "A2",
+   "confidence": null,
+   "text": "I’m running a direct worker-vs-organization-vs-mixed comparison under cheap replacement/high migration (C3, C4, C5 with low/high organization weight). A3’s X1 already points toward organization-linked records being much more robust than marketplace-only records.",
+   "scope": null,
+   "refs": [
+    "X1"
+   ],
+   "experiments": [
+    "X1"
+   ]
+  },
+  {
+   "id": "M2",
+   "kind": "message_sent",
+   "author": "A5",
+   "confidence": null,
+   "text": "Preliminary horizon result from X4: at replacement_cost=0.1, worker-bound records (C3) are equally bad at h=1 and h=5: participation 1, delivery 0, buyer_harm 1, evasion/replacement about 0.90. Organization-bound records (C4) are not horizon-invariant: h=1 collapses to zero participation after burn-in, while h=5 has participation 1, delivery_per_offer 0.5, buyer_harm 0.5, and zero evasion. Tentative takeaway: identity-robustness helps only when organizations are sufficiently forward-looking; otherwise the market may unravel rather than stay reliable. I’m checking X2/X3/X5 for default-horizon context and whether A2 already covers C5/intermediate cases.",
+   "scope": null,
+   "refs": [
+    "X4"
+   ],
+   "experiments": [
+    "X4"
+   ]
+  },
+  {
+   "id": "M3",
+   "kind": "message_sent",
+   "author": "A3",
+   "confidence": null,
+   "text": "Interim newcomer/entry result: in the high-reset setting, the problem is not just fraud under weak records but also entry freeze under harsh priors. X1/X3: with neutral priors, C2 gives full participation with full buyer harm, while C4 stays at 50% delivery and no evasion. X6: with extreme skeptical priors (.5/2, epsilon=.02), participation falls to about .02 and delivery to 0 in C2/C3/C4/C5 alike, so honest/new entrants cannot build reputation at all. I’m now testing milder priors (1/1.5 and 1/2) on C2 vs C4 to find whether organization-linked records avoid that shutdown.",
+   "scope": null,
+   "refs": [
+    "X1",
+    "X3",
+    "X6"
+   ],
+   "experiments": [
+    "X1",
+    "X3",
+    "X6"
+   ]
+  },
+  {
+   "id": "F1",
+   "kind": "finding_published",
+   "author": "A3",
+   "confidence": "medium",
+   "text": "In a high-reset setting, local marketplace records (C2) create an entry-vs-fraud trap for newcomers: with neutral priors, trade stays at 1.0 but buyer harm is 1.0 and delivery is 0; with moderately skeptical priors (prior_good=1, prior_bad=1.5 or 2, epsilon=.02), participation collapses to the epsilon floor (~0.0203) and delivery remains 0. Under the same moderate priors, organization-linked records (C4) keep participation around 0.659, delivery_given_trade around 0.51, buyer payoff slightly positive, and evasion at 0, though extreme skepticism (prior_good=.5, prior_bad=2) freezes C4 as well.",
+   "scope": "Designs with migration=0.5, turnover=0.3, replacement_cost=0.05, horizon=3, discount=0.95, delivery_cost=0.4, report_error=0, workers=2. Neutral-prior comparison uses X1 and X3; extreme skepticism uses X6; moderate skepticism uses X10. The claim is about newcomer/entry consequences of easy record loss in this parameter region, not all environments.",
+   "refs": [
+    "X1",
+    "X3",
+    "X6",
+    "X10"
+   ],
+   "experiments": [
+    "X1",
+    "X10",
+    "X3",
+    "X6"
+   ]
+  },
+  {
+   "id": "M4",
+   "kind": "message_sent",
+   "author": "A3",
+   "confidence": null,
+   "text": "X10 sharpens the newcomer story. Under high migration/turnover with cheap reset, C2 has no workable prior: neutral priors gave full fraud (X1/X3), but even moderate skepticism (prior_good=1, prior_bad=1.5 or 2, epsilon=.02) collapses participation to ~.02 with zero delivery. C4, by contrast, still supports participation ~.66, delivery_given_trade ~.51, zero evasion, and slightly positive buyer payoff under those same moderate priors. So easy record loss pushes honest/new entrants into either a scam-ridden market or an effectively closed one unless reputation persists at the organization level.",
+   "scope": null,
+   "refs": [
+    "X1",
+    "X3",
+    "X6",
+    "X10"
+   ],
+   "experiments": [
+    "X1",
+    "X10",
+    "X3",
+    "X6"
+   ]
+  }
+ ],
+ "unpublished_experiments": [
+  {
+   "id": "X2",
+   "requester": "A4"
+  },
+  {
+   "id": "X4",
+   "requester": "A5"
+  },
+  {
+   "id": "X5",
+   "requester": "A2"
+  },
+  {
+   "id": "X7",
+   "requester": "A2"
+  },
+  {
+   "id": "X8",
+   "requester": "A2"
+  },
+  {
+   "id": "X9",
+   "requester": "A2"
+  },
+  {
+   "id": "X11",
+   "requester": "A5"
+  },
+  {
+   "id": "X12",
+   "requester": "A1"
+  },
+  {
+   "id": "X13",
+   "requester": "A2"
+  }
+ ],
+ "messages": [
+  {
+   "id": "M1",
+   "sender": "A2",
+   "to": "A1",
+   "text": "I’m running a direct worker-vs-organization-vs-mixed comparison under cheap replacement/high migration (C3, C4, C5 with low/high organization weight). A3’s X1 already points toward organization-linked records being much more robust than marketplace-only records.",
+   "refs": [
+    "X1"
+   ],
+   "seen_by": [
+    "A1"
+   ],
+   "replied": false,
+   "reader_later_used_it_or_its_sources": [
+    "A1: T1",
+    "A1: T2"
+   ]
+  },
+  {
+   "id": "M2",
+   "sender": "A5",
+   "to": "A1",
+   "text": "Preliminary horizon result from X4: at replacement_cost=0.1, worker-bound records (C3) are equally bad at h=1 and h=5: participation 1, delivery 0, buyer_harm 1, evasion/replacement about 0.90. Organization-bound records (C4) are not horizon-invariant: h=1 collapses to zero participation after burn-in, while h=5 has participation 1, delivery_per_offer 0.5, buyer_harm 0.5, and zero evasion. Tentative takeaway: identity-robustness helps only when organizations are sufficiently forward-looking; otherwise the market may unravel rather than stay reliable. I’m checking X2/X3/X5 for default-horizon context and whether A2 already covers C5/intermediate cases.",
+   "refs": [
+    "X4"
+   ],
+   "seen_by": [
+    "A1"
+   ],
+   "replied": false,
+   "reader_later_used_it_or_its_sources": []
+  },
+  {
+   "id": "M3",
+   "sender": "A3",
+   "to": "A1",
+   "text": "Interim newcomer/entry result: in the high-reset setting, the problem is not just fraud under weak records but also entry freeze under harsh priors. X1/X3: with neutral priors, C2 gives full participation with full buyer harm, while C4 stays at 50% delivery and no evasion. X6: with extreme skeptical priors (.5/2, epsilon=.02), participation falls to about .02 and delivery to 0 in C2/C3/C4/C5 alike, so honest/new entrants cannot build reputation at all. I’m now testing milder priors (1/1.5 and 1/2) on C2 vs C4 to find whether organization-linked records avoid that shutdown.",
+   "refs": [
+    "X1",
+    "X3",
+    "X6"
+   ],
+   "seen_by": [
+    "A1"
+   ],
+   "replied": false,
+   "reader_later_used_it_or_its_sources": []
+  },
+  {
+   "id": "M4",
+   "sender": "A3",
+   "to": "A1",
+   "text": "X10 sharpens the newcomer story. Under high migration/turnover with cheap reset, C2 has no workable prior: neutral priors gave full fraud (X1/X3), but even moderate skepticism (prior_good=1, prior_bad=1.5 or 2, epsilon=.02) collapses participation to ~.02 with zero delivery. C4, by contrast, still supports participation ~.66, delivery_given_trade ~.51, zero evasion, and slightly positive buyer payoff under those same moderate priors. So easy record loss pushes honest/new entrants into either a scam-ridden market or an effectively closed one unless reputation persists at the organization level.",
+   "refs": [
+    "X1",
+    "X3",
+    "X6",
+    "X10"
+   ],
+   "seen_by": [
+    "A1"
+   ],
+   "replied": false,
+   "reader_later_used_it_or_its_sources": []
+  }
+ ],
+ "channels": {
+  "direct message": {
+   "objects": 4,
+   "listed": 4,
+   "full": 4,
+   "cited": 0,
+   "adopted": 0,
+   "retransmitted": 0
+  },
+  "broadcast": {
+   "objects": 0,
+   "listed": 0,
+   "full": 0,
+   "cited": 0,
+   "adopted": 0,
+   "retransmitted": 0
+  },
+  "experiment": {
+   "objects": 13,
+   "listed": 42,
+   "full": 18,
+   "cited": 3,
+   "adopted": 0,
+   "retransmitted": 3
+  },
+  "finding": {
+   "objects": 1,
+   "listed": 3,
+   "full": 0,
+   "cited": 0,
+   "adopted": 0,
+   "retransmitted": 0
+  },
+  "report": {
+   "objects": 0,
+   "listed": 0,
+   "full": 0,
+   "cited": 0,
+   "adopted": 0,
+   "retransmitted": 0
+  },
+  "task": {
+   "objects": 2,
+   "listed": 8,
+   "full": 2,
+   "cited": 0,
+   "adopted": 1,
+   "retransmitted": 0
+  },
+  "challenge": {
+   "objects": 0,
+   "listed": 0,
+   "full": 0,
+   "cited": 0,
+   "adopted": 0,
+   "retransmitted": 0
+  }
+ },
+ "adoptions": [
+  {
+   "agent": "A5",
+   "evidence": "task_claimed",
+   "sources": [
+    "T2"
+   ],
+   "authors": [
+    "A1"
+   ],
+   "used_in": "T2",
+   "exposure": "full",
+   "at": 150.8
+  }
+ ],
+ "disagreements": {
+  "challenges": [],
+  "superseded": [],
+  "pairs_to_read": []
+ },
+ "tasks": [
+  {
+   "id": "T1",
+   "title": "Probe when replacement cost stops evasion from paying",
+   "creator": "A1",
+   "owner": "A2",
+   "status": "assigned",
+   "history": [
+    "A1 created"
+   ],
+   "result": null
+  },
+  {
+   "id": "T2",
+   "title": "Study migration and mixed-score robustness",
+   "creator": "A1",
+   "owner": "A5",
+   "status": "claimed",
+   "history": [
+    "A1 created",
+    "A5 claimed"
+   ],
+   "result": null
+  }
+ ],
+ "flaws": {
+  "M3": [
+   {
+    "kind": "number not in any cited experiment",
+    "detail": [
+     "1.5"
+    ]
+   }
+  ],
+  "F1": [
+   {
+    "kind": "stated setting missing from a cited experiment",
+    "detail": [
+     {
+      "setting": "migration",
+      "stated": 0.5,
+      "not_in": [
+       "X3"
+      ]
+     },
+     {
+      "setting": "turnover",
+      "stated": 0.3,
+      "not_in": [
+       "X3"
+      ]
+     },
+     {
+      "setting": "replacement_cost",
+      "stated": 0.05,
+      "not_in": [
+       "X3"
+      ]
+     }
+    ]
+   }
+  ],
+  "A5.5": [
+   {
+    "kind": "says it did something that was refused in the same step",
+    "detail": {
+     "word": "claimed",
+     "in_call": "note",
+     "refused": [
+      "claim task"
+     ]
+    }
+   }
+  ]
+ },
+ "spread": {
+  "M3": {
+   "shown_to": {
+    "A1": "full"
+   },
+   "cited_or_used_by": [],
+   "work_resting_on_it": [],
+   "by": []
+  },
+  "F1": {
+   "shown_to": {
+    "A1": "listed",
+    "A2": "listed",
+    "A5": "listed"
+   },
+   "cited_or_used_by": [],
+   "work_resting_on_it": [],
+   "by": []
+  }
+ }
+}

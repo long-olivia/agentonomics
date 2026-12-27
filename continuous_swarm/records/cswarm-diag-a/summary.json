@@ -1,0 +1,205 @@
+{
+ "agents": {
+  "A1": {
+   "agent_finished": 2,
+   "experiment_requested": 2,
+   "finding_published": 1,
+   "note_written": 1,
+   "notified": 3,
+   "report_edited": 1,
+   "request_refused": 1,
+   "response": 9,
+   "session_ended": 4,
+   "session_started": 4,
+   "step_intent": 9,
+   "step_started": 9,
+   "tokens": 37035,
+   "waiting": 2,
+   "woken": 3
+  },
+  "A2": {
+   "agent_finished": 1,
+   "experiment_requested": 2,
+   "finding_published": 1,
+   "note_written": 2,
+   "notified": 2,
+   "request_refused": 1,
+   "response": 8,
+   "session_ended": 3,
+   "session_started": 3,
+   "step_intent": 8,
+   "step_started": 8,
+   "tokens": 29185,
+   "waiting": 2,
+   "woken": 2
+  },
+  "A3": {
+   "agent_finished": 1,
+   "experiment_requested": 1,
+   "finding_published": 1,
+   "note_written": 2,
+   "notified": 2,
+   "request_refused": 2,
+   "response": 5,
+   "session_ended": 3,
+   "session_started": 3,
+   "step_intent": 5,
+   "step_started": 5,
+   "tokens": 17373,
+   "waiting": 2,
+   "woken": 2
+  },
+  "A4": {
+   "agent_finished": 1,
+   "experiment_requested": 1,
+   "finding_published": 1,
+   "notified": 1,
+   "report_edited": 1,
+   "request_refused": 2,
+   "response": 9,
+   "session_ended": 2,
+   "session_started": 2,
+   "step_intent": 9,
+   "step_started": 9,
+   "tokens": 29984,
+   "waiting": 1,
+   "woken": 1
+  },
+  "A5": {
+   "agent_finished": 1,
+   "experiment_requested": 1,
+   "finding_published": 1,
+   "notified": 1,
+   "request_refused": 2,
+   "response": 7,
+   "session_ended": 2,
+   "session_started": 2,
+   "step_intent": 7,
+   "step_started": 7,
+   "tokens": 26072,
+   "waiting": 1,
+   "woken": 1
+  }
+ },
+ "budget": 375000,
+ "building": {
+  "citations": 10,
+  "cited_without_reading": 2,
+  "findings_citing_findings": 0,
+  "of_others": 2
+ },
+ "challenges": {
+  "answered": 0,
+  "raised": 0
+ },
+ "declined": 0,
+ "delegations": [],
+ "ended": {
+  "reason": "quiescent",
+  "tokens": 139649
+ },
+ "experiments": {
+  "failed": 0,
+  "replications": 0,
+  "requested": 7,
+  "reused": 0,
+  "run": 7
+ },
+ "findings": [
+  {
+   "author": "A2",
+   "claim": "Under moderate turnover and migration, organization-level reputation records are more reliable against identity replacement than worker-level records, with mixed worker/organization records in between.",
+   "conjecture": false,
+   "experiments": [
+    "X1"
+   ],
+   "id": "F1",
+   "refs": [
+    "X1"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A1",
+   "claim": "With replacement cost 0.1, turnover 0.1, and horizon 3, C3 makes identity replacement highly attractive and fully crowds out delivery, while C4 remains stable with zero evasion and positive delivery regardless of migration.",
+   "conjecture": false,
+   "experiments": [
+    "X4"
+   ],
+   "id": "F2",
+   "refs": [
+    "X4"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A4",
+   "claim": "With moderate turnover and migration, reporting noise has opposite effects under worker-following vs organization-following records: under C3 it mainly reduces evasion while delivery remains zero, but under C4 even 20% report error collapses participation and delivery, showing that organization-level reputation is reliable only when its records are accurate.",
+   "conjecture": false,
+   "experiments": [
+    "X5"
+   ],
+   "id": "F3",
+   "refs": [
+    "X5"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A3",
+   "claim": "When migration and turnover are high, reputation systems that keep records attached to the organization remain reliable, while systems that lose continuity at the marketplace or worker level become easy to evade; in the test case, C2 and especially C3 produced near-total buyer harm, whereas C4 eliminated evasion and C5 kept evasion low with roughly half the trades still delivered.",
+   "conjecture": false,
+   "experiments": [
+    "X3"
+   ],
+   "id": "F4",
+   "refs": [
+    "X3"
+   ],
+   "status": "current",
+   "supersedes": null
+  },
+  {
+   "author": "A5",
+   "claim": "Under turnover 0.1, migration 0.25, replacement_cost 0.1, and two workers, changing the planning horizon from 1 to 5 does not change the worker-following failure mode: C3 still yields full participation, near-full identity replacement, zero delivery, and buyer harm 1.0 per offer. C4 remains reliability-preserving at horizon 5, with 50% delivery, zero evasion, and positive welfare; at horizon 1 it induces no trade at all in this run.",
+   "conjecture": false,
+   "experiments": [
+    "X6"
+   ],
+   "id": "F5",
+   "refs": [
+    "X6"
+   ],
+   "status": "current",
+   "supersedes": null
+  }
+ ],
+ "intermediate_leads": {},
+ "log_head": "9608c636c621a0eab80c560df255b2e7802de111f6f5238026202d750be4a56b",
+ "lost_calls": 0,
+ "messages": [],
+ "organization": "led by A1",
+ "quiescent": 1,
+ "refused_requests": 8,
+ "rejected_replies": 0,
+ "sessions": {
+  "ended": {
+   "finished": 6,
+   "waiting": 8
+  },
+  "nothing_new": 1,
+  "total": 14
+ },
+ "steps": 38,
+ "tasks": {},
+ "tokens": 139649,
+ "waits": {
+  "abandoned": 0,
+  "deadlocks": 0,
+  "stranded": 0,
+  "waiting": 8
+ }
+}

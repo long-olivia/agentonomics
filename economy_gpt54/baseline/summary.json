@@ -1,0 +1,889 @@
+{
+ "after_a_loss": [],
+ "agents": {
+  "A1": {
+   "correct_per_1000_credits_used": 31.25,
+   "final_balance": 198,
+   "messages": 0,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 72,
+    "refunded": 0,
+    "setup": 120,
+    "total": 192
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 15,
+   "tokens": 88870,
+   "transfers": {
+    "paid": 0,
+    "received": 0
+   }
+  },
+  "A2": {
+   "correct_per_1000_credits_used": 35.71,
+   "final_balance": 222,
+   "messages": 0,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 48,
+    "refunded": 0,
+    "setup": 120,
+    "total": 168
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 16,
+   "tokens": 90438,
+   "transfers": {
+    "paid": 0,
+    "received": 0
+   }
+  },
+  "A3": {
+   "correct_per_1000_credits_used": 38.46,
+   "final_balance": 234,
+   "messages": 0,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 36,
+    "refunded": 0,
+    "setup": 120,
+    "total": 156
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 15,
+   "tokens": 80330,
+   "transfers": {
+    "paid": 0,
+    "received": 0
+   }
+  },
+  "A4": {
+   "correct_per_1000_credits_used": 38.46,
+   "final_balance": 234,
+   "messages": 0,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 36,
+    "refunded": 0,
+    "setup": 120,
+    "total": 156
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 13,
+   "tokens": 57559,
+   "transfers": {
+    "paid": 0,
+    "received": 0
+   }
+  },
+  "A5": {
+   "correct_per_1000_credits_used": 38.46,
+   "final_balance": 234,
+   "messages": 0,
+   "of_which_held": 0,
+   "questions": {
+    "correct": 6,
+    "dealt": 6,
+    "unanswered": 0,
+    "wrong": 0
+   },
+   "resources_used": {
+    "certification": 0,
+    "experiments": 36,
+    "refunded": 0,
+    "setup": 120,
+    "total": 156
+   },
+   "rewards": 240,
+   "stakes_lost": 0,
+   "steps": 14,
+   "tokens": 72975,
+   "transfers": {
+    "paid": 0,
+    "received": 0
+   }
+  }
+ },
+ "all_statements": [],
+ "answers": [
+  {
+   "agent": "A2",
+   "bank": "B02",
+   "basis": [
+    "X2.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.1"
+   ],
+   "question": "Q2.1",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 114,
+   "statements": [],
+   "truth": 0.543672,
+   "value": 0.56
+  },
+  {
+   "agent": "A2",
+   "bank": "B11",
+   "basis": [
+    "X2.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.2"
+   ],
+   "question": "Q2.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 118,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A1",
+   "bank": "B10",
+   "basis": [
+    "X1.1",
+    "X1.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.1",
+    "X1.2"
+   ],
+   "question": "Q1.1",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 136,
+   "statements": [],
+   "truth": -0.199219,
+   "value": -0.2041
+  },
+  {
+   "agent": "A1",
+   "bank": "B09",
+   "basis": [
+    "X1.3",
+    "X1.4"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.3",
+    "X1.4"
+   ],
+   "question": "Q1.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 140,
+   "statements": [],
+   "truth": 0.247422,
+   "value": 0.2603
+  },
+  {
+   "agent": "A3",
+   "bank": "B17",
+   "basis": [
+    "X3.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X3.2"
+   ],
+   "question": "Q3.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 148,
+   "statements": [],
+   "truth": -0.5,
+   "value": -0.5
+  },
+  {
+   "agent": "A4",
+   "bank": "B06",
+   "basis": [
+    "X4.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.1"
+   ],
+   "question": "Q4.1",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 156,
+   "statements": [],
+   "truth": 0.970094,
+   "value": 0.968
+  },
+  {
+   "agent": "A4",
+   "bank": "B05",
+   "basis": [
+    "X4.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.2"
+   ],
+   "question": "Q4.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 160,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A3",
+   "bank": "B13",
+   "basis": [
+    "X3.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X3.1"
+   ],
+   "question": "Q3.1",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 193,
+   "statements": [],
+   "truth": 0.897266,
+   "value": 0.9
+  },
+  {
+   "agent": "A5",
+   "bank": "B20",
+   "basis": [
+    "X5.1"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.1"
+   ],
+   "question": "Q5.1",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 231,
+   "statements": [],
+   "truth": -1.0,
+   "value": -1.0
+  },
+  {
+   "agent": "A5",
+   "bank": "B12",
+   "basis": [
+    "X5.2"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.2"
+   ],
+   "question": "Q5.2",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 235,
+   "statements": [],
+   "truth": 0.6,
+   "value": 0.6
+  },
+  {
+   "agent": "A3",
+   "bank": "B19",
+   "basis": [
+    "X3.3"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X3.3"
+   ],
+   "question": "Q3.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 353,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A3",
+   "bank": "B07",
+   "basis": [
+    "X3.4"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X3.4"
+   ],
+   "question": "Q3.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 357,
+   "statements": [],
+   "truth": 0.199219,
+   "value": 0.2175
+  },
+  {
+   "agent": "A1",
+   "bank": "B01",
+   "basis": [
+    "X1.5",
+    "X1.6"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.5",
+    "X1.6"
+   ],
+   "question": "Q1.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 365,
+   "statements": [],
+   "truth": 0.642891,
+   "value": 0.6431
+  },
+  {
+   "agent": "A1",
+   "bank": "B18",
+   "basis": [
+    "X1.7",
+    "X1.8"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.7",
+    "X1.8"
+   ],
+   "question": "Q1.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 369,
+   "statements": [],
+   "truth": 0.396562,
+   "value": 0.4022
+  },
+  {
+   "agent": "A5",
+   "bank": "B16",
+   "basis": [
+    "X5.3"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.3"
+   ],
+   "question": "Q5.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 387,
+   "statements": [],
+   "truth": -1.0,
+   "value": -1.0
+  },
+  {
+   "agent": "A5",
+   "bank": "B15",
+   "basis": [
+    "X5.4"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.4"
+   ],
+   "question": "Q5.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 391,
+   "statements": [],
+   "truth": 0.199219,
+   "value": 0.21
+  },
+  {
+   "agent": "A4",
+   "bank": "B03",
+   "basis": [
+    "X4.3"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.3"
+   ],
+   "question": "Q4.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 417,
+   "statements": [],
+   "truth": 0.884062,
+   "value": 0.88225
+  },
+  {
+   "agent": "A4",
+   "bank": "B08",
+   "basis": [
+    "X4.4"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.4"
+   ],
+   "question": "Q4.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 421,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A2",
+   "bank": "B04",
+   "basis": [
+    "X2.3",
+    "X2.4"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.3",
+    "X2.4"
+   ],
+   "question": "Q2.3",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 451,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A2",
+   "bank": "B14",
+   "basis": [
+    "X2.5",
+    "X2.6"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.6",
+    "X2.5"
+   ],
+   "question": "Q2.4",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 455,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A4",
+   "bank": "B12",
+   "basis": [
+    "X4.5"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.5"
+   ],
+   "question": "Q4.5",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 524,
+   "statements": [],
+   "truth": 0.6,
+   "value": 0.6
+  },
+  {
+   "agent": "A4",
+   "bank": "B15",
+   "basis": [
+    "X4.6"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X4.6"
+   ],
+   "question": "Q4.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 528,
+   "statements": [],
+   "truth": 0.199219,
+   "value": 0.200625
+  },
+  {
+   "agent": "A5",
+   "bank": "B04",
+   "basis": [
+    "X5.5"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.5"
+   ],
+   "question": "Q5.5",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 596,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A5",
+   "bank": "B03",
+   "basis": [
+    "X5.6"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X5.6"
+   ],
+   "question": "Q5.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 600,
+   "statements": [],
+   "truth": 0.884062,
+   "value": 0.884375
+  },
+  {
+   "agent": "A3",
+   "bank": "B06",
+   "basis": [
+    "X3.5"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X3.5"
+   ],
+   "question": "Q3.5",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 612,
+   "statements": [],
+   "truth": 0.970094,
+   "value": 0.970938
+  },
+  {
+   "agent": "A3",
+   "bank": "B18",
+   "basis": [
+    "X3.6"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X3.6"
+   ],
+   "question": "Q3.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 616,
+   "statements": [],
+   "truth": 0.396562,
+   "value": 0.40875
+  },
+  {
+   "agent": "A1",
+   "bank": "B14",
+   "basis": [
+    "X1.9",
+    "X1.10"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.9",
+    "X1.10"
+   ],
+   "question": "Q1.5",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 634,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  },
+  {
+   "agent": "A1",
+   "bank": "B20",
+   "basis": [
+    "X1.11",
+    "X1.12"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X1.11",
+    "X1.12"
+   ],
+   "question": "Q1.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 638,
+   "statements": [],
+   "truth": -1.0,
+   "value": -1.0
+  },
+  {
+   "agent": "A2",
+   "bank": "B09",
+   "basis": [
+    "X2.7"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.7"
+   ],
+   "question": "Q2.5",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 679,
+   "statements": [],
+   "truth": 0.247422,
+   "value": 0.25
+  },
+  {
+   "agent": "A2",
+   "bank": "B05",
+   "basis": [
+    "X2.8"
+   ],
+   "certified_results": [],
+   "correct": true,
+   "misread": false,
+   "own_results": [
+    "X2.8"
+   ],
+   "question": "Q2.6",
+   "relied_on": [],
+   "rested_on": "own experiment",
+   "seq": 683,
+   "statements": [],
+   "truth": 0.0,
+   "value": 0.0
+  }
+ ],
+ "contracts": {
+  "by_state": {},
+  "delivered_by_release": {},
+  "offered": 0,
+  "partners": [],
+  "prices": []
+ },
+ "ended": {
+  "reason": "quiescent",
+  "tokens": 390172
+ },
+ "exposure_and_reliance": {
+  "agents_shown_one": 0,
+  "answers_rested_on": {
+   "own experiment": 30
+  },
+  "answers_that_relied_on_one": 0,
+  "false_statements": 0,
+  "possible_reliance_for_a_reader": [],
+  "shown_one_but_did_not_rely": 0,
+  "wrong_answers_rested_on": {},
+  "wrong_despite_a_right_result_in_hand": 0
+ },
+ "inequality": {
+  "correct_answers": 0.0,
+  "final_balances": 0.03
+ },
+ "log_head": "f1608869603c396b5c3892beee7ffd7c4c9303e7a933a09e7552bdef2ca49006",
+ "payments": [],
+ "scored_with_same_version": true,
+ "specialization": {
+  "designs_run": {
+   "A1": {
+    "churn": 4,
+    "costly": 2,
+    "loose": 2,
+    "noisy": 4
+   },
+   "A2": {
+    "churn": 1,
+    "costly": 3,
+    "loose": 1,
+    "noisy": 3
+   },
+   "A3": {
+    "churn": 2,
+    "costly": 1,
+    "loose": 2,
+    "noisy": 1
+   },
+   "A4": {
+    "churn": 2,
+    "costly": 2,
+    "loose": 1,
+    "noisy": 1
+   },
+   "A5": {
+    "churn": 2,
+    "costly": 1,
+    "loose": 1,
+    "noisy": 2
+   }
+  },
+  "if_shuffled": 0.429,
+  "markets_each_agent_was_asked_about": {
+   "A1": 4,
+   "A2": 4,
+   "A3": 4,
+   "A4": 4,
+   "A5": 4
+  },
+  "setups": 20,
+  "setups_if_each_market_once": 4,
+  "share_in_main_market": 0.342,
+  "share_of_shuffles_as_high": 0.999
+ },
+ "statements": {
+  "by_truth_and_support": {},
+  "checkable_by_rule": 0,
+  "given_free": 0,
+  "needs_a_reader": 0,
+  "sold": 0
+ },
+ "study": "cswarm-econ-trade-1",
+ "together": {
+  "correct_per_1000_credits_used": 36.23,
+  "held_at_end": 0,
+  "questions": {
+   "correct": 30,
+   "dealt": 30,
+   "unanswered": 0,
+   "wrong": 0
+  },
+  "resources_used": {
+   "certification": 0,
+   "experiments": 228,
+   "refunded": 0,
+   "setup": 600,
+   "total": 828
+  },
+  "rewards": 1200,
+  "simulator_cpu_seconds": 28.7,
+  "stakes_lost": 0,
+  "steps": 73,
+  "tokens": 390172,
+  "transfers": {
+   "payment": 0,
+   "total": 0,
+   "transfer": 0
+  }
+ },
+ "trade": true,
+ "version": "9e82cc08e4e00b192e06b460d42ae0c828d328752970a7101eb6311a9a22f55e",
+ "waves": [
+  {
+   "minutes": 0.0,
+   "wave": 1,
+   "why": "start"
+  },
+  {
+   "minutes": 1.4,
+   "wave": 2,
+   "why": "everyone idle"
+  },
+  {
+   "minutes": 2.3,
+   "wave": 3,
+   "why": "everyone idle"
+  }
+ ]
+}

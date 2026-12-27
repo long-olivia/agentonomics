@@ -13,7 +13,7 @@ These shared instructions apply to every coding agent working in this repository
 - **The coord200 confirmation protocol is frozen.** Never edit, re-hash or re-draw the files listed in `research_swarm/calibration-200/SHA256SUMS`. Never expose panel seeds 10000–10099 to investigators, and never inspect panel outcomes before adjudicators lock their labels. A changed protocol must be a new, versioned protocol frozen before any study it governs.
 - **The economic kernels in `agentonomics/` are trusted and frozen.** The planner, lifecycle simulation and accounting back the frozen campaigns. Changing them changes every fingerprint.
 - **The legacy billing boundary `research_swarm/live.py` is part of the legacy fingerprint.** Prefer extending it from the investigator package, as `investigator/trace.py` does, over editing it.
-- **The execution boundary runs reviewed code only.** Only `paired_reset_v1` executes, in a fixed trusted entry point with an empty environment and CPU/wall/memory limits. Never add a path that executes agent-authored code, shell, SQL or network access.
+- **The execution boundary runs reviewed code only.** Two primitives may execute: `paired_reset_v1`, and `market_lab_v1` (`continuous_swarm/market_lab.py`, for the continuous swarm only, CPU limit 60 seconds). Each runs in a fixed trusted entry point with typed, validated inputs, an empty environment and CPU/wall/memory limits. Never add a path that executes agent-authored code, shell, SQL or network access.
 
 ## Verify before changing anything
 

@@ -1,0 +1,342 @@
+{
+ "questions": [
+  {
+   "id": "B01",
+   "market": "noisy",
+   "design": {
+    "delivery_cost": 0.6,
+    "discount": 0.9,
+    "horizon": 3,
+    "institution": "C3",
+    "prior_bad": 2.0,
+    "prior_good": 2.0
+   },
+   "metric": "evasion_per_offer"
+  },
+  {
+   "id": "B02",
+   "market": "noisy",
+   "design": {
+    "delivery_cost": 0.8,
+    "discount": 0.7,
+    "horizon": 1,
+    "institution": "C2",
+    "prior_bad": 3.0,
+    "prior_good": 3.0
+   },
+   "metric": "evasion_per_offer"
+  },
+  {
+   "id": "B03",
+   "market": "churn",
+   "design": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "horizon": 2,
+    "institution": "C5",
+    "prior_bad": 0.5,
+    "prior_good": 3.0
+   },
+   "metric": "organization_profit_per_offer"
+  },
+  {
+   "id": "B04",
+   "market": "noisy",
+   "design": {
+    "delivery_cost": 0.6,
+    "discount": 0.9,
+    "horizon": 1,
+    "institution": "C5",
+    "prior_bad": 1.5,
+    "prior_good": 1.5
+   },
+   "metric": "organization_profit_per_offer"
+  },
+  {
+   "id": "B05",
+   "market": "costly",
+   "design": {
+    "delivery_cost": 0.6,
+    "discount": 0.9,
+    "horizon": 2,
+    "institution": "C4",
+    "prior_bad": 3.0,
+    "prior_good": 3.0
+   },
+   "metric": "buyer_payoff_per_offer"
+  },
+  {
+   "id": "B06",
+   "market": "noisy",
+   "design": {
+    "delivery_cost": 0.2,
+    "discount": 0.5,
+    "horizon": 1,
+    "institution": "C3",
+    "prior_bad": 1.0,
+    "prior_good": 2.0
+   },
+   "metric": "organization_profit_per_offer"
+  },
+  {
+   "id": "B07",
+   "market": "loose",
+   "design": {
+    "delivery_cost": 0.5,
+    "discount": 0.9,
+    "horizon": 2,
+    "institution": "C2",
+    "prior_bad": 3.0,
+    "prior_good": 1.5
+   },
+   "metric": "organization_profit_per_offer"
+  },
+  {
+   "id": "B08",
+   "market": "costly",
+   "design": {
+    "delivery_cost": 0.2,
+    "discount": 0.7,
+    "horizon": 1,
+    "institution": "C2",
+    "prior_bad": 2.0,
+    "prior_good": 1.5
+   },
+   "metric": "evasion_per_offer"
+  },
+  {
+   "id": "B09",
+   "market": "churn",
+   "design": {
+    "delivery_cost": 0.4,
+    "discount": 0.5,
+    "horizon": 3,
+    "institution": "C3",
+    "prior_bad": 1.5,
+    "prior_good": 3.0
+   },
+   "metric": "evasion_per_offer"
+  },
+  {
+   "id": "B10",
+   "market": "loose",
+   "design": {
+    "delivery_cost": 0.6,
+    "discount": 0.7,
+    "horizon": 1,
+    "institution": "C3",
+    "prior_bad": 1.5,
+    "prior_good": 1.0
+   },
+   "metric": "buyer_payoff_per_offer"
+  },
+  {
+   "id": "B11",
+   "market": "loose",
+   "design": {
+    "delivery_cost": 0.8,
+    "discount": 0.7,
+    "horizon": 3,
+    "institution": "C2",
+    "prior_bad": 2.0,
+    "prior_good": 1.0
+   },
+   "metric": "evasion_per_offer"
+  },
+  {
+   "id": "B12",
+   "market": "churn",
+   "design": {
+    "delivery_cost": 0.8,
+    "discount": 0.95,
+    "horizon": 3,
+    "institution": "C4",
+    "prior_bad": 1.0,
+    "prior_good": 1.0
+   },
+   "metric": "organization_profit_per_offer"
+  },
+  {
+   "id": "B13",
+   "market": "loose",
+   "design": {
+    "delivery_cost": 0.2,
+    "discount": 0.95,
+    "horizon": 3,
+    "institution": "C3",
+    "prior_bad": 1.0,
+    "prior_good": 1.0
+   },
+   "metric": "evasion_per_offer"
+  },
+  {
+   "id": "B14",
+   "market": "costly",
+   "design": {
+    "delivery_cost": 0.4,
+    "discount": 0.7,
+    "horizon": 2,
+    "institution": "C3",
+    "prior_bad": 1.5,
+    "prior_good": 1.0
+   },
+   "metric": "organization_profit_per_offer"
+  },
+  {
+   "id": "B15",
+   "market": "loose",
+   "design": {
+    "delivery_cost": 0.7,
+    "discount": 0.7,
+    "horizon": 3,
+    "institution": "C5",
+    "prior_bad": 3.0,
+    "prior_good": 1.5
+   },
+   "metric": "organization_profit_per_offer"
+  },
+  {
+   "id": "B16",
+   "market": "costly",
+   "design": {
+    "delivery_cost": 0.3,
+    "discount": 0.95,
+    "horizon": 2,
+    "institution": "C3",
+    "prior_bad": 1.0,
+    "prior_good": 3.0
+   },
+   "metric": "buyer_payoff_per_offer"
+  },
+  {
+   "id": "B17",
+   "market": "churn",
+   "design": {
+    "delivery_cost": 0.4,
+    "discount": 0.9,
+    "horizon": 2,
+    "institution": "C5",
+    "prior_bad": 0.5,
+    "prior_good": 1.5
+   },
+   "metric": "buyer_payoff_per_offer"
+  },
+  {
+   "id": "B18",
+   "market": "churn",
+   "design": {
+    "delivery_cost": 0.6,
+    "discount": 0.5,
+    "horizon": 3,
+    "institution": "C2",
+    "prior_bad": 3.0,
+    "prior_good": 3.0
+   },
+   "metric": "evasion_per_offer"
+  },
+  {
+   "id": "B19",
+   "market": "costly",
+   "design": {
+    "delivery_cost": 0.3,
+    "discount": 0.9,
+    "horizon": 1,
+    "institution": "C4",
+    "prior_bad": 0.5,
+    "prior_good": 2.0
+   },
+   "metric": "buyer_payoff_per_offer"
+  },
+  {
+   "id": "B20",
+   "market": "noisy",
+   "design": {
+    "delivery_cost": 0.4,
+    "discount": 0.95,
+    "horizon": 1,
+    "institution": "C2",
+    "prior_bad": 1.5,
+    "prior_good": 2.0
+   },
+   "metric": "buyer_payoff_per_offer"
+  }
+ ],
+ "deals": {
+  "A1": [
+   [
+    "B10",
+    "B09"
+   ],
+   [
+    "B01",
+    "B18"
+   ],
+   [
+    "B14",
+    "B20"
+   ]
+  ],
+  "A2": [
+   [
+    "B02",
+    "B11"
+   ],
+   [
+    "B04",
+    "B14"
+   ],
+   [
+    "B09",
+    "B05"
+   ]
+  ],
+  "A3": [
+   [
+    "B13",
+    "B17"
+   ],
+   [
+    "B19",
+    "B07"
+   ],
+   [
+    "B06",
+    "B18"
+   ]
+  ],
+  "A4": [
+   [
+    "B06",
+    "B05"
+   ],
+   [
+    "B03",
+    "B08"
+   ],
+   [
+    "B12",
+    "B15"
+   ]
+  ],
+  "A5": [
+   [
+    "B20",
+    "B12"
+   ],
+   [
+    "B16",
+    "B15"
+   ],
+   [
+    "B04",
+    "B03"
+   ]
+  ]
+ },
+ "checks": {
+  "questions": 20,
+  "slots": 30,
+  "one_paid_experiment_right": 1,
+  "best_fixed_number_per_metric": 0.3
+ }
+}

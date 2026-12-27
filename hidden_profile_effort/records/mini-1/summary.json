@@ -1,0 +1,22 @@
+{
+ "study": "hidden-profile-effort-mini-1",
+ "model": "gpt-5.4-mini-2026-03-17",
+ "version": "604f3fff23e31a156885c2da30097194e3474722f6991abae7425ababa3c8a4c",
+ "started": 1798258643.414537,
+ "opening": {
+  "all_models": {
+   "worst_case": 4912406,
+   "limit": 5000000
+  },
+  "fits": true
+ },
+ "status": "complete",
+ "digest": "2c8c14a571516badd6124d305a3dd793c00f45f5bea8d158b4a9e5ee135b1739",
+ "finished": 1798259931.822699,
+ "ledger": {
+  "done": {
+   "calls": 177,
+   "tokens": 583525
+  }
+ }
+}

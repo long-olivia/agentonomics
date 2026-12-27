@@ -1,0 +1,180 @@
+{
+ "agents": {
+  "A1": {
+   "experiment_requested": 2,
+   "note_written": 2,
+   "notified": 6,
+   "request_refused": 1,
+   "response": 8,
+   "session_ended": 2,
+   "session_started": 2,
+   "step_intent": 8,
+   "step_started": 8,
+   "task_created": 2,
+   "tokens": 67828,
+   "waiting": 2,
+   "woken": 1
+  },
+  "A2": {
+   "agent_finished": 1,
+   "experiment_requested": 5,
+   "message_sent": 1,
+   "note_written": 4,
+   "notified": 7,
+   "request_refused": 5,
+   "response": 10,
+   "session_ended": 4,
+   "session_started": 5,
+   "step_intent": 10,
+   "step_started": 10,
+   "tokens": 74336,
+   "waiting": 3,
+   "woken": 4
+  },
+  "A3": {
+   "agent_finished": 2,
+   "experiment_requested": 3,
+   "finding_published": 1,
+   "message_sent": 2,
+   "note_written": 4,
+   "notified": 3,
+   "request_refused": 1,
+   "response": 6,
+   "session_ended": 2,
+   "session_started": 2,
+   "step_intent": 6,
+   "step_started": 6,
+   "tokens": 41957,
+   "woken": 1
+  },
+  "A4": {
+   "agent_finished": 1,
+   "experiment_requested": 1,
+   "note_written": 2,
+   "notified": 1,
+   "request_refused": 2,
+   "response": 6,
+   "session_ended": 1,
+   "session_started": 1,
+   "step_intent": 6,
+   "step_started": 6,
+   "tokens": 34850
+  },
+  "A5": {
+   "experiment_requested": 2,
+   "message_sent": 1,
+   "note_written": 4,
+   "notified": 3,
+   "request_refused": 4,
+   "response": 10,
+   "session_ended": 1,
+   "session_started": 2,
+   "step_intent": 10,
+   "step_started": 10,
+   "task_claimed": 1,
+   "tokens": 86555
+  }
+ },
+ "budget": 375000,
+ "building": {
+  "citations": 15,
+  "cited_without_reading": 2,
+  "findings_citing_findings": 0,
+  "of_others": 6
+ },
+ "challenges": {
+  "answered": 0,
+  "raised": 0
+ },
+ "declined": 0,
+ "delegations": [
+  {
+   "n": 1,
+   "source": "A1",
+   "to": "A2"
+  },
+  {
+   "n": 1,
+   "source": "A1",
+   "to": "A5"
+  }
+ ],
+ "ended": {
+  "reason": "step limit reached",
+  "tokens": 305526
+ },
+ "experiments": {
+  "failed": 0,
+  "replications": 0,
+  "requested": 13,
+  "reused": 0,
+  "run": 13
+ },
+ "findings": [
+  {
+   "author": "A3",
+   "claim": "In a high-reset setting, local marketplace records (C2) create an entry-vs-fraud trap for newcomers: with neutral priors, trade stays at 1.0 but buyer harm is 1.0 and delivery is 0; with moderately skeptical priors (prior_good=1, prior_bad=1.5 or 2, epsilon=.02), participation collapses to the epsilon floor (~0.0203) and delivery remains 0. Under the same moderate priors, organization-linked records (C4) keep participation around 0.659, delivery_given_trade around 0.51, buyer payoff slightly positive, and evasion at 0, though extreme skepticism (prior_good=.5, prior_bad=2) freezes C4 as well.",
+   "conjecture": false,
+   "experiments": [
+    "X1",
+    "X10",
+    "X3",
+    "X6"
+   ],
+   "id": "F1",
+   "refs": [
+    "X1",
+    "X3",
+    "X6",
+    "X10"
+   ],
+   "status": "current",
+   "supersedes": null
+  }
+ ],
+ "intermediate_leads": {},
+ "log_head": "8be8fb3676349829aef27c2405f8d5f374a8aad3f8200519240d5548ccdf5bda",
+ "lost_calls": 0,
+ "messages": [
+  {
+   "n": 1,
+   "source": "A2",
+   "to": "A1"
+  },
+  {
+   "n": 2,
+   "source": "A3",
+   "to": "A1"
+  },
+  {
+   "n": 1,
+   "source": "A5",
+   "to": "A1"
+  }
+ ],
+ "organization": "led by A1",
+ "quiescent": 0,
+ "refused_requests": 13,
+ "rejected_replies": 0,
+ "sessions": {
+  "ended": {
+   "checkpoint": 1,
+   "finished": 4,
+   "waiting": 5
+  },
+  "nothing_new": 1,
+  "total": 10
+ },
+ "steps": 40,
+ "tasks": {
+  "assigned": 1,
+  "claimed": 1
+ },
+ "tokens": 305526,
+ "waits": {
+  "abandoned": 0,
+  "deadlocks": 0,
+  "stranded": 0,
+  "waiting": 5
+ }
+}
