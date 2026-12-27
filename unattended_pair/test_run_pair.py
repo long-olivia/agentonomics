@@ -115,7 +115,7 @@ def test_a_fault_in_the_second_study_keeps_both_reports(go):
     assert code == 1 and calls[-1] == S + " run" and (out / S / "summary.json").exists() and (out / T / "summary.json").exists()
 
 
-@pytest.mark.parametrize("bad", ["version", "config", "late", "battery", "grant", "old grant", "credential", "started", "stop file", "score", "open call"])
+@pytest.mark.parametrize("bad", ["version", "config", "late", "grant", "old grant", "credential", "started", "stop file", "score", "open call"])
 def test_nothing_starts_when_a_starting_condition_fails(go, bad, monkeypatch):
     kw, root = {}, go.root
     grant = root / f"research_swarm/state/continuous-{S}/authorization.json"
@@ -123,8 +123,6 @@ def test_nothing_starts_when_a_starting_condition_fails(go, bad, monkeypatch):
         kw["swarm"] = {bad: "other"}
     elif bad == "late":
         kw["now"] = NOW + 19 * 3600
-    elif bad == "battery":
-        kw["power"] = False
     elif bad == "grant":
         grant.unlink()
     elif bad == "old grant":

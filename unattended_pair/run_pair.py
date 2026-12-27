@@ -130,7 +130,6 @@ class Pair:
         try:
             need(all(os.environ.get(k) for k in SECRETS), "a credential is not set in this shell")
             need(now % 86400 < LATEST, "launch between 00:00 and 19:00 UTC")
-            need(self.power(), "the Mac is on battery; plug it in")
             for s in (TRADE, SWARM):        # presence and date only; the studies check the contents themselves
                 grant = self.root / f"research_swarm/state/continuous-{s['study']}/authorization.json"
                 need(grant.exists() and grant.stat().st_mtime // 86400 == now // 86400, f"{s['study']}: no grant installed this UTC day")
