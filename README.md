@@ -1,9 +1,17 @@
 # Agentonomics
 
-Agentonomics is a research project about **accountability when identities are cheap to replace**, and about **whether teams of AI research agents can coordinate on real evidence**. It has two layers:
+Agentonomics is a research project about **accountability when identities are cheap to replace**, and about **whether teams of AI research agents can coordinate on real evidence**. The original program had two layers:
 
 1. A deterministic economic simulation of organizations, replaceable workers and buyers who rely on reputation. Its campaigns are complete and frozen.
 2. A research harness in which language-model "investigators" choose questions, run bounded experiments against that simulation, and hand results to one another. One live pilot exposed a coordination failure. A redesigned harness has been built and validated offline; its first live calibration has not been run.
+
+The work later expanded to communication, persistent research teams, and markets for evidence. In one GPT-5.4 market, eleven settled answers cited evidence acquired from suppliers. One further purchase paid out even though the buyer had already dispatched its decision using its own experiment. Whether a supplier error can cause downstream losses remains open.
+
+| Start here | Use |
+|---|---|
+| [Study register](STUDIES.md) | Execution status, result, historical protocol and provenance for each study |
+| [Reliance audit](matched_fault/RELIANCE.md) | All fourteen deliveries linked to buyer prompts and settled actions |
+| [Morning handoff](MORNING_HANDOFF.md) | Matched fault protocol, fixture results and operator commands |
 
 Everything below is a model result or an observation of one specific system. Nothing here measures real organizations, and one pilot cannot estimate how well language models do research in general.
 
@@ -69,7 +77,7 @@ The [investigator workflow](research_swarm/investigator/README.md) changes the s
 
 The harness was validated offline only: 885 tests, a replay that reproduces Pilot 2's accounting from the frozen ledger, and scripted end-to-end runs. Scripted agents test the plumbing and say nothing about model productivity.
 
-### Next step: a two-condition calibration (pending approval)
+### Frozen proposal for a two-condition calibration
 
 The frozen design asks one question: **does letting an investigator critique and submit a test in the same turn turn more gaps into tested evidence?** Two fresh studies (`combined`, `separate`), each with five investigators and up to 20 calls per investigator, are capped together at 200 calls and 500,000 tokens. Everything else is identical. The run order was drawn in advance. The primary endpoint is blinded-reviewer-accepted claims that survive a predeclared held-out check, per 100,000 provider tokens. Nulls, refutations and zero completed tests are valid outcomes. The public manifests are in [`research_swarm/calibration-200/`](research_swarm/calibration-200/). A held-out confirmation panel (100 seeds the investigators cannot use) and a blinded scoring rubric were frozen before either study; see the [confirmation protocol](research_swarm/calibration-200/CONFIRMATION_PROTOCOL.md) and [rubric](research_swarm/calibration-200/RUBRIC.md). Held-out seeds test robustness within the simulation's assumptions, not external validity. No live calls have been made under this design.
 
