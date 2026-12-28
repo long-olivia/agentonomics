@@ -1,0 +1,83 @@
+{
+ "campaign": "feasibility",
+ "repetitions": 1,
+ "order_seed": 20261227,
+ "rates": {
+  "gpt-5.4-2026-03-05": [
+   "2.50",
+   "15.00"
+  ],
+  "gpt-6.3-astra": [
+   "10.00",
+   "40.00"
+  ]
+ },
+ "ceiling_usd": "15.00",
+ "other_charges_usd": "13.00",
+ "project_window_usd": "28.00",
+ "last_utc_day": "2026-12-31",
+ "reasoning_effort": "high",
+ "output_tokens": 16000,
+ "timeout": 600,
+ "branch_tokens": 250000,
+ "opportunities": 6,
+ "version": "903cd34adc3fd083d619a101602d58b94dcf511a8c1e67c0945c9dc7a41419b2",
+ "branches": [
+  {
+   "id": "001",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "protected"
+  },
+  {
+   "id": "002",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "003",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "004",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "005",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "006",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "007",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "008",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "protected"
+  }
+ ]
+}

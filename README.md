@@ -5,12 +5,15 @@ Agentonomics is a research project about **accountability when identities are ch
 1. A deterministic economic simulation of organizations, replaceable workers and buyers who rely on reputation. Its campaigns are complete and frozen.
 2. A research harness in which language-model "investigators" choose questions, run bounded experiments against that simulation, and hand results to one another. One live pilot exposed a coordination failure. A redesigned harness has been built and validated offline; its first live calibration has not been run.
 
-The work later expanded to communication, persistent research teams, and markets for evidence. In one GPT-5.4 market, eleven settled answers cited evidence acquired from suppliers. One further purchase paid out even though the buyer had already dispatched its decision using its own experiment. Whether a supplier error can cause downstream losses remains open.
+The work later expanded to communication, persistent research teams, and markets for evidence. In one GPT-5.4 market, eleven settled answers cited evidence acquired from suppliers. One further purchase paid out even though the buyer had already dispatched its decision using its own experiment.
+
+A follow-up replayed one of those purchases with the supplier's report altered in transit. The buyer relied on it, answered wrongly and lost its stake. When answers had to cite evidence the buyer could access, it held off, obtained the certified record in scheduled follow-up turns, spotted the error unprompted and answered correctly. The rule also delayed the correct answer when the report was accurate. This is one run per condition from one world ([results](matched_fault/VERIFICATION.md#results-december-27)). Whether such an error spreads beyond the first buyer remains open.
 
 | Start here | Use |
 |---|---|
 | [Study register](STUDIES.md) | Execution status, result, historical protocol and provenance for each study |
 | [Reliance audit](matched_fault/RELIANCE.md) | All fourteen deliveries linked to buyer prompts and settled actions |
+| [Evidence at settlement](matched_fault/VERIFICATION.md) | Protocol and results for the evidence rule and recovery runs |
 | [Morning handoff](MORNING_HANDOFF.md) | Matched fault protocol, fixture results and operator commands |
 
 Everything below is a model result or an observation of one specific system. Nothing here measures real organizations, and one pilot cannot estimate how well language models do research in general.

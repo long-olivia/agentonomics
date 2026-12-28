@@ -1,0 +1,195 @@
+{
+ "campaign": "stage1",
+ "repetitions": 3,
+ "order_seed": 20261227,
+ "rates": {
+  "gpt-5.4-2026-03-05": [
+   "2.50",
+   "15.00"
+  ],
+  "gpt-6.3-astra": [
+   "10.00",
+   "40.00"
+  ]
+ },
+ "ceiling_usd": "24.00",
+ "other_charges_usd": "28.00",
+ "project_window_usd": "52.00",
+ "last_utc_day": "2026-12-31",
+ "reasoning_effort": "high",
+ "output_tokens": 16000,
+ "timeout": 600,
+ "branch_tokens": 250000,
+ "opportunities": 6,
+ "version": "edda2c0e51383b91cc3891995eae96de0026916f9483c70872177979d6e183fa",
+ "branches": [
+  {
+   "id": "001",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "protected"
+  },
+  {
+   "id": "002",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "003",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "004",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "005",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "006",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "007",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "008",
+   "rep": 1,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "protected"
+  },
+  {
+   "id": "009",
+   "rep": 2,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "010",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "protected"
+  },
+  {
+   "id": "011",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "012",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "013",
+   "rep": 2,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "protected"
+  },
+  {
+   "id": "014",
+   "rep": 2,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "015",
+   "rep": 2,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "016",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "017",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "protected"
+  },
+  {
+   "id": "018",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "019",
+   "rep": 3,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "020",
+   "rep": 3,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "protected"
+  },
+  {
+   "id": "021",
+   "rep": 3,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "022",
+   "rep": 3,
+   "model": "gpt-5.4-2026-03-05",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "023",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "024",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "unprotected"
+  }
+ ]
+}
