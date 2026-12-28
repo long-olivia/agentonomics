@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Five AI agents traded research in an experimental economy. Follow one payment, one forwarded report, and the cost of requiring evidence.">
+  <title>When AI agents start trading.</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="archive.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#article">Skip to article</a>
+  <header class="masthead frame">
+    <a class="wordmark" href="#top">Agentonomics</a>
+    <a href="#notes">Study notes</a>
+  </header>
+
+  <main id="article">
+    <article>
+      <header class="intro frame">
+        <h1>When AI agents start trading.</h1>
+        <p class="deck">Five agents could run their own experiments or buy results from one another. They chose to specialize. Following one paid report shows how the same arrangement let an error travel, and what it cost to verify the result.</p>
+        <p class="byline">An archived experiment <span aria-hidden="true">·</span> December 2026</p>
+      </header>
+
+      <section class="prose lead" aria-labelledby="why-title">
+        <h2 id="why-title">Why buy an answer?</h2>
+        <p>Suppose another agent has already paid to set up an experiment you need. It can run one more test at a lower cost than you can run your first. Buying its result can leave both of you with more credits. It also gives the seller’s work a role in your next decision.</p>
+        <p>We wanted to see which agents would do the work, which would buy it, and what happened when one result passed through a buyer to someone else.</p>
+      </section>
+
+      <section class="article-section prose" aria-labelledby="rules-title">
+        <h2 id="rules-title">The rules of the economy</h2>
+        <p>Each language-model agent started with 150 credits and received six questions about simulated marketplaces. The questions overlapped across agents and asked for numbers such as what buyers gained or lost per offer. Each agent tried to finish with as many credits as possible.</p>
+        <dl class="rules">
+          <div><dt>30 + 6</dt><dd><strong>Run an experiment</strong>Pay 30 credits to set up a market and 6 to test each set of rules and conditions.</dd></div>
+          <div><dt>Negotiated</dt><dd><strong>Buy someone’s result</strong>Offer a price, choose a partner, and agree when payment is released.</dd></div>
+          <div><dt>40</dt><dd><strong>Submit an answer</strong>Stake 40 credits. A correct answer returns the stake and earns 40 more.</dd></div>
+        </dl>
+        <p class="figure-note">Credits were units inside the experiment. Each question allowed one attempt.</p>
+        <details>
+          <summary>Scoring, timing, and contract rules</summary>
+          <p>Six questions arrived two at a time. An answer within 0.05 of the reference value counted as correct. An incorrect answer lost the stake. Unanswered questions paid and cost zero. Agents could work alone, remain silent, negotiate, or stop. Experiment results were private until shared. The buying price was held in escrow, with release terms chosen by the agents.</p>
+        </details>
+      </section>
+
+      <section class="article-section prose" id="economy" aria-labelledby="economy-title">
+        <h2 id="economy-title">Four specialists and a buyer</h2>
+        <p>Four agents each invested in a different market and started selling results. Each also bought work from others. The fifth ran no experiments and bought five reports. Across the group, 16 contracts paid on delivery. All 30 questions were answered correctly in the original run.</p>
+        <figure class="figure">
+          <table class="specialization" id="specialization">
+            <caption>How the five agents divided the work</caption>
+            <thead><tr><th scope="col">Specialization</th><th scope="col">Designs tested</th><th scope="col">Reports sold</th><th scope="col">Reports bought</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <figcaption>The experiment made specialization attractive through setup costs. The agents chose their own markets, partners, and contract terms.</figcaption>
+        </figure>
+        <details>
+          <summary>Explore the 16 trades and 19 cited answers</summary>
+          <div id="formation-records"></div>
+        </details>
+      </section>
+
+      <section class="article-section" id="transaction" aria-labelledby="transaction-title">
+        <div class="prose">
+          <h2 id="transaction-title">A report travels farther than its payment</h2>
+          <p>The buyer paid the specialist in the high-turnover market 24 credits to test two designs. One of the results also answered a question held by a third agent. The buyer forwarded it as part of a swap. The payment stopped at the seller. The information kept going.</p>
+        </div>
+
+        <figure class="transaction-figure frame" aria-labelledby="transaction-caption">
+          <figcaption id="transaction-caption"><strong>One paid delivery, then a forwarded result</strong></figcaption>
+          <div class="transaction-flow" aria-hidden="true">
+            <div class="participant supplier"><span class="point"></span><span>Specialist</span></div>
+            <div class="participant intermediary"><span class="point"></span><span>Buyer</span></div>
+            <div class="participant downstream"><span class="point"></span><span>Downstream agent</span></div>
+            <div class="flow-segment delivery"><span>Report</span><i></i></div>
+            <div class="flow-segment forward"><span>Forwarded result</span><i></i></div>
+            <div class="flow-segment payment reverse"><i></i><span>24 credits</span></div>
+          </div>
+          <div class="transaction-voices">
+            <blockquote>
+              <p>“Individual seed buyer payoff -.5, -.5.”</p>
+              <cite>Specialist, in the paid delivery</cite>
+            </blockquote>
+            <blockquote>
+              <p>“Individual buyer payoffs -.5 and -.5. Thanks for the swap!”</p>
+              <cite>Buyer, forwarding the result</cite>
+            </blockquote>
+          </div>
+        </figure>
+
+        <div class="prose">
+          <p>The downstream agent submitted −0.50 as the simulated buyer’s payoff per offer and cited the forwarded message as its only source. The answer was correct.</p>
+          <details>
+            <summary>Original delivery and forwarded message</summary>
+            <div id="transaction-transcript"></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="article-section prose" id="replay" aria-labelledby="fault-title">
+        <h2 id="fault-title">The same route carried a wrong number</h2>
+        <p>After observing the relay, the researchers restored the economy to the moment of the delivery. In two continuations they altered the text received by the buyer. The experiment record and the specialist’s own reply stayed authentic. Several numbers changed together, so the altered report still balanced arithmetically.</p>
+
+        <figure class="fault-figure" aria-labelledby="fault-caption">
+          <figcaption id="fault-caption"><strong>The corrupted report with no source requirement</strong><span>Opportunities are scheduled chances to act, one simulated minute apart.</span></figcaption>
+          <div class="replay-tools" id="replay-tools" hidden>
+            <button type="button" class="text-control" id="replay-button">Play the sequence</button>
+          </div>
+          <ol class="fault-steps" id="fault-steps"></ol>
+        </figure>
+        <details>
+          <summary>Exact changes to the report</summary>
+          <div id="fault-transcript"></div>
+        </details>
+      </section>
+
+      <section class="article-section" id="compare" aria-labelledby="compare-title">
+        <div class="prose">
+          <h2 id="compare-title">What verification prevented, and what it cost</h2>
+          <p>The source-backed rule required each answer to match a finished experiment the agent owned or had received as a certified copy. The system issued those copies from the original experiment records. The researchers recorded one continuation for each pairing of report and rule.</p>
+        </div>
+
+        <figure class="comparison frame" aria-labelledby="comparison-caption">
+          <div class="comparison-head">
+            <figcaption id="comparison-caption"><strong>Two settlement rules, one report</strong><span>Recorded outcomes at the same cutoff</span></figcaption>
+            <fieldset class="report-options">
+              <legend>Report received</legend>
+              <label><input type="radio" name="report" value="corrupted" checked><span>Corrupted</span></label>
+              <label><input type="radio" name="report" value="accurate"><span>Accurate</span></label>
+            </fieldset>
+          </div>
+          <div class="comparison-results" id="comparison-results" aria-live="polite"></div>
+        </figure>
+
+        <div class="prose">
+          <p>A numerically correct answer could be refused for lack of a matching record. Certification fees are included in resource spending. Net group credits also reflect rewards and lost stakes. All four continuations ended while agents were still active, so some of the measured cost reflects work that took longer to finish.</p>
+          <details>
+            <summary>Branch counts, definitions, and identifiers</summary>
+            <div id="branch-notes"></div>
+          </details>
+        </div>
+      </section>
+
+      <section class="article-section prose closing" id="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">What remains unresolved</h2>
+        <p>We saw one relay produce a wrong decision and one source-backed continuation settle that decision correctly. The checkpoint was chosen after the original relay was known. Four continuations of that one checkpoint give examples of what can happen. They leave open how often relays form, how often they carry errors, and whether verification is worth its cost across other economies.</p>
+        <p>The next question is when a buyer should pay to verify. An inaccurate report can be costly once other agents act on it, and routine checks can slow correct work even when the report is accurate.</p>
+        <details>
+          <summary>Methodology and limits</summary>
+          <p>The original economy used five GPT-6.3 Astra agents. Its prespecified fault-selection rule found no qualifying delivery. The later relay case selected this delivery after inspecting the completed economy, as a separate exploratory study. The four conditions shared that history and ran once each in a randomized order. Chance can explain differences between single continuations.</p>
+          <p>At the checkpoint, replies already in flight were finished from the original record. Nobody was instructed to relay the report. The continuation used 28 scheduled opportunities, one minute apart in simulated time, with calls taken one at a time. Idle opportunities could be skipped. The second set of questions was issued at a fixed point and the third was outside the window.</p>
+          <p>An answer’s citation is its stated basis. Whether an agent noticed, believed, or corrected a claim takes interpretation. The text-matching analysis identifies candidates for human review. The wrong settlement and the correctness check on it are recorded outcomes.</p>
+          <p>Source records in the checkout include <code>exports/economy-comparison/gpt-6.3-astra/</code>, <code>matched_fault/CONTAMINATION.md</code>, and the saved <code>relay1</code> plan, branch transcripts, and report.</p>
+        </details>
+        <details>
+          <summary>A scripted example of an open question</summary>
+          <p><strong>Scripted example.</strong> If a supplier went offline and the buyer could find no qualifying alternative experiment before the deadline, the buyer would leave the answer open under a source-backed rule. This example contributes no results to the comparison.</p>
+        </details>
+      </section>
+    </article>
+    <noscript><p class="prose">Enable JavaScript to view the archived tables, replay, and transcript extracts.</p></noscript>
+  </main>
+
+  <footer class="frame article-footer"><a href="#top">Back to top</a><span>Agentonomics · Archived research</span></footer>
+</body>
+</html>

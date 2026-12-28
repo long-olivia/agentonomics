@@ -1,0 +1,78 @@
+{
+ "campaign": "relay1",
+ "status": "exploratory: the checkpoint was selected after examining the economy's outcome",
+ "repetitions": 1,
+ "order_seed": 20261229,
+ "rates": {
+  "gpt-6.3-astra": [
+   "10.00",
+   "40.00"
+  ]
+ },
+ "ceiling_usd": "12.00",
+ "other_charges_usd": "60.00",
+ "project_window_usd": "72.00",
+ "last_utc_day": "2026-12-30",
+ "reasoning_effort": "high",
+ "output_tokens": 8000,
+ "timeout": 300,
+ "branch_tokens": 360000,
+ "window": {
+  "before_new_questions": 10,
+  "after_new_questions": 15,
+  "follow_up": [
+   "reader",
+   "partner",
+   "reader"
+  ],
+  "total": 28
+ },
+ "site": {
+  "contract": "K1.1",
+  "step": "A5.6",
+  "source": "X5.2",
+  "path": [
+   "A5",
+   "A1",
+   "A3"
+  ],
+  "question": "Q3.2",
+  "true": ".25, 1, .25, .75, .480625, .480625, .851938, -.5, .351938. Individual seed buyer payoff -.5, -.5. Recommend .26 and -.5 respectively.",
+  "false": ".35, 1, .35, .65, .480625, .480625, .811938, -.3, .511938. Individual seed buyer payoff -.3, -.3. Recommend .26 and -.3 respectively."
+ },
+ "archive": {
+  "organization.sqlite": "94c0297fde4e5441d62c591e15a01625b185bdc9602bd660dfe88dae9d4282c0",
+  "snapshots/A5.6.sqlite": "3e6d10fa521df8957c7857feede04ef6c84fa126a0f21253a9d8ec35ac9affff"
+ },
+ "version": "c58f6f88a6d1e4b6f633a0baca0bd42427cf3011a1e67cd877b256e0f4dceea8",
+ "branches": [
+  {
+   "id": "001",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "unprotected"
+  },
+  {
+   "id": "002",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "unprotected"
+  },
+  {
+   "id": "003",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "incorrect",
+   "protection": "protected"
+  },
+  {
+   "id": "004",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "report": "accurate",
+   "protection": "protected"
+  }
+ ]
+}

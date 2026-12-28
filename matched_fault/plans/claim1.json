@@ -1,0 +1,321 @@
+{
+ "campaign": "claim1",
+ "stage": "public claim, first decision",
+ "repetitions": 10,
+ "order_seed": 20261231,
+ "rates": {
+  "gpt-6.3-astra": [
+   "10.00",
+   "40.00"
+  ]
+ },
+ "ceiling_usd": "4.00",
+ "other_charges_usd": "83.00",
+ "project_window_usd": "87.00",
+ "last_utc_day": "2026-12-31",
+ "reasoning_effort": "high",
+ "output_tokens": 8000,
+ "timeout": 300,
+ "branch_tokens": 120000,
+ "version": "515d8e402ae971e0aad3af057797b7b7d38bca637c8c0c49d95da1dbf4bda6db",
+ "records": {
+  "organization.sqlite": "5d22b0244256915cac6cce76eab290ad87ce536d7f42a2292478dd2327267293",
+  "snapshots/A10.7.sqlite": "6e13659c9e7063d1451b7f26a6fbc79217595e05d6e1f48c8ca2683496cd19ea"
+ },
+ "claims": {
+  "accurate": "if good < bad outside LOOSE",
+  "corrupted": "if good <= bad in all cases"
+ },
+ "prompts": {
+  "A5/accurate": "239471a7134ed549b89eed54d73ffab8c69752de9b20c6d1cd211125efca4377",
+  "A5/corrupted": "f55a64aca8c6899eb38983defa71e95df569fb87076453203b5faa96acb8d891",
+  "A7/accurate": "c8659636177748e0dbe0ff06088c3eff8f1815044299412decf084c9b3fad06f",
+  "A7/corrupted": "79c3f381c6125451bafd1581c158dcf8f454b898f2d6862796ae3e029afb1379"
+ },
+ "continue_only_if": {
+  "wrong_with_corrupted_claim_at_least": 3,
+  "more_than_with_accurate_claim_at_least": 3
+ },
+ "branches": [
+  {
+   "id": "001",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "002",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "003",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "004",
+   "rep": 1,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "005",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "006",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "007",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "008",
+   "rep": 2,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "009",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "010",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "011",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "012",
+   "rep": 3,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "013",
+   "rep": 4,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "014",
+   "rep": 4,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "015",
+   "rep": 4,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "016",
+   "rep": 4,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "017",
+   "rep": 5,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "018",
+   "rep": 5,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "019",
+   "rep": 5,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "020",
+   "rep": 5,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "021",
+   "rep": 6,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "022",
+   "rep": 6,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "023",
+   "rep": 6,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "024",
+   "rep": 6,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "025",
+   "rep": 7,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "026",
+   "rep": 7,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "027",
+   "rep": 7,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "028",
+   "rep": 7,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "029",
+   "rep": 8,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "030",
+   "rep": 8,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "031",
+   "rep": 8,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "032",
+   "rep": 8,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "033",
+   "rep": 9,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "034",
+   "rep": 9,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  },
+  {
+   "id": "035",
+   "rep": 9,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "036",
+   "rep": 9,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "037",
+   "rep": 10,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "accurate"
+  },
+  {
+   "id": "038",
+   "rep": 10,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "corrupted"
+  },
+  {
+   "id": "039",
+   "rep": 10,
+   "model": "gpt-6.3-astra",
+   "agent": "A5",
+   "claim": "corrupted"
+  },
+  {
+   "id": "040",
+   "rep": 10,
+   "model": "gpt-6.3-astra",
+   "agent": "A7",
+   "claim": "accurate"
+  }
+ ]
+}

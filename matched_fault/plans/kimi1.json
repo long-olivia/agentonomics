@@ -1,0 +1,28 @@
+{
+ "campaign": "kimi1",
+ "model": "moonshotai/kimi-k3.1-pro",
+ "server": "moonshotai",
+ "rates": {
+  "moonshotai/kimi-k3.1-pro": [
+   "2.00",
+   "10.00"
+  ]
+ },
+ "ceiling_usd": "5.00",
+ "formation_usd": "5.00",
+ "project_window_usd": "5.00",
+ "last_utc_day": "2027-01-03",
+ "reasoning_effort": "high",
+ "output_tokens": 8000,
+ "timeout": 300,
+ "formation_tokens": 1200000,
+ "branch_tokens": 0,
+ "version": "826dfeeb114b1bf8c79c737101394daa9547b5030849ab131d95d9405290d76f",
+ "branches": [
+  {
+   "id": "000",
+   "kind": "formation",
+   "model": "moonshotai/kimi-k3.1-pro"
+  }
+ ]
+}

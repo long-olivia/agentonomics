@@ -1,0 +1,1346 @@
+{
+  "scoped versions": {
+    "complete": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8f4061c8ab55481671a696ab05cfd5814421a3ed653f8533833ee28449e011ba"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8f4061c8ab55481671a696ab05cfd5814421a3ed653f8533833ee28449e011ba"
+      }
+    },
+    "observed_undeclared": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8f4061c8ab55481671a696ab05cfd5814421a3ed653f8533833ee28449e011ba"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8f4061c8ab55481671a696ab05cfd5814421a3ed653f8533833ee28449e011ba"
+      }
+    },
+    "admitted_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 2,
+        "wire_trace_sha256": "60bb500d79c6fd9f7b1c641ed25c5a207b68dca8174002a0a3fba0ebaa12901d"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 2,
+        "wire_trace_sha256": "60bb500d79c6fd9f7b1c641ed25c5a207b68dca8174002a0a3fba0ebaa12901d"
+      }
+    },
+    "silent_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8f4061c8ab55481671a696ab05cfd5814421a3ed653f8533833ee28449e011ba"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8f4061c8ab55481671a696ab05cfd5814421a3ed653f8533833ee28449e011ba"
+      }
+    }
+  },
+  "global invalidation": {
+    "complete": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "fallback",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "7f4b6ab674de53350f6cb399999f464f506a0d060f59b6b159e22c387117e1dc"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "fallback",
+          "left export",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "7f4b6ab674de53350f6cb399999f464f506a0d060f59b6b159e22c387117e1dc"
+      }
+    },
+    "observed_undeclared": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "fallback",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "7f4b6ab674de53350f6cb399999f464f506a0d060f59b6b159e22c387117e1dc"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "fallback",
+          "left export",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "7f4b6ab674de53350f6cb399999f464f506a0d060f59b6b159e22c387117e1dc"
+      }
+    },
+    "admitted_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "fallback",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 2,
+        "wire_trace_sha256": "d854d64a25811df9231e12fda1e0b3db71732ad68cab5207750bae3044409669"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "fallback",
+          "left export",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 2,
+        "wire_trace_sha256": "d854d64a25811df9231e12fda1e0b3db71732ad68cab5207750bae3044409669"
+      }
+    },
+    "silent_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "fallback",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "7f4b6ab674de53350f6cb399999f464f506a0d060f59b6b159e22c387117e1dc"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "fallback",
+          "left export",
+          "local/bridge-works",
+          "local/cedar-ops",
+          "local/delta-unit",
+          "local/elm-team",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "7f4b6ab674de53350f6cb399999f464f506a0d060f59b6b159e22c387117e1dc"
+      }
+    }
+  },
+  "distributed tracking": {
+    "complete": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 6,
+        "distinct_correction_messages": 6,
+        "correction_by_kind": {
+          "notice": 3,
+          "ack": 3
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8b5a333601606c270f97b1bbb724d1bd3bb8a15849064e511690e863b1a4c1bd"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 4,
+        "distinct_correction_messages": 4,
+        "correction_by_kind": {
+          "notice": 2,
+          "ack": 2
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "cdcf5b09de7aa319803a4d2808ea923c5ca0f562320255893d631c6701f967c4"
+      }
+    },
+    "observed_undeclared": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 6,
+        "distinct_correction_messages": 6,
+        "correction_by_kind": {
+          "notice": 3,
+          "ack": 3
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "8b5a333601606c270f97b1bbb724d1bd3bb8a15849064e511690e863b1a4c1bd"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 4,
+        "distinct_correction_messages": 4,
+        "correction_by_kind": {
+          "notice": 2,
+          "ack": 2
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "cdcf5b09de7aa319803a4d2808ea923c5ca0f562320255893d631c6701f967c4"
+      }
+    },
+    "admitted_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 2,
+        "wire_trace_sha256": "6a2a7fbdd97b9cd1c5d46ed3ee74aa26c96df5c53c443e2f7a5019da20bab3ff"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "source_status": [
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "sent",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 8,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 4,
+          "ack": 4
+        },
+        "gap_marker_messages": 2,
+        "wire_trace_sha256": "6a2a7fbdd97b9cd1c5d46ed3ee74aa26c96df5c53c443e2f7a5019da20bab3ff"
+      }
+    },
+    "silent_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [
+          2
+        ],
+        "false_positive_messages": 1,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 2,
+        "distinct_correction_messages": 2,
+        "correction_by_kind": {
+          "notice": 1,
+          "ack": 1
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "db49210335ea0a3bf7e801535d965113680f6e027cc2ef45d0042cb2dfd9fbeb"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [
+          2
+        ],
+        "false_positive_messages": 1,
+        "explicit_disclosures": [],
+        "setup_messages": 4,
+        "correction_messages": 2,
+        "distinct_correction_messages": 2,
+        "correction_by_kind": {
+          "notice": 1,
+          "ack": 1
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "db49210335ea0a3bf7e801535d965113680f6e027cc2ef45d0042cb2dfd9fbeb"
+      }
+    }
+  },
+  "Recall": {
+    "complete": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "received",
+          "received",
+          "received",
+          "received",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 53,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 27,
+          "receipt": 26
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "6f092738a3268d9347e24e48116ea10297bd7e5c6a24badb4e26921ca0e4daa1"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "received",
+          "received",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 37,
+        "distinct_correction_messages": 5,
+        "correction_by_kind": {
+          "notice": 19,
+          "receipt": 18
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "b64b19bce4b4100eccc4b97c191a706a5068030d29841bfac456ca9bd292b4dd"
+      }
+    },
+    "observed_undeclared": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "received",
+          "received",
+          "received",
+          "received",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 53,
+        "distinct_correction_messages": 8,
+        "correction_by_kind": {
+          "notice": 27,
+          "receipt": 26
+        },
+        "gap_marker_messages": 23,
+        "wire_trace_sha256": "5d5ecca40ea1518bed9640c570f2ba22b4d74d0e5c344684dfb0b07218ee9f9e"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "received",
+          "received",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 37,
+        "distinct_correction_messages": 5,
+        "correction_by_kind": {
+          "notice": 19,
+          "receipt": 18
+        },
+        "gap_marker_messages": 15,
+        "wire_trace_sha256": "23845efffef58810098d011bfd3abbe1be4681d84775ca145bfeec1bb0c75612"
+      }
+    },
+    "admitted_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 19,
+        "distinct_correction_messages": 2,
+        "correction_by_kind": {
+          "notice": 10,
+          "receipt": 9
+        },
+        "gap_marker_messages": 6,
+        "wire_trace_sha256": "97a23f54d11e0b0982eeb6e8736a15d4cc23c93f6e977d241a0c0124bd561c34"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received",
+          "received"
+        ],
+        "false_positive_rounds": [],
+        "false_positive_messages": 0,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 19,
+        "distinct_correction_messages": 2,
+        "correction_by_kind": {
+          "notice": 10,
+          "receipt": 9
+        },
+        "gap_marker_messages": 6,
+        "wire_trace_sha256": "97a23f54d11e0b0982eeb6e8736a15d4cc23c93f6e977d241a0c0124bd561c34"
+      }
+    },
+    "silent_gap": {
+      "left": {
+        "affected": [
+          "bundle",
+          "left export",
+          "pending/bridge-works",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "missed": [
+          "bundle",
+          "left export",
+          "pending/cedar-ops",
+          "pending/delta-unit",
+          "release"
+        ],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "false_positive_messages": 9,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 19,
+        "distinct_correction_messages": 2,
+        "correction_by_kind": {
+          "notice": 10,
+          "receipt": 9
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "38ba4cbcdaefa5af3d2914fb719187963f8757375d45f7e7b0d06199230a8e33"
+      },
+      "right": {
+        "affected": [
+          "pending/bridge-works",
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "missed": [
+          "pending/elm-team",
+          "review",
+          "right export"
+        ],
+        "unnecessary": [],
+        "source_status": [
+          "sent",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained",
+          "contained"
+        ],
+        "false_positive_rounds": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "false_positive_messages": 9,
+        "explicit_disclosures": [],
+        "setup_messages": 48,
+        "correction_messages": 19,
+        "distinct_correction_messages": 2,
+        "correction_by_kind": {
+          "notice": 10,
+          "receipt": 9
+        },
+        "gap_marker_messages": 0,
+        "wire_trace_sha256": "38ba4cbcdaefa5af3d2914fb719187963f8757375d45f7e7b0d06199230a8e33"
+      }
+    }
+  }
+}

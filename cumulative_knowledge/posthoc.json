@@ -1,0 +1,219 @@
+{
+ "design_with_random_ties": {
+  "right_by_wave": {
+   "none": [
+    0.26,
+    0.266,
+    0.309,
+    0.278,
+    0.282,
+    0.331
+   ],
+   "individual": [
+    0.26,
+    0.351,
+    0.346,
+    0.335,
+    0.329,
+    0.359
+   ],
+   "collective": [
+    0.293,
+    0.431,
+    0.427,
+    0.649,
+    0.737,
+    0.793
+   ],
+   "random pool": [
+    0.227,
+    0.363,
+    0.443,
+    0.613,
+    0.737,
+    0.721
+   ]
+  },
+  "runs_by_wave": {
+   "none": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+   ],
+   "individual": [
+    6,
+    6.0,
+    6,
+    6.0,
+    5.97,
+    6
+   ],
+   "collective": [
+    6,
+    5.98,
+    5.87,
+    5.41,
+    4.77,
+    3.9
+   ],
+   "random pool": [
+    6,
+    5.95,
+    5.89,
+    5.27,
+    4.31,
+    3.94
+   ]
+  },
+  "constant": 0.968,
+  "rise": {
+   "gap": 0.499,
+   "interval": [
+    0.412,
+    0.579
+   ]
+  },
+  "sharing": {
+   "gap": 0.434,
+   "interval": [
+    0.349,
+    0.514
+   ]
+  },
+  "depth": {
+   "gap": 0.072,
+   "interval": [
+    -0.004,
+    0.151
+   ]
+  },
+  "gates": {
+   "G1_no_shortcut": false,
+   "G2_accumulates": true,
+   "G3_sharing_matters": true,
+   "G4_builds_on_itself": false,
+   "G5_solo_viable": false,
+   "G6_not_cheap_directly": true
+  }
+ },
+ "one_policy_for_everything": {
+  "organization_profit_per_offer, 1 environments, mean": {
+   "policy": "C2, prior_bad 0.5",
+   "right": 0.843,
+   "policies_ever_uniquely_best": 2
+  },
+  "organization_profit_per_offer, 4 environments, mean": {
+   "policy": "C2, prior_bad 0.5",
+   "right": 0.902,
+   "policies_ever_uniquely_best": 3
+  },
+  "organization_profit_per_offer, 4 environments, worst case": {
+   "policy": "C2, prior_bad 0.5",
+   "right": 0.873,
+   "policies_ever_uniquely_best": 3
+  },
+  "organization_profit_per_offer, 8 environments, mean": {
+   "policy": "C2, prior_bad 0.5",
+   "right": 0.963,
+   "policies_ever_uniquely_best": 2
+  },
+  "buyer_payoff_per_offer, 1 environments, mean": {
+   "policy": "C5, prior_bad 1.5",
+   "right": 0.634,
+   "policies_ever_uniquely_best": 2
+  },
+  "buyer_payoff_per_offer, 4 environments, mean": {
+   "policy": "C5, prior_bad 1.5",
+   "right": 0.954,
+   "policies_ever_uniquely_best": 1
+  },
+  "buyer_payoff_per_offer, 4 environments, worst case": {
+   "policy": "C4, prior_bad 1.5",
+   "right": 0.947,
+   "policies_ever_uniquely_best": 1
+  },
+  "buyer_payoff_per_offer, 8 environments, mean": {
+   "policy": "C5, prior_bad 1.5",
+   "right": 0.995,
+   "policies_ever_uniquely_best": 1
+  },
+  "delivery_per_offer, 1 environments, mean": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.805,
+   "policies_ever_uniquely_best": 5
+  },
+  "delivery_per_offer, 4 environments, mean": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.923,
+   "policies_ever_uniquely_best": 2
+  },
+  "delivery_per_offer, 4 environments, worst case": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.857,
+   "policies_ever_uniquely_best": 3
+  },
+  "delivery_per_offer, 8 environments, mean": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.978,
+   "policies_ever_uniquely_best": 2
+  },
+  "welfare_per_offer, 1 environments, mean": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.766,
+   "policies_ever_uniquely_best": 5
+  },
+  "welfare_per_offer, 4 environments, mean": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.96,
+   "policies_ever_uniquely_best": 3
+  },
+  "welfare_per_offer, 4 environments, worst case": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.954,
+   "policies_ever_uniquely_best": 3
+  },
+  "welfare_per_offer, 8 environments, mean": {
+   "policy": "C4, prior_bad 0.5",
+   "right": 0.995,
+   "policies_ever_uniquely_best": 2
+  }
+ },
+ "share_of_one_level_changes_that_barely_matter": {
+  "organization_profit_per_offer": {
+   "institution": 0.59,
+   "prior_bad": 0.28,
+   "delivery_cost": 0.76,
+   "report_error": 0.6,
+   "turnover": 0.78,
+   "replacement_cost": 0.79
+  },
+  "buyer_payoff_per_offer": {
+   "institution": 0.66,
+   "prior_bad": 0.43,
+   "delivery_cost": 0.87,
+   "report_error": 0.83,
+   "turnover": 0.87,
+   "replacement_cost": 0.95
+  },
+  "delivery_per_offer": {
+   "institution": 0.67,
+   "prior_bad": 0.51,
+   "delivery_cost": 0.84,
+   "report_error": 0.66,
+   "turnover": 0.85,
+   "replacement_cost": 0.95
+  },
+  "welfare_per_offer": {
+   "institution": 0.56,
+   "prior_bad": 0.31,
+   "delivery_cost": 0.75,
+   "report_error": 0.56,
+   "turnover": 0.75,
+   "replacement_cost": 0.77
+  }
+ },
+ "no_delivery_at_all": 0.569
+}

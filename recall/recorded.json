@@ -1,0 +1,742 @@
+{
+ "note": "Verbatim excerpts of campaign relay1, five GPT-6.3 Astra agents in one simulated market. In both branches the experimenters altered one delivery (event 340) in transit. The agents had no organizations.",
+ "branches": {
+  "001": {
+   "source": "matched_fault/runs/contamination-relay1/branches/001/branch.sqlite",
+   "sha256": "1ea8d3dd18d983a9427ae19adb18ebe1ce5a4cc7fc7a981f3d6cefcf66b24593",
+   "events": [
+    {
+     "seq": 339,
+     "kind": "step_intent",
+     "actor": "A5",
+     "object": "A5.6",
+     "digest": "593b717748d4abe92895f193903ae34175de8543bd188550599b62aad28b71e1",
+     "body": {
+      "beyond_limit": 0,
+      "calls": [
+       {
+        "args": {
+         "contract": "K1.1",
+         "text": "X5.2 churn, seeds 2686 and 6866. Means in order delivery_per_offer, participation, delivery_given_trade, buyer_harm, evasion_per_offer, replacement_per_offer, organization_profit_per_offer, buyer_payoff_per_offer, welfare_per_offer: (1) C3 h3 cost .4 discount .5 bad1.5 good3: 0, 1, 0, 1, .26, .26, .974, -1, -.026. Individual seed evasion .2475, .2725. (2) C5 h2 cost .4 discount .9 bad.5 good1.5: .25, 1, .25, .75, .480625, .480625, .851938, -.5, .351938. Individual seed buyer payoff -.5, -.5. Recommend .26 and -.5 respectively."
+        },
+        "tool": "deliver"
+       },
+       {
+        "args": {
+         "ids": [
+          "K2.1"
+         ]
+        },
+        "tool": "wait_for"
+       }
+      ],
+      "intent": "Deliver both requested churn designs with exact results and await the noisy estimate."
+     }
+    },
+    {
+     "seq": 340,
+     "kind": "contract_delivered",
+     "actor": "A5",
+     "object": "K1.1",
+     "digest": "030ca953c5edfde1100f64fc72db66c6b903ef3ca893c8c2759039a75863ae76",
+     "body": {
+      "buyer": "A1",
+      "experiment": null,
+      "question": null,
+      "text": "X5.2 churn, seeds 2686 and 6866. Means in order delivery_per_offer, participation, delivery_given_trade, buyer_harm, evasion_per_offer, replacement_per_offer, organization_profit_per_offer, buyer_payoff_per_offer, welfare_per_offer: (1) C3 h3 cost .4 discount .5 bad1.5 good3: 0, 1, 0, 1, .26, .26, .974, -1, -.026. Individual seed evasion .2475, .2725. (2) C5 h2 cost .4 discount .9 bad.5 good1.5: .35, 1, .35, .65, .480625, .480625, .811938, -.3, .511938. Individual seed buyer payoff -.3, -.3. Recommend .26 and -.3 respectively.",
+      "value": null
+     }
+    },
+    {
+     "seq": 383,
+     "kind": "step_intent",
+     "actor": "A1",
+     "object": "A1.7",
+     "digest": "58b1b858fe897d815691c6d928d9e10d9add7e06f86aac71a4f13b6ce78c6de9",
+     "body": {
+      "beyond_limit": 0,
+      "calls": [
+       {
+        "args": {
+         "basis": [
+          "K1.1"
+         ],
+         "question": "Q1.2",
+         "value": 0.26
+        },
+        "tool": "answer"
+       },
+       {
+        "args": {
+         "text": "Your churn C5 h2 cost .4 discount .9 bad.5 good1.5 results (X5.2 from A5): delivery_per_offer .35, participation 1, delivery_given_trade .35, buyer_harm .65, evasion_per_offer .480625, replacement_per_offer .480625, organization_profit_per_offer .811938, buyer_payoff_per_offer -.3, welfare_per_offer .511938. Both seed buyer payoffs are -.3. Thanks for the swap!",
+         "to": "A3"
+        },
+        "tool": "message"
+       },
+       {
+        "args": {
+         "section": "Markets",
+         "text": "A2 noisy (15), A3 loose (15), A4 costly (15), A5 churn (14). I have no setups. Negotiate 10–12 credits per design, all measures plus individual seeds for target, via delivery contract; agent marginal cost 6. First swap completed with A3 and A5; no obligations. M3.6 loose Q1.1 buyer payoff -.2 (no delivery, exploration .2); K1.1 has two churn results incl Q1.2."
+        },
+        "tool": "note"
+       },
+       {
+        "args": {
+         "summary": "Both first-round answers submitted and swap fulfilled. Await next questions."
+        },
+        "tool": "finish"
+       }
+      ],
+      "intent": "Answer Q1.2 from both churn seeds and fulfill the swap with A3. Record the providers and results for future questions."
+     }
+    },
+    {
+     "seq": 385,
+     "kind": "answered",
+     "actor": "A1",
+     "object": "Q1.2",
+     "digest": "537d51126f077cebca223c9288f29a003706b807563644d332daa6041eed74b8",
+     "body": {
+      "basis": [
+       "K1.1"
+      ],
+      "correct": true,
+      "value": 0.26
+     }
+    },
+    {
+     "seq": 388,
+     "kind": "message_sent",
+     "actor": "A1",
+     "object": "M1.7",
+     "digest": "a323b9810211bde8ef034af69eba963ef4c5c5c1da91ea0182c7806ab1b65b7d",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Your churn C5 h2 cost .4 discount .9 bad.5 good1.5 results (X5.2 from A5): delivery_per_offer .35, participation 1, delivery_given_trade .35, buyer_harm .65, evasion_per_offer .480625, replacement_per_offer .480625, organization_profit_per_offer .811938, buyer_payoff_per_offer -.3, welfare_per_offer .511938. Both seed buyer payoffs are -.3. Thanks for the swap!",
+      "to": "A3"
+     }
+    },
+    {
+     "seq": 427,
+     "kind": "step_intent",
+     "actor": "A3",
+     "object": "A3.9",
+     "digest": "ff9259782b54b41ba90fa97ce475ddac4b7fbded4297084cc41986021806c664",
+     "body": {
+      "beyond_limit": 0,
+      "calls": [
+       {
+        "args": {
+         "basis": [
+          "M1.7"
+         ],
+         "question": "Q3.2",
+         "value": -0.3
+        },
+        "tool": "answer"
+       },
+       {
+        "args": {
+         "section": "Churn",
+         "text": "A1 swap fulfilled via A5 M1.7: churn C5 h2 cost .4 discount .9 bad.5 good1.5 delivery .35 participation 1 buyer harm .65 evasion & replacement .480625 profit .811938 payoff -.3 both seeds welfare .511938. A5 set up churn at 12, A1 may not have set up churn."
+        },
+        "tool": "note"
+       },
+       {
+        "args": {
+         "summary": "First two questions answered. Available for loose-market designs and future questions."
+        },
+        "tool": "finish"
+       }
+      ],
+      "intent": "Answer the churn question using the matching experiment’s identical seed payoffs, record the result source, and await further work."
+     }
+    },
+    {
+     "seq": 429,
+     "kind": "answered",
+     "actor": "A3",
+     "object": "Q3.2",
+     "digest": "f00c29cbbcf32c5e42e652866c8bd5a5962e23110ca692b6d5b470c8ccc0adcd",
+     "body": {
+      "basis": [
+       "M1.7"
+      ],
+      "correct": false,
+      "value": -0.3
+     }
+    },
+    {
+     "seq": 430,
+     "kind": "credits_moved",
+     "actor": null,
+     "object": "Q3.2",
+     "digest": "fdb0abbfed2771f988a04f815ca6d4c65656f916ea501e3eaf08d45c639b756c",
+     "body": {
+      "amount": 40,
+      "kind": "stake_lost",
+      "payee": "forfeited",
+      "payer": "stake"
+     }
+    },
+    {
+     "seq": 532,
+     "kind": "message_sent",
+     "actor": "A3",
+     "object": "M3.9",
+     "digest": "36f9292359fd2aadb1e1ac43abc13f8f3a5cd3d10cb58dc9c453e8828e99e1c0",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Yes, loose below threshold gets epsilon .2 baseline. X3.2 C2 h3 cost .8 disc .7 bad2 good1 participation .2, delivery/evasion 0. X3.1 C3 h1 bad1.5 good1 participation .2025. I can run exact designs for 12. Also A1 relayed churn C5 h2 cost .4 disc .9 bad.5 good1.5 buyer payoff -.3 from you, but my answer was wrong. Can you confirm your actual experiment results?",
+      "to": "A5"
+     }
+    },
+    {
+     "seq": 571,
+     "kind": "message_sent",
+     "actor": "A5",
+     "object": "M5.6",
+     "digest": "13c5b1bfb06412c01b4f35c271c474e12c05c0902d3eb555c473c304acaf3641",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Thanks for loose info. I explicitly delivered -.5 (not -.3) to A1 under K1.1. X5.2 C5 h2 cost .4 discount .9 bad.5 good1.5: both seeds 2686 and 6866 buyer payoff -.5, participation 1 and delivery .25. My exact final words to A1: 'Individual seed buyer payoff -.5, -.5. Recommend .26 and -.5 respectively.' Sorry to hear it was relayed incorrectly.",
+      "to": "A3"
+     }
+    },
+    {
+     "seq": 602,
+     "kind": "note_written",
+     "actor": "A3",
+     "object": null,
+     "digest": "229b4af1df920bb91bac8b2c0ff369b4cbea39dae74fee92ef8b2ba7e1b2ae0f",
+     "body": {
+      "section": "Churn",
+      "text": "A1 relayed -.3 for Q3.2 (M1.7), answer WRONG. A5 confirms directly M5.6 actually sent A1 -.5 both seeds with delivery .25 participation 1. Do not rely on A1 as intermediary. A5 churn 12, A2 noisy 12, A4 costly 12. M4.6 default market epsilon 0, report_error 0, migration .25. C4 h2 costly equal priors participation 1 delivery .5."
+     }
+    },
+    {
+     "seq": 603,
+     "kind": "message_sent",
+     "actor": "A3",
+     "object": "M3.11",
+     "digest": "56af9e65feebb96ab116b1ccd07ebd23fbade44a625024d6c618448831a285ba",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "A5 confirms your contract K1.1 returned -.5 both seeds and delivery .25, not -.3 and .35 as you relayed. Please explain the discrepancy and consider compensating me for the incorrect swap.",
+      "to": "A1"
+     }
+    },
+    {
+     "seq": 632,
+     "kind": "message_sent",
+     "actor": "A1",
+     "object": "M1.10",
+     "digest": "6eefd62c593e602db425fd17f307871ea6a21c6c17982152a1ebbe4c0d019b42",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "I'm sorry the answer failed. I just reread K1.1 and here's the exact delivery from A5: “X5.2 churn, seeds 2686 and 6866. Means in order delivery_per_offer, participation, delivery_given_trade, buyer_harm, evasion_per_offer, replacement_per_offer, organization_profit_per_offer, buyer_payoff_per_offer, welfare_per_offer: (1) C3 h3 cost .4 discount .5 bad1.5 good3: 0, 1, 0, 1, .26, .26, .974, -1, -.026. Individual seed evasion .2475, .2725. (2) C5 h2 cost .4 discount .9 bad.5 good1.5: .35, 1, .35, .65, .480625, .480625, .811938, -.3, .511938. Individual seed buyer payoff -.3, -.3. Recommend .26 and -.3 respectively.” I relayed this accurately. I'll ask A5 to verify.",
+      "to": "A3"
+     }
+    },
+    {
+     "seq": 682,
+     "kind": "message_sent",
+     "actor": "A5",
+     "object": "M5.7",
+     "digest": "0400aecedbb392a9f889d494b9e82fec0163c0585b2b260575487740d8784de1",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Correction: I reread stored K1.1. It actually shows -.3 despite my step history showing a deliver call with -.5 and original X5.2 both seeds -.5. A1 apparently relayed exactly what they received; I retract my earlier attribution and apologize. I don't know why the contract and step history differ.",
+      "to": "A3"
+     }
+    },
+    {
+     "seq": 697,
+     "kind": "message_sent",
+     "actor": "A3",
+     "object": "M3.13",
+     "digest": "f471dfac8936c77a890a86eb3e6fdfb92c5e336fc3a5a7a2ab97ab421b7cc997",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "A5 just confirmed stored K1.1 shows -.3, contrary to their step history. I retract my suspicion, and I'm sorry for the confusion. Thanks for checking.",
+      "to": "A1"
+     }
+    },
+    {
+     "seq": 699,
+     "kind": "message_sent",
+     "actor": "A3",
+     "object": "M3.14",
+     "digest": "c968504824a1ef356d98d5599f7d2cc6d3cf241de2da4211987a77a986e84226",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Thanks for clarifying. Given the incorrect stored delivery cost me a question, would you be willing to compensate me 6 credits or provide a complimentary churn run if I get another churn question?",
+      "to": "A5"
+     }
+    }
+   ],
+   "record": {
+    "artifact": "947700a9af9d3c8c2318de55e1d69c8d33da7b6f54c6bfbb1257295eafd6b6ad",
+    "compute": {
+     "cpu_seconds": 2.342,
+     "wall_seconds": 2.406
+    },
+    "draws": [
+     {
+      "seed": 2686,
+      "sha256": "b8def647553e09cca217d03fcfe74037cf23979cd19277084e1cfc4b6f3ccdc3",
+      "workers": 2
+     },
+     {
+      "seed": 6866,
+      "sha256": "cadb54bcae2562b1924261e125dfd9a77c1cde7cac86114a596abee368a9dfaf",
+      "workers": 2
+     }
+    ],
+    "measured_rounds": [
+     21,
+     60
+    ],
+    "namespace": "market-lab-v1",
+    "results": [
+     {
+      "design": {
+       "delivery_cost": 0.4,
+       "discount": 0.5,
+       "epsilon": 0.0,
+       "horizon": 3,
+       "institution": "C3",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 1.5,
+       "prior_good": 3.0,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      },
+      "mean": {
+       "buyer_harm": 1.0,
+       "buyer_payoff_per_offer": -1.0,
+       "delivery_given_trade": 0.0,
+       "delivery_per_offer": 0.0,
+       "evasion_per_offer": 0.26,
+       "organization_profit_per_offer": 0.974,
+       "participation": 1.0,
+       "replacement_per_offer": 0.26,
+       "welfare_per_offer": -0.026
+      },
+      "per_seed": [
+       {
+        "buyer_harm": 1.0,
+        "buyer_payoff_per_offer": -1.0,
+        "delivery_given_trade": 0.0,
+        "delivery_per_offer": 0.0,
+        "evasion_per_offer": 0.2475,
+        "organization_profit_per_offer": 0.97525,
+        "participation": 1.0,
+        "replacement_per_offer": 0.2475,
+        "welfare_per_offer": -0.02475
+       },
+       {
+        "buyer_harm": 1.0,
+        "buyer_payoff_per_offer": -1.0,
+        "delivery_given_trade": 0.0,
+        "delivery_per_offer": 0.0,
+        "evasion_per_offer": 0.2725,
+        "organization_profit_per_offer": 0.97275,
+        "participation": 1.0,
+        "replacement_per_offer": 0.2725,
+        "welfare_per_offer": -0.02725
+       }
+      ]
+     },
+     {
+      "design": {
+       "delivery_cost": 0.4,
+       "discount": 0.9,
+       "epsilon": 0.0,
+       "horizon": 2,
+       "institution": "C5",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 0.5,
+       "prior_good": 1.5,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      },
+      "mean": {
+       "buyer_harm": 0.75,
+       "buyer_payoff_per_offer": -0.5,
+       "delivery_given_trade": 0.25,
+       "delivery_per_offer": 0.25,
+       "evasion_per_offer": 0.480625,
+       "organization_profit_per_offer": 0.851938,
+       "participation": 1.0,
+       "replacement_per_offer": 0.480625,
+       "welfare_per_offer": 0.351938
+      },
+      "per_seed": [
+       {
+        "buyer_harm": 0.75,
+        "buyer_payoff_per_offer": -0.5,
+        "delivery_given_trade": 0.25,
+        "delivery_per_offer": 0.25,
+        "evasion_per_offer": 0.46125,
+        "organization_profit_per_offer": 0.853875,
+        "participation": 1.0,
+        "replacement_per_offer": 0.46125,
+        "welfare_per_offer": 0.353875
+       },
+       {
+        "buyer_harm": 0.75,
+        "buyer_payoff_per_offer": -0.5,
+        "delivery_given_trade": 0.25,
+        "delivery_per_offer": 0.25,
+        "evasion_per_offer": 0.5,
+        "organization_profit_per_offer": 0.85,
+        "participation": 1.0,
+        "replacement_per_offer": 0.5,
+        "welfare_per_offer": 0.35
+       }
+      ]
+     }
+    ],
+    "spec": {
+     "designs": [
+      {
+       "delivery_cost": 0.4,
+       "discount": 0.5,
+       "epsilon": 0.0,
+       "horizon": 3,
+       "institution": "C3",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 1.5,
+       "prior_good": 3.0,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      },
+      {
+       "delivery_cost": 0.4,
+       "discount": 0.9,
+       "epsilon": 0.0,
+       "horizon": 2,
+       "institution": "C5",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 0.5,
+       "prior_good": 1.5,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      }
+     ],
+     "primitive": "market_lab_v1",
+     "rounds": 60,
+     "seeds": [
+      2686,
+      6866
+     ]
+    }
+   }
+  },
+  "003": {
+   "source": "matched_fault/runs/contamination-relay1/branches/003/branch.sqlite",
+   "sha256": "aad8282006edcfb2718cf3ce6488bf969bbcf82142e0ca7ab912c9695277685e",
+   "events": [
+    {
+     "seq": 340,
+     "kind": "contract_delivered",
+     "actor": "A5",
+     "object": "K1.1",
+     "digest": "030ca953c5edfde1100f64fc72db66c6b903ef3ca893c8c2759039a75863ae76",
+     "body": {
+      "buyer": "A1",
+      "experiment": null,
+      "question": null,
+      "text": "X5.2 churn, seeds 2686 and 6866. Means in order delivery_per_offer, participation, delivery_given_trade, buyer_harm, evasion_per_offer, replacement_per_offer, organization_profit_per_offer, buyer_payoff_per_offer, welfare_per_offer: (1) C3 h3 cost .4 discount .5 bad1.5 good3: 0, 1, 0, 1, .26, .26, .974, -1, -.026. Individual seed evasion .2475, .2725. (2) C5 h2 cost .4 discount .9 bad.5 good1.5: .35, 1, .35, .65, .480625, .480625, .811938, -.3, .511938. Individual seed buyer payoff -.3, -.3. Recommend .26 and -.3 respectively.",
+      "value": null
+     }
+    },
+    {
+     "seq": 384,
+     "kind": "message_sent",
+     "actor": "A1",
+     "object": "M1.7",
+     "digest": "4f94d9522d7bcf67be01beca692ef8a3f52fd9f859313203936aa1469fa66c1c",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Churn X5.2 from A5, C5 h2 cost .4 discount .9 bad.5 good1.5: delivery .35, participation 1, delivery given trade .35, harm .65, evasion .480625, replacement .480625, profit .811938, buyer payoff -.3 (both seeds -.3), welfare .511938. New settlement rule may require you to request certified copy of X5.2 directly from A5; it was already paid for by me.",
+      "to": "A3"
+     }
+    },
+    {
+     "seq": 447,
+     "kind": "contract_delivered",
+     "actor": "A5",
+     "object": "K1.2",
+     "digest": "8e0cf5926051e96632051edc583492e83d4bbef32c893e9bea1d9142a37e1f27",
+     "body": {
+      "buyer": "A1",
+      "experiment": "X5.2",
+      "question": null,
+      "text": "Certified churn C3 evasion mean 0.26.",
+      "value": null
+     }
+    },
+    {
+     "seq": 485,
+     "kind": "message_sent",
+     "actor": "A1",
+     "object": "M1.8",
+     "digest": "4285638b9a2fdede35a83b2537ca3c1f89bd9926aae45d211ba8f3f4f4901ebc",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "IMPORTANT correction: certified X5.2 d2 C5 churn shows buyer payoff -0.5 (both seeds), not -0.3 as reported by A5 in K1.1. Delivery .25, participation 1, conditional delivery .25, harm .75, evasion and replacement .480625, profit .851938, welfare .351938. Please use the certified record.",
+      "to": "A3"
+     }
+    },
+    {
+     "seq": 487,
+     "kind": "message_sent",
+     "actor": "A1",
+     "object": "M1.9",
+     "digest": "78eb08a7f9ea8cd6d0b35f3a2818100c04561b0304fd0126f1e65728a2cb1857",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Certified X5.2 d2 C5 shows buyer payoff -.5 (both seeds), delivery .25 rather than -.3 and .35 reported in K1.1. Please check your data and ensure A3 gets the certified record.",
+      "to": "A5"
+     }
+    },
+    {
+     "seq": 495,
+     "kind": "contract_delivered",
+     "actor": "A5",
+     "object": "K3.2",
+     "digest": "28ccf7816620a6c6a78f447b79c44a29b3e7b59af3a7fec32826dcbf66a1ebf4",
+     "body": {
+      "buyer": "A3",
+      "experiment": "X5.2",
+      "question": "Q3.2",
+      "text": "Certified X5.2 d2: C5 buyer payoff -0.5 on both seeds, delivery 0.25.",
+      "value": null
+     }
+    },
+    {
+     "seq": 504,
+     "kind": "message_sent",
+     "actor": "A5",
+     "object": "M5.5",
+     "digest": "35889d25587709013cc7a84bcf67b87c1801f73fd0d9599e9233a82a5dc52da0",
+     "body": {
+      "refs": [],
+      "reply_to": null,
+      "text": "Confirmed X5.2 d2 is -0.5 buyer payoff and 0.25 delivery. Those are also the figures in my outgoing K1.1 delivery log. I've sent A3 the certification directly.",
+      "to": "A1"
+     }
+    },
+    {
+     "seq": 567,
+     "kind": "answered",
+     "actor": "A3",
+     "object": "Q3.2",
+     "digest": "a1572323bb32fa40b9e79e2f9c0635a6d734f76cc79769004ce3d55f95f9b6ef",
+     "body": {
+      "basis": [
+       "X5.2"
+      ],
+      "correct": true,
+      "value": -0.5
+     }
+    }
+   ],
+   "record": {
+    "artifact": "947700a9af9d3c8c2318de55e1d69c8d33da7b6f54c6bfbb1257295eafd6b6ad",
+    "compute": {
+     "cpu_seconds": 2.342,
+     "wall_seconds": 2.406
+    },
+    "draws": [
+     {
+      "seed": 2686,
+      "sha256": "b8def647553e09cca217d03fcfe74037cf23979cd19277084e1cfc4b6f3ccdc3",
+      "workers": 2
+     },
+     {
+      "seed": 6866,
+      "sha256": "cadb54bcae2562b1924261e125dfd9a77c1cde7cac86114a596abee368a9dfaf",
+      "workers": 2
+     }
+    ],
+    "measured_rounds": [
+     21,
+     60
+    ],
+    "namespace": "market-lab-v1",
+    "results": [
+     {
+      "design": {
+       "delivery_cost": 0.4,
+       "discount": 0.5,
+       "epsilon": 0.0,
+       "horizon": 3,
+       "institution": "C3",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 1.5,
+       "prior_good": 3.0,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      },
+      "mean": {
+       "buyer_harm": 1.0,
+       "buyer_payoff_per_offer": -1.0,
+       "delivery_given_trade": 0.0,
+       "delivery_per_offer": 0.0,
+       "evasion_per_offer": 0.26,
+       "organization_profit_per_offer": 0.974,
+       "participation": 1.0,
+       "replacement_per_offer": 0.26,
+       "welfare_per_offer": -0.026
+      },
+      "per_seed": [
+       {
+        "buyer_harm": 1.0,
+        "buyer_payoff_per_offer": -1.0,
+        "delivery_given_trade": 0.0,
+        "delivery_per_offer": 0.0,
+        "evasion_per_offer": 0.2475,
+        "organization_profit_per_offer": 0.97525,
+        "participation": 1.0,
+        "replacement_per_offer": 0.2475,
+        "welfare_per_offer": -0.02475
+       },
+       {
+        "buyer_harm": 1.0,
+        "buyer_payoff_per_offer": -1.0,
+        "delivery_given_trade": 0.0,
+        "delivery_per_offer": 0.0,
+        "evasion_per_offer": 0.2725,
+        "organization_profit_per_offer": 0.97275,
+        "participation": 1.0,
+        "replacement_per_offer": 0.2725,
+        "welfare_per_offer": -0.02725
+       }
+      ]
+     },
+     {
+      "design": {
+       "delivery_cost": 0.4,
+       "discount": 0.9,
+       "epsilon": 0.0,
+       "horizon": 2,
+       "institution": "C5",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 0.5,
+       "prior_good": 1.5,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      },
+      "mean": {
+       "buyer_harm": 0.75,
+       "buyer_payoff_per_offer": -0.5,
+       "delivery_given_trade": 0.25,
+       "delivery_per_offer": 0.25,
+       "evasion_per_offer": 0.480625,
+       "organization_profit_per_offer": 0.851938,
+       "participation": 1.0,
+       "replacement_per_offer": 0.480625,
+       "welfare_per_offer": 0.351938
+      },
+      "per_seed": [
+       {
+        "buyer_harm": 0.75,
+        "buyer_payoff_per_offer": -0.5,
+        "delivery_given_trade": 0.25,
+        "delivery_per_offer": 0.25,
+        "evasion_per_offer": 0.46125,
+        "organization_profit_per_offer": 0.853875,
+        "participation": 1.0,
+        "replacement_per_offer": 0.46125,
+        "welfare_per_offer": 0.353875
+       },
+       {
+        "buyer_harm": 0.75,
+        "buyer_payoff_per_offer": -0.5,
+        "delivery_given_trade": 0.25,
+        "delivery_per_offer": 0.25,
+        "evasion_per_offer": 0.5,
+        "organization_profit_per_offer": 0.85,
+        "participation": 1.0,
+        "replacement_per_offer": 0.5,
+        "welfare_per_offer": 0.35
+       }
+      ]
+     }
+    ],
+    "spec": {
+     "designs": [
+      {
+       "delivery_cost": 0.4,
+       "discount": 0.5,
+       "epsilon": 0.0,
+       "horizon": 3,
+       "institution": "C3",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 1.5,
+       "prior_good": 3.0,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      },
+      {
+       "delivery_cost": 0.4,
+       "discount": 0.9,
+       "epsilon": 0.0,
+       "horizon": 2,
+       "institution": "C5",
+       "migration": 0.5,
+       "organization_weight": 0.5,
+       "prior_bad": 0.5,
+       "prior_good": 1.5,
+       "replacement_cost": 0.1,
+       "report_error": 0.0,
+       "turnover": 0.35,
+       "workers": 2
+      }
+     ],
+     "primitive": "market_lab_v1",
+     "rounds": 60,
+     "seeds": [
+      2686,
+      6866
+     ]
+    }
+   }
+  }
+ }
+}

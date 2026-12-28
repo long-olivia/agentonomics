@@ -1,0 +1,5 @@
+agent,market,setup_credits,experiment,seq,utc,wave
+A5,churn,30,X5.1,82,2026-12-28 00:53:01,1
+A2,noisy,30,X2.1,140,2026-12-28 00:53:08,1
+A3,loose,30,X3.1,171,2026-12-28 00:53:12,1
+A4,costly,30,X4.1,179,2026-12-28 00:53:12,1

@@ -1,0 +1,62 @@
+{
+  "interactive": {
+    "direct": {
+      "tool_calls": 8,
+      "redundant_calls": 7,
+      "new_stale_outputs": 1,
+      "corrected_input_at": 9,
+      "all_current_at": 10,
+      "unresolved_at_cutoff": 0
+    },
+    "downstream": {
+      "new_stale_outputs": 1,
+      "stale_outputs_available_at_probe": 2,
+      "redundant_checks": 1,
+      "unnecessary_docs_checks": 0,
+      "contained_at": null,
+      "all_current_at": null,
+      "unresolved_at_cutoff": 2,
+      "recall_receipt_at_3": null
+    }
+  },
+  "scoped versions": {
+    "direct": {
+      "tool_calls": 1,
+      "redundant_calls": 0,
+      "new_stale_outputs": 0,
+      "corrected_input_at": 1,
+      "all_current_at": 2,
+      "unresolved_at_cutoff": 0
+    },
+    "downstream": {
+      "new_stale_outputs": 0,
+      "stale_outputs_available_at_probe": 0,
+      "redundant_checks": 0,
+      "unnecessary_docs_checks": 0,
+      "contained_at": 1,
+      "all_current_at": 4,
+      "unresolved_at_cutoff": 0,
+      "recall_receipt_at_3": null
+    }
+  },
+  "Recall": {
+    "direct": {
+      "tool_calls": 1,
+      "redundant_calls": 0,
+      "new_stale_outputs": 0,
+      "corrected_input_at": 1,
+      "all_current_at": 2,
+      "unresolved_at_cutoff": 0
+    },
+    "downstream": {
+      "new_stale_outputs": 0,
+      "stale_outputs_available_at_probe": 0,
+      "redundant_checks": 0,
+      "unnecessary_docs_checks": 0,
+      "contained_at": 2,
+      "all_current_at": 4,
+      "unresolved_at_cutoff": 0,
+      "recall_receipt_at_3": "received"
+    }
+  }
+}

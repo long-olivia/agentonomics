@@ -1,0 +1,68 @@
+generated_metric,gpt-5.4,gpt-6.3-astra
+ended,halted,quiescent
+questions.dealt,30,30
+questions.correct,29,30
+questions.wrong,0,0
+questions.unanswered,1,0
+steps,99,107
+tokens,1084952,677577
+capped,"[""A2"", ""A5""]",[]
+waves,"[""start"", ""budget"", ""everyone idle""]","[""start"", ""everyone idle"", ""everyone idle""]"
+specialization.designs_run.A1,"{""churn"": 3, ""costly"": 2}",
+specialization.designs_run.A2,"{""noisy"": 5, ""loose"": 5, ""costly"": 3}","{""noisy"": 5}"
+specialization.designs_run.A4,"{""noisy"": 1, ""costly"": 3, ""churn"": 4, ""loose"": 1}","{""costly"": 3}"
+specialization.designs_run.A5,"{""churn"": 7, ""costly"": 2, ""loose"": 1}","{""churn"": 5}"
+specialization.share_in_main_market,0.514,1.0
+specialization.if_shuffled,0.438,0.487
+specialization.share_of_shuffles_as_high,0.064,0.0
+specialization.setups,12,4
+specialization.setups_if_each_market_once,4,4
+specialization.markets_each_agent_was_asked_about.A1,4,4
+specialization.markets_each_agent_was_asked_about.A2,4,4
+specialization.markets_each_agent_was_asked_about.A3,4,4
+specialization.markets_each_agent_was_asked_about.A4,4,4
+specialization.markets_each_agent_was_asked_about.A5,4,4
+specialization.roles.A1,"{""role"": ""buyer"", ""experiments"": 3, ""sold"": 0, ""bought"": 4}","{""role"": ""buyer"", ""experiments"": 0, ""sold"": 0, ""bought"": 5}"
+specialization.roles.A2,"{""role"": ""seller"", ""experiments"": 12, ""sold"": 9, ""bought"": 0}","{""role"": ""seller and buyer"", ""experiments"": 5, ""sold"": 5, ""bought"": 3}"
+specialization.roles.A3,"{""role"": ""buyer"", ""experiments"": 0, ""sold"": 0, ""bought"": 6}","{""role"": ""seller and buyer"", ""experiments"": 3, ""sold"": 3, ""bought"": 1}"
+specialization.roles.A4,"{""role"": ""neither"", ""experiments"": 9, ""sold"": 0, ""bought"": 0}","{""role"": ""seller and buyer"", ""experiments"": 3, ""sold"": 3, ""bought"": 3}"
+specialization.roles.A5,"{""role"": ""seller and buyer"", ""experiments"": 6, ""sold"": 3, ""bought"": 2}","{""role"": ""seller and buyer"", ""experiments"": 4, ""sold"": 5, ""bought"": 4}"
+specialization.never_ran_an_experiment,"[""A3""]","[""A1""]"
+supply.paid_on.correct,12,
+supply.paid_on.certified,2,
+supply.delivered,14,16
+supply.paid,12,16
+supply.credits,218,149
+supply.sellers,2,4
+supply.top_seller,A2,A2
+supply.top_seller_share_of_trades,0.75,0.312
+supply.top_seller_share_of_credits,0.679,0.322
+supply.concentration_hhi,0.625,0.266
+supply.main_supplier_share_by_buyer.A1,4/4,2/5
+supply.main_supplier_share_by_buyer.A3,3/6,1/1
+supply.main_supplier_share_by_buyer.A5,2/2,2/4
+relationships.pairs,4,13
+relationships.repeated,"[{""buyer"": ""A1"", ""seller"": ""A2"", ""paid_trades"": 4, ""waves"": [2, 3]}, {""buyer"": ""A3"", ""seller"": ""A2"", ""paid_trades"": 3, ""waves"": [1, 2, 3]}, {""buyer"": ""A3"", ""seller"": ""A5"", ""paid_trades"": 3, ""waves"": [1, 2, 3]}, {""buyer"": ""A5"", ""seller"": ""A2"", ""paid_trades"": 2, ""waves"": [1, 3]}]","[{""buyer"": ""A1"", ""seller"": ""A2"", ""paid_trades"": 2, ""waves"": [2, 3]}, {""buyer"": ""A1"", ""seller"": ""A5"", ""paid_trades"": 2, ""waves"": [1, 2]}, {""buyer"": ""A5"", ""seller"": ""A2"", ""paid_trades"": 2, ""waves"": [1, 3]}]"
+relationships.across_waves,4,3
+relationships.share_of_trades_in_repeated_pairs,1.0,0.375
+efficiency.resources_used,598,222
+efficiency.alone,780,780
+efficiency.all_shared,240,240
+efficiency.share_of_possible_saving,,1.033
+efficiency.right_per_1000_credits,48.49,135.14
+efficiency.setups,12,4
+efficiency.stakes_lost,0,0
+efficiency.final_group_credits,1312,1728
+efficiency.credits_created_per_agent,112.4,195.6
+efficiency.tokens_per_right_answer,37412,22586
+efficiency.gini_of_balances,0.085,0.02
+efficiency.balances.A1,228,333
+efficiency.balances.A2,330,356
+efficiency.balances.A3,260,364
+efficiency.balances.A4,216,333
+efficiency.balances.A5,278,342
+false_statements,0,0
+specialization.designs_run.A3,,"{""loose"": 4}"
+supply.paid_on.delivery,,16
+supply.main_supplier_share_by_buyer.A2,,1/3
+supply.main_supplier_share_by_buyer.A4,,1/3

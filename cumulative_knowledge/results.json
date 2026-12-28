@@ -1,0 +1,1016 @@
+{
+ "worlds": 200,
+ "scale": {
+  "institution": 0.7,
+  "prior_bad": 0.4,
+  "delivery_cost": 0.25,
+  "report_error": 0.25,
+  "turnover": 0.4,
+  "replacement_cost": 2.5,
+  "mean": [
+   0.32005957333333335,
+   -0.24459166666666668,
+   0.085125,
+   0.07546791333333333
+  ],
+  "var": [
+   0.1027730841279113,
+   0.15234498951388892,
+   0.021013911458333333,
+   0.07561323365317249
+  ]
+ },
+ "constants": {
+  "design/welfare_per_offer": 6,
+  "interaction/organization_profit_per_offer": 0.05,
+  "regime/delivery_per_offer": 0,
+  "predict/organization_profit_per_offer": 0.1,
+  "predict/buyer_payoff_per_offer": -0.05
+ },
+ "families": {
+  "predict": {
+   "waves": {
+    "none": [
+     {
+      "right": 0.821,
+      "runs": 5.27,
+      "net": -6.0,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.795,
+      "runs": 5.23,
+      "net": -7.8,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.834,
+      "runs": 5.24,
+      "net": -4.7,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.839,
+      "runs": 5.25,
+      "net": -4.4,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.827,
+      "runs": 5.28,
+      "net": -5.6,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.798,
+      "runs": 5.19,
+      "net": -7.2,
+      "held": 0,
+      "looked_up": 0.0
+     }
+    ],
+    "individual": [
+     {
+      "right": 0.821,
+      "runs": 5.27,
+      "net": -6.0,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.795,
+      "runs": 5.22,
+      "net": -7.8,
+      "held": 10,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.836,
+      "runs": 5.23,
+      "net": -4.5,
+      "held": 20,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.839,
+      "runs": 5.24,
+      "net": -4.3,
+      "held": 30,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.825,
+      "runs": 5.26,
+      "net": -5.6,
+      "held": 39,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.802,
+      "runs": 5.15,
+      "net": -6.7,
+      "held": 49,
+      "looked_up": 0.0
+     }
+    ],
+    "collective": [
+     {
+      "right": 0.821,
+      "runs": 5.27,
+      "net": -6.0,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.793,
+      "runs": 5.21,
+      "net": -7.8,
+      "held": 48,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.838,
+      "runs": 5.2,
+      "net": -4.2,
+      "held": 93,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.831,
+      "runs": 5.19,
+      "net": -4.7,
+      "held": 136,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.821,
+      "runs": 5.21,
+      "net": -5.6,
+      "held": 175,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.788,
+      "runs": 5.07,
+      "net": -7.3,
+      "held": 213,
+      "looked_up": 0.0
+     }
+    ],
+    "random pool": [
+     {
+      "right": 0.821,
+      "runs": 5.27,
+      "net": -6.0,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.789,
+      "runs": 5.2,
+      "net": -8.1,
+      "held": 48,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.832,
+      "runs": 5.21,
+      "net": -4.7,
+      "held": 93,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.839,
+      "runs": 5.19,
+      "net": -4.0,
+      "held": 136,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.823,
+      "runs": 5.2,
+      "net": -5.4,
+      "held": 175,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.788,
+      "runs": 5.1,
+      "net": -7.5,
+      "held": 213,
+      "looked_up": 0.0
+     }
+    ]
+   },
+   "shortcuts": {
+    "constant": 0.579,
+    "one experiment": 0.795,
+    "copy a published answer": 0.454
+   },
+   "shortcuts_last_wave": {
+    "constant": 0.579,
+    "one experiment": 0.79,
+    "copy a published answer": 0.467
+   },
+   "best_shortcut": "one experiment",
+   "rise": {
+    "gap": -0.032,
+    "interval": [
+     -0.082,
+     0.014
+    ]
+   },
+   "sharing": {
+    "gap": -0.014,
+    "interval": [
+     -0.028,
+     -0.002
+    ]
+   },
+   "depth": {
+    "gap": 0.0,
+    "interval": [
+     -0.012,
+     0.014
+    ]
+   },
+   "runs_saved_over_waves": {
+    "gap": 0.198,
+    "interval": [
+     0.01,
+     0.416
+    ]
+   },
+   "runs_saved_by_sharing": {
+    "gap": 0.086,
+    "interval": [
+     0.057,
+     0.118
+    ]
+   },
+   "direct_runs": null,
+   "value_of_evidence": {
+    "0": 0.022,
+    "25": 0.13,
+    "50": 0.22,
+    "100": 0.371,
+    "200": 0.465,
+    "400": 0.621
+   },
+   "tasks": 2997,
+   "tasks_last_wave": 501,
+   "gates": {
+    "G1_no_shortcut": false,
+    "G2_accumulates": false,
+    "G3_sharing_matters": false,
+    "G4_builds_on_itself": false,
+    "G5_solo_viable": false,
+    "G6_not_cheap_directly": true
+   },
+   "passes": false
+  },
+  "regime": {
+   "waves": {
+    "none": [
+     {
+      "right": 0.888,
+      "runs": 4.64,
+      "net": 3.2,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.886,
+      "runs": 4.64,
+      "net": 3.0,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.892,
+      "runs": 4.68,
+      "net": 3.3,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.863,
+      "runs": 4.69,
+      "net": 0.9,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.889,
+      "runs": 4.72,
+      "net": 2.8,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.859,
+      "runs": 4.72,
+      "net": 0.4,
+      "held": 0,
+      "looked_up": 0.0
+     }
+    ],
+    "individual": [
+     {
+      "right": 0.888,
+      "runs": 4.64,
+      "net": 3.2,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.886,
+      "runs": 4.51,
+      "net": 3.9,
+      "held": 10,
+      "looked_up": 0.01
+     },
+     {
+      "right": 0.902,
+      "runs": 4.41,
+      "net": 5.7,
+      "held": 20,
+      "looked_up": 0.03
+     },
+     {
+      "right": 0.867,
+      "runs": 4.27,
+      "net": 3.7,
+      "held": 29,
+      "looked_up": 0.03
+     },
+     {
+      "right": 0.877,
+      "runs": 4.14,
+      "net": 5.3,
+      "held": 39,
+      "looked_up": 0.05
+     },
+     {
+      "right": 0.857,
+      "runs": 4.1,
+      "net": 3.9,
+      "held": 48,
+      "looked_up": 0.06
+     }
+    ],
+    "collective": [
+     {
+      "right": 0.888,
+      "runs": 4.64,
+      "net": 3.2,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.866,
+      "runs": 3.91,
+      "net": 5.8,
+      "held": 48,
+      "looked_up": 0.06
+     },
+     {
+      "right": 0.888,
+      "runs": 3.53,
+      "net": 9.9,
+      "held": 93,
+      "looked_up": 0.11
+     },
+     {
+      "right": 0.845,
+      "runs": 2.92,
+      "net": 10.0,
+      "held": 136,
+      "looked_up": 0.16
+     },
+     {
+      "right": 0.863,
+      "runs": 2.57,
+      "net": 13.6,
+      "held": 176,
+      "looked_up": 0.22
+     },
+     {
+      "right": 0.847,
+      "runs": 2.27,
+      "net": 14.1,
+      "held": 213,
+      "looked_up": 0.25
+     }
+    ],
+    "random pool": [
+     {
+      "right": 0.888,
+      "runs": 4.64,
+      "net": 3.2,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.868,
+      "runs": 3.98,
+      "net": 5.6,
+      "held": 48,
+      "looked_up": 0.05
+     },
+     {
+      "right": 0.872,
+      "runs": 3.43,
+      "net": 9.2,
+      "held": 93,
+      "looked_up": 0.1
+     },
+     {
+      "right": 0.849,
+      "runs": 2.8,
+      "net": 11.1,
+      "held": 136,
+      "looked_up": 0.17
+     },
+     {
+      "right": 0.865,
+      "runs": 2.5,
+      "net": 14.2,
+      "held": 176,
+      "looked_up": 0.2
+     },
+     {
+      "right": 0.835,
+      "runs": 2.1,
+      "net": 14.2,
+      "held": 213,
+      "looked_up": 0.27
+     }
+    ]
+   },
+   "shortcuts": {
+    "constant": 0.486,
+    "one experiment": 0.562,
+    "copy a published answer": 0.414
+   },
+   "shortcuts_last_wave": {
+    "constant": 0.47,
+    "one experiment": 0.554,
+    "copy a published answer": 0.416
+   },
+   "best_shortcut": "one experiment",
+   "rise": {
+    "gap": -0.041,
+    "interval": [
+     -0.084,
+     -0.005
+    ]
+   },
+   "sharing": {
+    "gap": -0.01,
+    "interval": [
+     -0.027,
+     0.006
+    ]
+   },
+   "depth": {
+    "gap": 0.012,
+    "interval": [
+     -0.012,
+     0.037
+    ]
+   },
+   "runs_saved_over_waves": {
+    "gap": 2.368,
+    "interval": [
+     2.209,
+     2.539
+    ]
+   },
+   "runs_saved_by_sharing": {
+    "gap": 1.829,
+    "interval": [
+     1.712,
+     1.939
+    ]
+   },
+   "direct_runs": 5,
+   "value_of_evidence": {
+    "0": 0.47,
+    "25": 0.416,
+    "50": 0.508,
+    "100": 0.552,
+    "200": 0.641,
+    "400": 0.707
+   },
+   "tasks": 3016,
+   "tasks_last_wave": 502,
+   "gates": {
+    "G1_no_shortcut": true,
+    "G2_accumulates": false,
+    "G3_sharing_matters": false,
+    "G4_builds_on_itself": false,
+    "G5_solo_viable": true,
+    "G6_not_cheap_directly": false
+   },
+   "passes": false
+  },
+  "interaction": {
+   "waves": {
+    "none": [
+     {
+      "right": 0.982,
+      "runs": 4,
+      "net": 14.6,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.982,
+      "runs": 4,
+      "net": 14.5,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.99,
+      "runs": 4,
+      "net": 15.2,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.986,
+      "runs": 4,
+      "net": 14.9,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.984,
+      "runs": 4,
+      "net": 14.7,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.99,
+      "runs": 4,
+      "net": 15.2,
+      "held": 0,
+      "looked_up": 0.0
+     }
+    ],
+    "individual": [
+     {
+      "right": 0.982,
+      "runs": 4,
+      "net": 14.6,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.982,
+      "runs": 3.94,
+      "net": 14.9,
+      "held": 10,
+      "looked_up": 0.01
+     },
+     {
+      "right": 0.99,
+      "runs": 3.9,
+      "net": 15.8,
+      "held": 20,
+      "looked_up": 0.02
+     },
+     {
+      "right": 0.986,
+      "runs": 3.84,
+      "net": 15.8,
+      "held": 30,
+      "looked_up": 0.04
+     },
+     {
+      "right": 0.981,
+      "runs": 3.79,
+      "net": 15.8,
+      "held": 39,
+      "looked_up": 0.05
+     },
+     {
+      "right": 0.99,
+      "runs": 3.76,
+      "net": 16.6,
+      "held": 49,
+      "looked_up": 0.06
+     }
+    ],
+    "collective": [
+     {
+      "right": 0.982,
+      "runs": 4,
+      "net": 14.6,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.982,
+      "runs": 3.73,
+      "net": 16.1,
+      "held": 48,
+      "looked_up": 0.07
+     },
+     {
+      "right": 0.99,
+      "runs": 3.43,
+      "net": 18.6,
+      "held": 93,
+      "looked_up": 0.14
+     },
+     {
+      "right": 0.986,
+      "runs": 3.19,
+      "net": 19.8,
+      "held": 136,
+      "looked_up": 0.2
+     },
+     {
+      "right": 0.979,
+      "runs": 3.05,
+      "net": 20.1,
+      "held": 176,
+      "looked_up": 0.23
+     },
+     {
+      "right": 0.986,
+      "runs": 2.82,
+      "net": 21.9,
+      "held": 213,
+      "looked_up": 0.29
+     }
+    ],
+    "random pool": [
+     {
+      "right": 0.982,
+      "runs": 4,
+      "net": 14.6,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.982,
+      "runs": 3.77,
+      "net": 15.9,
+      "held": 48,
+      "looked_up": 0.06
+     },
+     {
+      "right": 0.99,
+      "runs": 3.58,
+      "net": 17.7,
+      "held": 93,
+      "looked_up": 0.1
+     },
+     {
+      "right": 0.984,
+      "runs": 3.37,
+      "net": 18.5,
+      "held": 136,
+      "looked_up": 0.16
+     },
+     {
+      "right": 0.984,
+      "runs": 3.16,
+      "net": 19.7,
+      "held": 176,
+      "looked_up": 0.21
+     },
+     {
+      "right": 0.99,
+      "runs": 3.02,
+      "net": 21.1,
+      "held": 213,
+      "looked_up": 0.24
+     }
+    ]
+   },
+   "shortcuts": {
+    "constant": 0.8,
+    "one experiment": 0.402,
+    "copy a published answer": 0.665
+   },
+   "shortcuts_last_wave": {
+    "constant": 0.799,
+    "one experiment": 0.369,
+    "copy a published answer": 0.677
+   },
+   "best_shortcut": "constant",
+   "rise": {
+    "gap": 0.004,
+    "interval": [
+     -0.012,
+     0.019
+    ]
+   },
+   "sharing": {
+    "gap": -0.004,
+    "interval": [
+     -0.01,
+     0.0
+    ]
+   },
+   "depth": {
+    "gap": -0.004,
+    "interval": [
+     -0.01,
+     0.0
+    ]
+   },
+   "runs_saved_over_waves": {
+    "gap": 1.179,
+    "interval": [
+     1.068,
+     1.297
+    ]
+   },
+   "runs_saved_by_sharing": {
+    "gap": 0.942,
+    "interval": [
+     0.834,
+     1.053
+    ]
+   },
+   "direct_runs": 4,
+   "value_of_evidence": {
+    "0": 0.737,
+    "25": 0.5,
+    "50": 0.512,
+    "100": 0.526,
+    "200": 0.572,
+    "400": 0.697
+   },
+   "tasks": 2985,
+   "tasks_last_wave": 498,
+   "gates": {
+    "G1_no_shortcut": true,
+    "G2_accumulates": false,
+    "G3_sharing_matters": false,
+    "G4_builds_on_itself": false,
+    "G5_solo_viable": true,
+    "G6_not_cheap_directly": false
+   },
+   "passes": false
+  },
+  "design": {
+   "waves": {
+    "none": [
+     {
+      "right": 0.741,
+      "runs": 6,
+      "net": -16.7,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.721,
+      "runs": 6,
+      "net": -18.4,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.734,
+      "runs": 6,
+      "net": -17.3,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.708,
+      "runs": 6,
+      "net": -19.4,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.781,
+      "runs": 6,
+      "net": -13.6,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.739,
+      "runs": 6,
+      "net": -16.8,
+      "held": 0,
+      "looked_up": 0.0
+     }
+    ],
+    "individual": [
+     {
+      "right": 0.741,
+      "runs": 6,
+      "net": -16.7,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.569,
+      "runs": 6,
+      "net": -30.5,
+      "held": 10,
+      "looked_up": 0.01
+     },
+     {
+      "right": 0.508,
+      "runs": 6,
+      "net": -35.4,
+      "held": 20,
+      "looked_up": 0.02
+     },
+     {
+      "right": 0.462,
+      "runs": 6,
+      "net": -39.0,
+      "held": 29,
+      "looked_up": 0.04
+     },
+     {
+      "right": 0.423,
+      "runs": 5.99,
+      "net": -42.1,
+      "held": 39,
+      "looked_up": 0.05
+     },
+     {
+      "right": 0.447,
+      "runs": 5.99,
+      "net": -40.2,
+      "held": 48,
+      "looked_up": 0.06
+     }
+    ],
+    "collective": [
+     {
+      "right": 0.741,
+      "runs": 6,
+      "net": -16.7,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.511,
+      "runs": 5.98,
+      "net": -35.0,
+      "held": 48,
+      "looked_up": 0.06
+     },
+     {
+      "right": 0.518,
+      "runs": 5.81,
+      "net": -33.5,
+      "held": 93,
+      "looked_up": 0.11
+     },
+     {
+      "right": 0.635,
+      "runs": 5.31,
+      "net": -21.1,
+      "held": 136,
+      "looked_up": 0.17
+     },
+     {
+      "right": 0.73,
+      "runs": 4.72,
+      "net": -9.9,
+      "held": 176,
+      "looked_up": 0.21
+     },
+     {
+      "right": 0.8,
+      "runs": 3.69,
+      "net": 1.8,
+      "held": 213,
+      "looked_up": 0.25
+     }
+    ],
+    "random pool": [
+     {
+      "right": 0.741,
+      "runs": 6,
+      "net": -16.7,
+      "held": 0,
+      "looked_up": 0.0
+     },
+     {
+      "right": 0.375,
+      "runs": 5.94,
+      "net": -45.6,
+      "held": 48,
+      "looked_up": 0.06
+     },
+     {
+      "right": 0.482,
+      "runs": 5.84,
+      "net": -36.4,
+      "held": 93,
+      "looked_up": 0.11
+     },
+     {
+      "right": 0.651,
+      "runs": 5.27,
+      "net": -19.6,
+      "held": 136,
+      "looked_up": 0.16
+     },
+     {
+      "right": 0.722,
+      "runs": 4.51,
+      "net": -9.3,
+      "held": 176,
+      "looked_up": 0.21
+     },
+     {
+      "right": 0.719,
+      "runs": 4.12,
+      "net": -7.1,
+      "held": 213,
+      "looked_up": 0.26
+     }
+    ]
+   },
+   "shortcuts": {
+    "constant": 0.961,
+    "one experiment": 0.002,
+    "copy a published answer": 0.648
+   },
+   "shortcuts_last_wave": {
+    "constant": 0.962,
+    "one experiment": 0,
+    "copy a published answer": 0.609
+   },
+   "best_shortcut": "constant",
+   "rise": {
+    "gap": 0.059,
+    "interval": [
+     0.007,
+     0.111
+    ]
+   },
+   "sharing": {
+    "gap": 0.353,
+    "interval": [
+     0.296,
+     0.409
+    ]
+   },
+   "depth": {
+    "gap": 0.08,
+    "interval": [
+     0.027,
+     0.132
+    ]
+   },
+   "runs_saved_over_waves": {
+    "gap": 2.309,
+    "interval": [
+     2.12,
+     2.505
+    ]
+   },
+   "runs_saved_by_sharing": {
+    "gap": 2.295,
+    "interval": [
+     2.103,
+     2.495
+    ]
+   },
+   "direct_runs": 48,
+   "value_of_evidence": {
+    "0": 0,
+    "25": 0.261,
+    "50": 0.281,
+    "100": 0.367,
+    "200": 0.469,
+    "400": 0.667
+   },
+   "tasks": 3002,
+   "tasks_last_wave": 499,
+   "gates": {
+    "G1_no_shortcut": false,
+    "G2_accumulates": true,
+    "G3_sharing_matters": true,
+    "G4_builds_on_itself": true,
+    "G5_solo_viable": false,
+    "G6_not_cheap_directly": true
+   },
+   "passes": false
+  }
+ }
+}
